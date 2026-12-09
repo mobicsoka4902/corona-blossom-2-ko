@@ -262,8 +262,8 @@
 リリ	「余裕だなぁ！%D$vl1;　って、%D$vl2;ホラ、%D$vl3;早くアタシの銃もってこいっての！」	"Man, are you nonchalant about this! Hey you, hurry up and get me my gun!"	릴리	「여유롭네! %D$vl1;가 아니라, %D$vl2;야, %D$vl3;빨리 내 총 가져오라니까!」	「여유롭네! 가 아니라, 야, 빨리 내 총 가져오라니까!」
 子分Ａ	「アイヤー、タダイマー！　光線銃ガン、リョーカイ！」	"AYE, RIGHT AWAY! ONE PLASMA GUN, COMING RIGHT UP!"	부하A	「아이야ー, 지금 간다ー! 광선총, 알았다!」	「아이야ー, 지금 간다ー! 광선총, 알았다!」
 リリ	「ったく、%D$vl1;いつも襲ってる側だから慣れてないとはいえ、%D$vl2;チンタラしやがって……%D$vl3;まだか！」	"Usually %i1we're%id the ones doing the attacking - obviously we're not used to this. But that's no excuse to be slacking off... What's the hold-up!?"	릴리	「하여간, %D$vl1;늘 습격하는 쪽이라 익숙하지 않다곤 해도 %D$vl2;꾸물대기는……%D$vl3;아직이냐!」	「하여간, 늘 습격하는 쪽이라 익숙하지 않다곤 해도 꾸물대기는……아직이냐!」
-子分Ａ	「ハイハイ！　オマタセデス！　コチラヲドゾー！」	"YEAH, YEAH! SORRY FOR THE WAIT. HERE!"	부하A	「네네! 기다렸다! 여기 있다ー!」	「네네! 기다렸다! 여기 있다ー!」
-リリ	「おう――ったく、%D$vl1;あの宇宙条約さえなけりゃ、%D$vl2;こんな面倒な[プラズマガン,2]光線銃使わねーんだが……%D$vl3;ああもう、%D$vl4;装填が面倒くせえ！」	"Thanks-! Honestly, if it wasn't for that dumb Outer Space Treaty, I'd never use a lame kiddie plasma gun like this... They're such a pain in the ass to charge!!"	릴리	「오케이――하여간, %D$vl1;그 우주 조약만 없었으면 %D$vl2;이런 귀찮은 광선총 안 쓰는데……%D$vl3;아 진짜, %D$vl4;장전 귀찮아 죽겠네!」	「오케이――하여간, 그 우주 조약만 없었으면 이런 귀찮은 광선총 안 쓰는데……아 진짜, 장전 귀찮아 죽겠네!」
+子分Ａ	「ハイハイ！　オマタセデス！　コチラヲドゾー！」	"YEAH, YEAH! SORRY FOR THE WAIT. HERE!"	부하A	「네네! 기다리게 했다! 여기 있다ー!」	「네네! 기다리게 했다! 여기 있다ー!」
+リリ	「おう――ったく、%D$vl1;あの宇宙条約さえなけりゃ、%D$vl2;こんな面倒な[プラズマガン,2]光線銃使わねーんだが……%D$vl3;ああもう、%D$vl4;装填が面倒くせえ！」	"Thanks-! Honestly, if it wasn't for that dumb Outer Space Treaty, I'd never use a lame kiddie plasma gun like this... They're such a pain in the ass to charge!!"	릴리	「그래――하여간, %D$vl1;그 우주 조약만 없었으면 %D$vl2;이런 귀찮은 광선총 안 쓰는데……%D$vl3;아 진짜, %D$vl4;장전 귀찮아 죽겠네!」	「그래――하여간, 그 우주 조약만 없었으면 이런 귀찮은 광선총 안 쓰는데……아 진짜, 장전 귀찮아 죽겠네!」
 	海賊が光線銃のエネルギーカートリッジの交換に手間取ってるのを横目に、袖を引かれる。	I have my eyes on the pirates, who are currently preoccupied with changing their guns' energy cartridges, when I suddenly feel a tug at my sleeve.		해적이 광선총 에너지 카트리지 교체에 애먹는 걸 곁눈질하는데, 소매가 당겨진다.	해적이 광선총 에너지 카트리지 교체에 애먹는 걸 곁눈질하는데, 소매가 당겨진다.
 志乃	「景くん……！」	"Kei...!"	시노	「게이 군……!」	「게이 군……!」
 景次	「ええ――」	"Yeah..."	게이지	「네――」	「네――」
