@@ -1,0 +1,342 @@
+0	リリ	『マジヤバイ。至急店マデ支援ヲ求ム』	%i1Serious trouble. Urgent request for help at cafe.
+1		そんな一報がリリより届いたのは、祝日の昼前だった。	I receive a message from Lily just before noon on my day off.
+2		桟橋が見えたところで小走りをやめ、息を整えがてらケータイを手にする。	The pier comes into view; I stop running, and grab my phone once I've caught my breath.
+3	景次	（……やっぱり、返信は無いか）	(...Still no reply.)
+4		ＳＯＳのメッセージが来てから、何度か電話やメッセージアプリで連絡をしてみたのだが、どれにも一向に返事がない。	I tried calling and texting Lily again and again, as soon as I got her SOS message, but I've not had a single response.
+5		まあいい、もう店も見えてるから行ってしまおう。	Oh well, I'm in view of the cafe now, so I may as well just go and see what's up.
+6		そうして長い桟橋を急ぎつつ思う。	As I'm hurrying down the long pier, I think to myself.
+7	景次	（宇宙人とケータイで連絡取り合ってるって……少し前には考えられなかったよなぁ……）	(I'm exchanging text messages with an alien... A few weeks ago, I'd never have dreamed things would turn out this way...)
+8	景次	「おーい、リリー？」	"Heeey, Lily?"
+9	リリ	「おお、%D$vl1;やっと来たか少年ケージ！」	"Oh, you're finally here, Keiji Boy!"
+10	景次	「いいかげんその『少年』ってのはやめてくれ。そんなに年はかわらないだろ……」	"Stop calling me 'boy!' I'm not that much younger than you..."
+11	リリ	「ああ？%D$vl1;　海賊船で宇宙に出たこともないんだろ？%D$vl2;　なら[ガキ,1]少年でなんも間違ってないだろ」	"Huh? You've never toured space in a pirate ship, have you? Nothin' wrong with me calling you 'boy.'"
+12	景次	「なら、おまえにとっちゃここはお子様だらけの惑星だな」	"Then we must all look like kids to you, down here on Earth."
+13		相変わらずの海賊節（というより宇宙人節？）に苦笑しつつ、店内を見渡す。	I smile wryly at her absurd pirate 'logic' (or rather, alien logic?) as I take a look around the cafe's interior.
+14	景次	「で、なにがヤバいんだ？　たしかに繁盛してるみたいだけど、俺にヘルプを飛ばす程か？」	"So? What's troubling you? I mean, it %i1does%id look busy, but is it really so bad that you need my help?"
+15	リリ	「あー、%D$vl1;店のことでアンタを呼ぶわけないだろ」	"Nah, there's no way I'd call on you to help out at the cafe."
+16	女性客Ａ	「リリちゃーん、飲み物同じのお代わりおねがいー」	"Lily, another drink please!"
+17	リリ	「はーい、%D$vl1;かしこまりましたにゃーお嬢様ぁ♪%D$vl2;　少々お待ちくださーいにゃぁ♪」	"Coming right up, milady! ♪ Please gimme a meowment. ♪"
+18	リリ	「……ちょっとこっち来い」	"...Come here."
+19		笑顔で接客したかと思うと、そのまま袖を引っ張られて客席の死角に連れ込まれる。	Immediately after tending to her customer with a broad smile, Lily grabs my sleeve, and drags me to a spot hidden from the shop floor.
+20		ほんと裏表の使い分けが激しいな……。	It's such a wild shift from one side of her personality to another...
+21	リリ	「問題は、%D$vl1;アッチだアッチ」	"The problem's over there."
+22	景次	「アッチって……」	"Where...?"
+23	志乃	「はーい、%D$vl1;こちらコミットコメット名物、%D$vl2;『メテオインパクト丼』です。%D$vl3;ごゆっくりどうぞー♪」	"Here you go! This is Commit Comet's specialty, the 'Meteor Impact Bowl.' I hope you enjoy it!♪"
+24	志乃	「え、%D$vl1;ああ、そうでした。%D$vl2;おいしくなるおまじないですね、%D$vl3;ごめんなさい」	"Oh, right! I almost forgot to do the little chant that makes it more delicious - I'm sorry."
+25	志乃	「お、%D$vl1;おいしさドンドンメテオドーーン%f源ノ角ゴシックB;#00ff92cb;♥%D$vl2;%fuser;#;　ちょ、超弩級コメットが、%D$vl3;お、お嬢様の味蕾に直撃です%D$vl4;にゃん%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;」	"Y-yummy Bo-Bo-Meteor Boooowl! ♡ A s-super comet is about to hit your taste buds, Y-Young Lady, meow! ♡"
+26	女性客Ａ	「だはーーー！　かわいーーー！　ちょっと照れてるところがまたツボにー！　目覚めそうっ！」	"Awwww! So cute! And those little blushies on your face make you that much cuter! I could get addicted to this!"
+27	景次	「志乃さん……だいぶ普通に接客できるようになってきたな。なにか問題あるのか？」	"Shino... It looks like she's gotten pretty used to serving customers. Is there some problem with that?"
+28	リリ	「なんで呼んだと思ってんだ、%D$vl1;あるからに決まってるだろ。%D$vl2;ああ、ほらほらアレだ%D$vl3;アレ見ろっ」	"Why else d'you think I called you? Of course it's a problem. Look, right there!"
+29	景次	「？？？　ああ……」	"...? Oh..."
+30	志乃	「はい、%D$vl1;ご注文ありがとうございます、%D$vl2;こちら『スカイフォール定食』です、%D$vl3;ごゆっくりどうぞ」	"Here, thank you for your order! This is your Skyfall Meal Set. Please enjoy!"
+31	男性客Ａ	「志乃ちゃん志乃ちゃん、おまじない忘れてるって、ほら、脳天直撃するヤツ」	"Shino, Shino, you forgot to do the chant. Come on, do that one where the comet strikes my head."
+32	志乃	「え――あの……%D$vl1;ど、どうしてもしないとダメ、%D$vl2;ですか？」	"Huh... Um... Y-you really need me to do the chant, no matter what?"
+33	男性客Ａ	「そ、そりゃ……サービスの一部だし、さっき女性のお客さんにはしてたじゃない？」	"W-well... It's part of the service here, and you did it for that woman just now."
+34	志乃	「そ、%D$vl1;そうなんですけど……あの、%D$vl2;さっきは女性だったから友達感覚でできたというか……%D$vl3;実はあんまり得意じゃなくて……」	"I-I did, but... Um... With female customers I can pretend I'm just playing around with a friend, but... I'm really not very good at this..."
+35	志乃	「――す、%D$vl1;すみません。%D$vl2;や、やりますっ。%D$vl3;そうですよね。お客様は平等、分け隔て無く、%D$vl4;ですよね！」	"...I-I'm sorry. I-I'll do it! You're right. I should treat all customers equally, no discrimination!"
+36	男性客Ａ	「いや……もういいよ。その心意気だけで、お腹いっぱいだ」	"Nah... It's fine. Just the thought of it is good enough for me."
+37	志乃	「え……そ、%D$vl1;そうですか？%D$vl2;　わ、わかりました……%D$vl3;それでは、%D$vl4;失礼します……%D$vl5;あ、%D$vl6;にゃん！」	"Huh... R-really? A-All right... Excuse me then... Oh, meow!"
+38	男性客Ａ	「頑張って！」	"Good luck!"
+39	リリ	「あ%D$vl1;・ざ%D$vl2;・と%D$vl3;・い！」	"THAT. SLY. BITCH."
+40	景次	「いや、あの人の場合アレで天然だから……」	"Um, I think she's just genuinely clumsy..."
+41	リリ	「いやいや、計算だろ、%D$vl1;策士だろ、詐欺師だろ。%D$vl2;だって、%D$vl3;働き始めた当初はわりとフッツーに『コメット直撃おまじない』%D$vl4;してたんだぞ？」	"No, no, she's being calculating - she's a crafty schemer, a swindler. When she first started working here, she had absolutely no problem doing the Comet Strike Spell, y'know?"
+42		アレ、そんな名前なのか。つか、なにかと直撃させたがるなこの店。	So that chant has a name. What is it with these guys and their obsession with 'striking' things?
+43	景次	「志乃さん、義務感からやってるときは怖い物なしなんだけどな」	"Shino doesn't fear anything when she's doing it out of a sense of duty."
+44	景次	「途中で気が抜けて、ひとたび我に返ったりすると、もうダメ」	"But once she gets distracted and realizes what she's actually up to, all hope is lost."
+45	リリ	「あー、%D$vl1;今のアイツはメッキが剥がれた状態って事か」	"Oh, so right now she's showing her true colors?"
+46	景次	「そうそう、だからある程度、仕事の効率に関しては大目に見て欲しいんだけど……どうだ？」	"Yup - so please cut her some slack when it comes to her productivity... OK?"
+47	リリ	「あ？%D$vl1;　なに言ってんの？」	"Huh? What are you talking about?"
+48	景次	「え、志乃さんが恥ずかしがって仕事にならないから、俺を呼んだんじゃないのか？」	"Um, didn't you call me out here, because Shino's not doing her work properly? 'Cause she gets so embarrassed?"
+49	リリ	「ちげーよ、%D$vl1;全然ちげーよ！%D$vl2;　なに見てたんだよおい？」	"No, you've got it all wrong! Where the hell were you looking?"
+50	景次	「？？？　じゃあなんだよ？」	"...? Then what %i1is%id the problem?"
+51	リリ	「見りゃわかんだろっ！%D$vl1;　あの女、%D$vl2;もうすっかり看板娘を背負って%D$vl3;やがんだよ！」	"Can't you figure it out? Just look! That girl is friggin' %i1stealing my position%id as this cafe's poster girl!"
+52	景次	「…………はぁ」	"...Uh... Huh."
+53	リリ	「なんだそのモチモチ以外能の無い饅頭みたいな味気ない返事はぁ！%D$vl1;　こねくりまわし殺すぞっ！%D$vl2;　どう考えたって一大事だろうが！」	"What's with that dull response! You're as bland as a squishy steamed bun with no filling! I'll squish you to death! This is serious business!"
+54	景次	「いや、だからなにが？」	"What do you mean, though?"
+55	リリ	「このままだと、%D$vl1;ウシ乳に店を乗っ取られちまう……！」	"At this rate, Jugs is gonna hijack the cafe...!"
+56	景次	「またそんな呼び名で志乃さんのことを……」	"You're still referring to Shino by that weird nickname...?"
+57	リリ	「んな、%D$vl1;どーでもいいこと気にしてんじゃねーよ。%D$vl2;こっちじゃ、%D$vl3;無駄にデカイ乳のことをそう言うんだろ？」	"Wha-? Forget about that. That's just what you call ridiculously huge boobs on this planet, right?"
+58	景次	「デカければデカい程いいんじゃなかったのかニャンコティア星人」	"Wait, wasn't it 'the bigger, the better' for you Nyancotians?"
+59	リリ	「あ、%D$vl1;ほら見ろ。%D$vl2;ケージ、アレだ！」	"Ah, see! Keiji, that's exactly what I'm talking about!"
+60	景次	「んー？」	"Hmm...?"
+61	子分Ａ	「シノたん、シノたん、エプロン汚レテル、替エ、モッテキタ」	"SHINOTAN, SHINOTAN, YOUR APRON IS DIRTY. I BROUGHT YOU A CLEAN ONE."
+62	志乃	「おー、%D$vl1;ありがとー♪%D$vl2;　子分ちゃん。気が利くね」	"Oh, thanks! ♪ You're so considerate, little guy."
+63	子分Ａ	「……イツモノハ？」	"...NOT GONNA DO THE THING?"
+64	志乃	「あ、%D$vl1;そーだったそーだった。%D$vl2;いいこいいこの頭ナデナデー」	"Oh, right, right. Good boy, good boy! Pat pat!"
+65	子分Ａ	「ドェフェフェフェッ……」	"DWEHEHEHE..."
+66	子分Ｂ	「シノたん、料理デキター、提供ヨロシク」	"SHINOTAN, THE FOOD IS DONE - PLEASE SERVE IT UP."
+67	志乃	「はーい、%D$vl1;ありがとー、%D$vl2;ナデナデー」	"OK, thanks! Pat pat!"
+68	子分Ｂ	「ゴッフェフェフェッ……」	"GWEHEHE..."
+69	子分Ｃ	「シノたん、オシボリ補充シテキター！」	"SHINOTAN, I BROUGHT NEW HAND TOWELS!"
+70	子分Ｄ	「シノたーん、トイレ清掃オワッター！」	"SHINOTAN, I CLEANED THE TOILETS!"
+71	リリ	「ほら見ろ、%D$vl1;子分どもまでも、%D$vl2;シノたんシノたんシノたんシノたん%D$vl3;シノたんシノたんシノたん……！！」	"See? SEE!? Even the underlings are all like 'Shinotan, Shinotan, Shinotan, Shinotan, Shinotan, Shinotan, Shinotan'...!!"
+72	リリ	「シノ……%D$vl1;たん…………」	"Shino... tan..."
+73	景次	「…………？」	"...?"
+74	リリ	「シノたんってなんだよ？！」	"What the heck does 'Shinotan' even mean!?"
+75	景次	「言い過ぎてゲシュタルト崩壊したのはわかったから落ち着け」	"I think the name just sounds funny because they're saying it so often. Calm down."
+76	景次	「結局、志乃さんがお客さんに人気で、子分たちも懐いてしまって、このままだと店を乗っ取られそうだから助けてほしい――ってことか？」	"So basically, Shino is popular with both the customers and the underlings, and you're afraid that she'll take over the cafe at this rate, so you want me to help... Is that it?"
+77	リリ	「最初からそう言ってん%D$vl1;だろ？！」	"That's what I've been saying right from the start!"
+78	景次	「お前の中だけでな」	"In your head, that is."
+79	リリ	「ともかく、%D$vl1;アンタはウシ乳の事をよく知ってるんだろ？%D$vl2;　ならなにか対策ぐらい思いつくだろ？」	"Anyway, you're close friends with Jugs, aren't you? You should be able to come up with some way to stop her."
+80	景次	「いや、そもそも志乃さんに店を乗っ取る気はないと思うけど……」	"Um, I don't think Shino has any plans to take over the cafe in the first place."
+81	リリ	「はあ？%D$vl1;　なに言ってんだ？%D$vl2;　『チョロまかせそうならチョロまかす』、%D$vl3;『据え膳盗らねば海賊の恥』って%D$vl4;言うだろ？」	"Huh!? Are you stupid? Don't they say, 'Steal whatever you can steal,' and, 'Shameful is the pirate who doesn't take what's in front of her'?"
+82		そうだった、忘れがちだけどこいつ宇宙海賊なんだよな。そもそもの価値観が違う。	That's right - I keep forgetting she's a space pirate. Her values are fundamentally different from ours.
+83	リリ	「そしてなにより、%D$vl1;あの野郎、あの格好で客どころか、%D$vl2;子分達にもチヤホヤされてやがんだぞ」	"And most importantly, that bitch is wooing not just the customers, but also the underlings in that get-up!"
+84	景次	「それのなにがいけないんだ？」	"What's wrong with that?"
+85	リリ	「いいか？%D$vl1;　あの服はアタシたち海賊にとっちゃぁ正装――%D$vl2;つまり戦闘服だ。%D$vl3;その状況で、%D$vl4;アタシよりチヤホヤされてるってのは%D$vl5;気にくわねぇ！」	"Don't you get it? These clothes are like formal wear for us pirates. I can't stand how she's getting more attention than me wearing them!"
+86	景次	「――で、どうしたいんだよ？　そもそも、志乃さんは短期のお手伝いなんだから、そのうちお前の天下が回ってくるだろう」	"...So, what do you want to do? Shino's only helping out temporarily, so once she leaves it'll be your turn to rule."
+87	リリ	「ンなお下がり天下なんざに%D$vl1;興味はねぇよ！」	"I hate having to wait my turn!"
+88	景次	「じゃあ、今すぐクビにするとか？」	"So, you're going to fire her now, then?"
+89	リリ	「バッカかオメー、%D$vl1;それじゃあ店が回らなくなるだろ！」	"Are you a moron? We wouldn't be able to keep this place going without her!"
+90	景次	「……ホント、おまえってすがすがしいまでのクズだな」	"...Wow, you're so scummy it's almost refreshing to see."
+91	リリ	「海賊にとっちゃあ有り難い%D$vl1;ふたつ名だな」	"That's the best compliment you can give a pirate - 'scum' is pretty much my middle name."
+92		有り難いふたつ名って――。	The best compliment you can give them...? Seriously?
+93		――うわー、予想以上に似合ってる。	...Whoa. That actually fits her better than I'd have expected.
+94	景次	「もういっそのこと、子分ロボのプログラム書き変えたら？」	"Why don't you just rewrite the underling robots' programming?"
+95	リリ	「はぁ？%D$vl1;　そんな極悪非道なこと%D$vl2;できるかよ。%D$vl3;テメーで言えば性格いじるようなもんだぞ？」	"Huh? As if I'd do something so inhumane. It'd be like havin' someone meddle with your personality."
+96	景次	「あ、そういうのはダメなのか」	"Oh, that's a no-no for you?"
+97	リリ	「あたりまえだろ。%D$vl1;だいたい自分にとって大事なモンってのは、%D$vl2;自分の手でどうにかしねーと意味ねーだろ」	"No shit! And besides, if something's that important to you, you've gotta deal with it yourself! Otherwise there's no point."
+98	景次	「……そうだな」	"...You're right."
+99		不覚にも、その言葉に強く胸を打たれてしまった。	To my surprise, her words actually had a strong impact on me.
+100	景次	「で、俺に志乃さんの攻略法を教えて欲しかったというわけか」	"So, that's why you want me to teach you a way to overthrow Shino?"
+101	リリ	「ああ、%D$vl1;動物でも食べ物でもなんでもいい、%D$vl2;アイツの弱点を教えてくれ」	"Yeah. Tell me what her weaknesses are - I don't care if it's animals or food or whatever."
+102		あ、手段は選ばないんですね。その辺はやはり海賊だ。	Oh. So she's willing to do anything to get what she wants, fair or foul. She really is a pirate in that sense.
+103		――でも、今は宇宙の暴れ者とはいえ、ウチの預かりでもある。	...But this space thug is in our care right now.
+104	景次	「いいか、リリ。お前は今、ボランティアをしている身だ」	"Listen, Lily. You're in the middle of your community service right now."
+105	リリ	「あん、%D$vl1;なんだよ突然？」	"Huh? What's that got to do with this?"
+106	景次	「いいから聞いてくれ。ここであくどい手を使って志乃さんに勝ったとしよう、でも町内で悪評がついて回る」	"Just listen. If you were to bring down Shino using foul play, you'd gain a bad reputation in this town."
+107	リリ	「はん、%D$vl1;悪名？%D$vl2;　上等上等、%D$vl3;海賊にとっちゃぁハクが付くってもんだ」	"Huh? A bad name? Perfect! That'll make me look even more the pirate."
+108	景次	「宇宙ならな。でも、ここは地球だ。それなりのやり方ってのがある。せっかく貯めた好感度を吐き出すこともないだろう」	"That might fly in space, but this is Earth. We have our own ways. You've made yourself pretty popular round here - no need to throw that away."
+109	リリ	「あん？%D$vl1;　なんでわざわざアンタらのルールに合わせなきゃなんないんだよ」	"Huh? Why do I have to follow your rules?"
+110	景次	「逆に考えろ。相手に合わせるんじゃない、“合わせてやる”んだ」	"Think about it the other way round. We're not forcing our rules on you - it'd just be easier for everyone if you'd comply with them."
+111	リリ	「……%D$vl1;ほう？」	"...Oho?"
+112	景次	「いいか、普通に海賊の流儀で勝ってもそれはただの“海賊として”のいつもの勝ちだ」	"Listen, if you beat someone using your pirate ways, all you have is victory 'as a pirate.'"
+113	景次	「けれど、相手のルールに合わせて勝ったら？」	"But how about defeating someone at their own game, by their own rules?"
+114	リリ	「アタシ――%D$vl1;リリ・ルカルサ・シャモーニ個人の力による勝ち、%D$vl2;ということか、%D$vl3;ふふっ」	"You mean that I, the great Lily Lucalusa Shamony herself, should beat her with just my own strength? Hehe."
+115	景次	「そうだ。正々堂々、正面から相手をねじ伏せる女――当然、そんな船長ならみんなが認めるだろうよ」	"That's right. Be the kind of woman to defeat her opponent head-on, fair and square... Everyone would sit up and take notice of that, Captain."
+116	リリ	「くくく……%D$vl1;回りくどい、%D$vl2;回りくどいなぁ、%D$vl3;オイ」	"Heh heh heh... Damn, that's a roundabout way of doing things."
+117	リリ	「でも、%D$vl1;気に入ったぜケージ、%D$vl2;海賊として――%D$vl3;いや、%D$vl4;女としてアタシの方が一枚も二枚も上手だって事、%D$vl5;あのウシ乳に思い知らせてやる！」	"But I like it, Keiji. As a pirate... No, as a woman, I'll show Jugs that I'm a couple of ranks above her!"
+118	景次	「その意気だ、リリ！　お前ならできる！」	"That's the spirit, Lily! You can do it!"
+119	リリ	「あたぼうよ！%D$vl1;　じゃあな！」	"Obviously! See ya!"
+120		意気揚々とリリがフロアに戻っていく。	Triumphantly, Lily returns to the shop floor.
+121		……ふぅ、リリが乗せられやすい性格で助かった。	...Phew. I'm glad that Lily's so easily swayed.
+122		これで、海賊ルールでムチャクチャされずに、少しは穏便に事が進むはずだ。	At least things should proceed without incident, if those 'pirate rules' of hers don't put a spanner in the works.
+123		さて、あとは実際にどうなるか……だな。	Now I just have to wait and see how this all actually plays out.
+124	リリ	「おい、%D$vl1;ウシ乳！」	"Hey, Jugs!"
+125	志乃	「リリちゃんリリちゃん、%D$vl1;今お店の中」	"Lily, Lily! We're in the cafe, remember?"
+126	リリ	「あ――おい、%D$vl1;ウシ乳にゃん！」	"Ah... Hey, Jugs, meow!"
+127		えー、そういう問題なのか。	Huh? Is that %i1really%id the issue here?
+128		そして、もう言われ慣れたのか、志乃さんも“ウシ乳”に関してノータッチになっているし……。	Though I guess Shino's gotten used to the "Jugs" thing; l mean, she's not reacting to it at all anymore...
+129	志乃	「どうしたの%D$vl1;？」	"What's up?"
+130	リリ	「ここに、%D$vl1;[バッシング,3]後片付けが必要なテーブルが２つあるにゃ！%D$vl2;　どちらが早く片付けられるか――」	"There are a couple of tables that need cleaning over here, meow! Let's see who can do it the fa-"
+131	志乃	「あ、%D$vl1;ごめん、%D$vl2;もう片付け終わっちゃった。%D$vl3;リリちゃん、セットお願いねー」	"Oh, sorry, I've already finished cleaning those tables. Lily, could you set them again?"
+132	子分Ａ	「サスガ志乃たん、ボンクラメイドガ、%D$vl1;オ喋リニ、夢中ニナッテイル内ニ、%D$vl2;サット片付ケル手際ノ良サ！」	"THAT'S OUR SHINOTAN! SHE SKILLFULLY CLEARED THE TABLES WHILE THE SLOW-WITTED MAID WAS CAUGHT UP IN CHITCHAT!"
+133	リリ	「ぐにゃにゃにゃにゃ……！%D$vl1;　よし、%D$vl2;次にゃ。%D$vl3;ウシ乳、%D$vl4;こうなったらご主人様にドリンクの提供の早さで勝負――」	"Gnyanyanya...! All right, next, meow! Jugs, let's see who's the quickest at pourin' drinks for our Masters-"
+134	リリ	「にゃああああああ%D$vl1;！！！」	"Meeeeeeew!!!"
+135	志乃	「わ、大丈夫？%D$vl1;　リリちゃん？！」	"Wah, are you OK, Lily!?"
+136	リリ	「にゃぁ……%D$vl1;しくったにゃぁ……」	"Nyo... I messed up, meow..."
+137	志乃	「ん、%D$vl1;怪我はないみたいね。%D$vl2;安心して、%D$vl3;お客さんにも被害は出てないから、%D$vl4;すぐに片付けるから――%D$vl5;タオルお願いー」	"Mm, it doesn't look like you're hurt. And relax, you didn't do any harm to the customers either. I'll clean up right away... Get me a towel, please!"
+138	子分Ｂ	「ハーイタダイマー♪%D$vl1;　ドウゾ、志乃たん♪」	"YES, COMING RIGHT UP. ♪ HERE, SHINOTAN. ♪"
+139	志乃	「ありがと、%D$vl1;今はリリちゃん優先だから、%D$vl2;ナデナデはあとでね」	"Thanks. I'm taking care of Lily right now, but I'll pet you later, OK?"
+140	子分Ｂ	「モチロンデス！」	"NO PROBLEM."
+141	子分Ｂ	「志乃たんハ気ガ利ク、優シイ。%D$vl1;ナノニ、ウチノリリ様（ＸＤ）%D$vl2;トキタラ……」	"SHINOTAN IS NICE AND CONSIDERATE. BUT LOOK AT THE STATE OF LADY LILY... XD"
+142	リリ	「…………%D$vl1;なんだにゃー」	"...What'd you say, meow?"
+143	子分Ｂ	「……プフー」	"...EEP!"
+144	リリ	「だりゃああああ！%D$vl1;　待つにゃああああああ！！%D$vl2;　関節ねじ曲げて蝶々結びにしてやるにゃあぁああ！！」	"Raaaaaawr! Wait right there, meooooow!! I'm gonna twist up your joints and tie your limbs into a bow knot!!"
+145	子分Ｂ	「ニャー、リリ様、オ仕事中デスヨ！」	"MEW, LADY LILY, WE'RE AT WORK!"
+146	リリ	「ああ、従業員の教育も立派な仕事だにゃぁああ！　待て待て待つにゃあああ！」	"Yes, and %i1educating%id my employees is part of my job, meow! Wait, wait, wait, meoooooow!"
+147	志乃	「リ、リリちゃん、子分ちゃん、走り回ったらあぶな――」	"L-Lily, and you underlings, it's dangerous to run aroun-"
+148	ユニィ	「何事ですか、%D$vl1;騒がしい――」	"What's going on? It's so noisy..."
+149	リリ	「あ――%D$vl1;ちょぉっ――！！？」	"Ah-!? Wai-!!?"
+150	景次	「危ないっ！！」	"Watch out!!"
+151	ユニィ	「――ッ！？」	"...!?"
+152	リリ	「にぎゃああああ！！」	"Ngyaaaaaah!"
+153		――ぶつかる寸前、ユニさんの腕を引き抱き留める。	I grab onto Yunie's arm and catch her before the two can collide with each other.
+154		その脇で、避けようと勢い余ったリリが子分ロボ共々壁に突っ込んだ。	Instead, in trying to avoid Yunie, Lily and the underling robot slam straight into the wall next to us.
+155	景次	「大丈夫ですか？」	"Are you OK?"
+156	ユニィ	「――あにゅ」	"...Oof."
+157		なんか今すごい可愛い声が聞こえたぞ。そして、柔らかい。あと、悲鳴。	That voice just now was super cute - and so soft! Eep.
+158	ユニィ	「これは――この、%D$vl1;熱い抱擁は……%D$vl2;子作りチャンス到来？」	"This... um, passionate embrace... Is this our chance to mate?"
+159	景次	「違うッ！」	"No!!"
+160		名残惜しさよりも先に、今すぐ離れなければという本能が勝る。	I don't want to let go, but my instincts are telling me that I need to get away from her as soon as possible.
+161		……本当に惜しいことをしたが、危険でもあった。	...It's a shame, but she's a real danger.
+162	志乃	「ユニちゃん%D$vl1;大丈夫？」	"Yunie, are you OK?"
+163	ユニィ	「はい、%D$vl1;物陰から突然出て来た%D$vl2;景次様に激しく求愛行動をされて動悸が著しく反応している%D$vl3;以外は」	"Yes, although my heart is beating very rapidly after Master Keiji's sudden appearance, and his aggressive attempts at courtship."
+164	志乃	「その割には普通の%D$vl1;顔に見えるけど――」	"Considering all that, you look pretty unfazed..."
+165	ユニィ	「顔ではなく%D$vl1;別の箇所に出るタイプ%D$vl2;ですので」	"I'm not the type to let my excitement show - at least, not on my face."
+166	志乃	「あー……%D$vl1;腋汗とか気になるよね……」	"Ohhh... Yeah, underarm sweat can be so annoying, can't it...?"
+167		多分違う。けど、大惨事になるから突っ込まない。	I don't think that's what she meant. But I don't want to turn this into even more of a calamity, so I'm not about to point it out.
+168	ユニィ	「ところで、%D$vl1;これはなんの騒ぎですか」	"By the way, what's all this fuss about?"
+169	リリ	「にゃんが%D$vl1;ーーーーー！！」	"Meowwwwgh!!"
+170	景次	「お、復活した」	"Oh, she's alive."
+171	リリ	「くっそぉぉ！%D$vl1;　やることなすこと裏目裏目裏裏目っ！%D$vl2;　もうめんどくさいにゃー！」	"Dammit! Everything I try to do backfires on me! I'm sick of it, meow!"
+172	志乃	「リリちゃん、大丈夫？%D$vl1;　ケガはない？」	"Lily, are you OK? Are you hurt somewhere?"
+173	リリ	「情けは無用！%D$vl1;　そうやって、%D$vl2;チマチマ好感度稼ぎをするのも%D$vl3;もうお終いだニャ！」	"I don't need your sympathy! I'm not letting you win popularity in that sneaky way of yours anymeowre!"
+174	志乃	「リリちゃん？」	"Lily?"
+175	リリ	「志乃、%D$vl1;こうなったらどちらがこの店一番のメイドか%D$vl2;“ニャンコティア・メイド十番勝負”で%D$vl3;勝負だにゃ！」	"Shino, it's come to this: a best-of-ten Nyancotian Maid Duel, to determine once and for all who's the number one maid at this cafe!"
+176	志乃	「！！？」	"...!!?"
+177	景次	「！！？」	"...!!?"
+178	志乃	「ニャ、%D$vl1;ニャンコティアメイド十番勝負！？」	"B-Best-of-ten Nyancotian Maid Duel!?"
+179	景次	「――って、なんだそりゃ？」	"...What the heck is that!?"
+180	ナレ	「説明しよう！　ニャンコティア・メイド十番勝負とは、ニャンコティア星に住む、ニャンコニアの一部海賊に伝わる独特の決闘方法である！」	"Allow me to explain! A 'best-of-ten Nyancotian Maid Duel' is a means of dueling peculiar to a certain group of pirates from the land of Nyanconia, on Nyancotia!"
+181	ナレ	「メイド服が正装とのたまうこの痛い海賊は、稼業の腕と同じぐらいにメイドとしての腕を重視している」	"These gaudy pirates, who claim that their maid outfits are a formal uniform, consider their abilities as maids to be just as important as their pirating skills."
+182	ナレ	「故に、メイド作法を知らぬ者は、宇宙レーザーザメの餌になるという過酷な決闘なのである！」	"Those unfamiliar with maid etiquette therefore meet with a most cruel fate: they are fed to the space laser sharks!"
+183	ナレ	「試合内容は至ってファジー！　選ばれた審査員によってお題が出され、その都度多数決投票が行われるのである！」	"The details of the contest are extremely hazy! The judging panel sets a challenge for each of the ten matches, and the winner is decided by a majority vote!"
+184	ナレ	「そうして十番勝負を勝ち越せば勝利！　引き分けの場合はサドンデスの延長戦となる！」	"The maid with the most wins after ten matches will be crowned the winner! If there's a draw, the competition is extended with a sudden-death round!"
+185	ナレ	「そもそも、メイドの腕などという数値化しにくいものを決闘とする時点で無謀なのだ！　ならば審査方法もそれに準じて然るべきものとなり、自然と勝負は審査員選びから始まっているといえなくもないというか、ぶっちゃけ金がものをいう弱肉強食の競技なのである！」	"It's hard to quantify a maid's skills to begin with, so it's rather a rash choice of battle! The judging is just as ill-conceived; you could say that's where the anarchy begins. It's every maid for herself, and money speaks louder than words!"
+186	ユニィ	≪――というわけで、%D$vl1;殺意満点の日差しの元、%D$vl2;コミットコメットへようこそ皆々様。%D$vl3;大変長らくお待たせいたしました≫	<<...Ladies and Gentlemen, welcome to Commit Comet - thank you for braving this killer sunshine. We sincerely apologize for the delay.>>
+187	ユニィ	≪今回の決闘は、ここ斑馬町商店会グループ所属、コミットコメット特別会場にて行いたいと思います≫	<<Today's duel will take place in this special event space in Commit Comet, in affiliation with the town's Chamber of Commerce.>>
+188	ユニィ	≪判定はこちらにおわします抽選で無作為に選ばれた５名。%D$vl1;そして、ご観覧の皆様には、%D$vl2;この決闘の証人となっていただきます≫	<<The outcome of the duel will be determined by five judges, selected randomly via a lottery, and all of you in the audience will serve as witnesses.>>
+189	ユニィ	≪なお、本日の決闘はコミットコメット主催、%D$vl1;斑馬町協賛でお送りしております≫	<<Today's duel is sponsored by Commit Comet, with the gracious support of all of Hanma Town.>>
+190	ユニィ	≪よって、%D$vl1;“決闘のあとは是非『巽湯』へお越しくださぁーい%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;”――%D$vl2;といった感じで、突如不自然な宣伝が入りますことを%D$vl3;ご了承ください≫	<<So please be warned that you may suddenly hear strange interjections like, 'Please visit Tatsumi Baths after the duel! ♡' and other things to that effect.>>
+191	ユニィ	≪それでは、第１試合の準備が終わるまで、%D$vl1;しばし魚政のご主人による素人落語――%D$vl2;“目黒の秋刀魚”をお楽しみください≫	<<Anyway, until the preparations for the first match are complete, please enjoy Mr. Uomasa's amateur rakugo performance: 'Mackerel Pike of Meguro.'>>
+192	花屋	「おーい、志乃ちゃーん、なんだかよくわからないけれど、斑馬町代表として、宇宙人に負けるんじゃないわよー！」	"Hey there, Shino - I don't really understand what's going on. but you're representing Hanma Town here, so don't go losing to some alien!"
+193	志乃	「そんなプレッシャーかけないでよ……」	"Please don't put that kind of pressure on me..."
+194	八百屋	「おいおいリリ助、えらい自信みたいだが、お前給仕の仕事なんてできんのかよ？」	"Hey, hey, Lilysuke, ya look mighty confident, but d'ya have any idea how to actually serve customers?"
+195	リリ	「うっせぇ、%D$vl1;アンタこそ店はどうしたんだよ？%D$vl2;　サボって来てんじゃねーぞ？！%D$vl3;　鼻に秋刀魚ねじ込み殺すぞっ！」	"Shut it! Why don't you worry about your own store? You're skipping work to be here, aren't you!? I'll stuff a mackerel pike up your nose and kill ya!"
+196	景次	「……あーあ、向こうは今にも場外乱闘始めそうだな」	"...Ahh, it looks like a ring-side fight could break out any minute."
+197		祝日とはいえ真っ昼間。なのにそこそこ町の面子が揃っているのがなんともはやである。	It's the middle of the afternoon on a holiday, and yet the entire town seems to have gathered here, surprisingly enough.
+198		すっかり人が集まってることに苦笑しながら志乃さんの方に向き直る。	I smile wryly at the assemblage of people here, before turning to look at Shino.
+199	志乃	「なんか、%D$vl1;あれよあれよと大事になっちゃったねぇ……」	"This seems to have turned into a big event all of a sudden..."
+200	景次	「みんな祭り好きだからなぁ……」	"Well, this town loves its festivals, and things like that..."
+201	奏	「まあ、%D$vl1;田舎だから娯楽も少ないし、%D$vl2;こういうちょっとしたことでもとにかく全力でお祭り騒ぎにしちゃうのよねぇ」	"There isn't much entertainment to be found here in the countryside, so people tend to turn the smallest things into huge festivities."
+202	景次	「ほんと、こういうときだけ集まりいいですよね――」	"Yeah, it's only at times like these that you can guarantee everyone'll turn up..."
+203	景次	「……って、奏さん、来てたんですか」	"...Wait, Ms. Kanade, you're here too?"
+204	奏	「あれー？%D$vl1;　思ったよりも反応薄くないかしら？%D$vl2;　もっと驚いてヨォー」	"Huh? Your response is more lukewarm than I thought it'd be. You should act more surprised!"
+205	景次	「もはや、向こうに戻ってる方が驚くレベルで出没するじゃないですか。あと、抱きつかない」	"You show up so often nowadays that it'd be more surprising if you %i1weren't%id here. And don't hug me like that."
+206	奏	「ふふふ、%D$vl1;はーい。%D$vl2;もう、照れちゃって可愛いなぁ。%D$vl3;ねえ、志乃ちゃん」	"Hehehe... OK. Aww, you're so cute when you're embarrassed. Right, Shino?"
+207	志乃	「奏さん、%D$vl1;そのへんにしておかないと景くんの目、%D$vl2;すっごい冷めてますよー……」	"Ms. Kanade, I think it's best if you leave it there. Kei's getting a cold look in his eyes..."
+208	奏	「ふふふ、%D$vl1;安心して志乃ちゃん%D$vl2;“これはこれで”%D$vl3;というヤツよ」	"Hehehe, don't worry, Shino. We can save this for another time."
+209	景次	「昼間から飲んでるんですか？　いや、すみません、正常運転でソレでしたね？」	"It's only the early afternoon and you're drunk already? Wait, sorry, that's pretty normal for you, isn't it?"
+210	奏	「やーん、%D$vl1;もう、%D$vl2;つれない・ナ☆」	"Oh my, someone's being a meanie. ☆"
+211	景次	「はぁ……」	"Uh... Huh..."
+212	志乃	「でも、%D$vl1;十番勝負ってなにするんだろうね？」	"But really, I wonder what our ten tasks in this duel will be?"
+213	景次	「え、聞いてないんですか？」	"What? You haven't heard?"
+214	志乃	「うん、%D$vl1;お題は審査員の人が出すんだって。%D$vl2;だから司会のユニちゃんですら知らないの」	"No, they just said that the judges will give us a set of challenges. Not even Yunie knows what they'll be, even though she's the emcee."
+215	景次	「なんともテキトーな決闘だなぁ……」	"What a shoddy competition..."
+216	奏	「うーん、%D$vl1;なににするか迷っちゃうわねぇ……」	"Hmm... What shall I have you do...?"
+217	景次	「なんで奏さんが――って、まさか！」	"Why would you... Wait!"
+218	奏	「ピンポーン！%D$vl1;　私、%D$vl2;審査員やります♪」	"Ding ding ding! I'm one of the judges. ♪"
+219	景次	「…………」	"..."
+220		なんだろう、全体的に嫌な予感がする。	Huh. I've got a very bad feeling about this.
+221	奏	「ね、ね、志乃ちゃん、%D$vl1;勝った賞品はなあに？%D$vl2;　決闘というぐらいだから、%D$vl3;メイドとしてのプライド以外にもなにか賭けているのよね？」	"Say, Shino, what do you get if you win? If it's a duel, there must be something on the line besides your pride as a maid, right?"
+222	志乃	「はい。%D$vl1;まあ軽い罰ゲームみたいなのですけど」	"Yeah. Well, it's more that there are some mild forfeits in place for the loser."
+223	奏	「なになに？%D$vl1;　その内容によっちゃあ奏さん、%D$vl2;志乃ちゃんに肩入れするのもやぶさかじゃないよぅ？%D$vl3;　うふふふふ……」	"What, what? Depending on what the prize is, your dear Ms. Kanade might be willing to show a little bias towards you, OK? Heh heh heh heh..."
+224	志乃	「それを聞いた途端に教えたくなくなりました……」	"Hearing that makes me even more reluctant to tell you anything..."
+225	奏	「やーん、いーけーずぅー♪%D$vl1;　おせーておせーて？%D$vl2;　全力えこひいきしてあげるから！」	"Oh, you big meanie! ♪ Tell me, tell me! I'll do everything I can to help you out!"
+226	志乃	「もー、いい大人がズルを強要とか――%D$vl1;というか、%D$vl2;奏さん、%D$vl3;そんなに抱きついたら皺になりますからー」	"Geez, you're supposed to be a responsible adult - don't force me to cheat... And my dress is going to crease if you keep hugging me this tight."
+227	奏	「んもー、%D$vl1;景次くんも志乃ちゃんも、%D$vl2;すっかり冷たくなって……%D$vl3;奏さんサミシイ。%D$vl4;カムバックあの甘えん坊だった日々」	"Oh dear, you've both grown so cold... It makes poor Ms. Kanade feel so lonely. I long for the days when you'd let me pamper you."
+228	景次	「勝手に過去をねつ造しないでください」	"Please don't make up things that didn't happen."
+229	志乃	「やっぱり奏さん、%D$vl1;ちょっと飲んでますよね？」	"You've had quite a bit to drink, Ms. Kanade, haven't you?"
+230	奏	「…………ほら、%D$vl1;お祭り事だし？」	"...Well, it %i1is%id a special occasion today, you know?"
+231	景次	「なに開き直って親指立ててんですか。誰だよ、この人審査員に選んだの！」	"What's with that earnest thumbs-up? Who the hell chose this woman to be a judge!?"
+232	ユニィ	「さて、%D$vl1;魚政のご主人によるサゲがダダスベリの空気の中ですが、%D$vl2;そろそろ時間なので準備をお願いします。%D$vl3;審査員の方もお席へ」	"The audience reaction to Mr. Uomasa's story seems to have died down, but it's almost time to start the duel, so let's get ready. Judges, please take your seats."
+233	奏	「はいはーい。%D$vl1;ふたりとも、%D$vl2;それじゃーねー」	"OK, OK. See you two later!"
+234	志乃	「はーい。%D$vl1;……といっても、%D$vl2;なんの準備をすればいいのやら」	"OK. ...How exactly should I 'get ready' though?"
+235	景次	「全くですね」	"No idea."
+236		苦笑しつつ、会場を見る。	We look over at the stage apprehensively.
+237		適当に喫茶店内に作られた舞台だけど、なかなかどうして凝っている。	It's only a little dais, hastily constructed inside the cafe, but I still feel tense for some reason.
+238	景次	「でも、志乃さん、よく決闘を受ける気になりましたね。俺、断ると思ってたのに」	"I'm surprised you even accepted her challenge, Shino. I was sure you'd refuse."
+239	志乃	「んー、%D$vl1;聞いたときは断ろうと思ったよ？%D$vl2;　でも、リリちゃんが必死で……%D$vl3;本当に、%D$vl4;負けたくないって顔してたから」	"Hm... I did think about turning her down at first. But Lily was so desperate... She looked like she was really determined not to lose."
+240	志乃	「だから、%D$vl1;本気には本気で応えてあげなきゃって」	"And I felt like I had to respond to that determination of hers in kind."
+241	景次	「……志乃さんらしいですね」	"...That's so like you, Shino."
+242	志乃	「そんなことないよ。%D$vl1;ただ単に、%D$vl2;自分が本気の時に相手をしてもらえなかったら寂しいなぁって%D$vl3;いうだけだよ」	"No, it's not. I just thought how sad %i1I'd%id feel, if my rival didn't accept a challenge I was passionate about."
+243	景次	「ますます志乃さんらしいです」	"That sounds even more like you."
+244	志乃	「えー、なにそれー。%D$vl1;もー、%D$vl2;景くん変なこと言ってからかわないでよぉー」	"Huh? What on earth do you mean? Geez, don't say weird stuff just to tease me, Kei..."
+245	景次	「あははは……」	"Ahahaha..."
+246		相手の本気に本気で応えたい。そういう単純だけど、強い信念は本当に彼女らしいと思う。	She wants to acknowledge the sincerity of her rival's challenge. That simple - yet powerful - sentiment really is just Shino in a nutshell.
+247		そういうところ、ちょっと尊敬している。	It's a side of her that I rather respect.
+248		まあ、今回はメイドで決闘という、よくわかんない空回りかたしてるけどさ。	Though this whole maid duel thing is kind of confusing and, frankly, pointless.
+249	景次	「そういえば、リリが勝ったときの賞品はなんなんですか？」	"By the way, what does Lily get if she wins?"
+250	志乃	「賞品というか……%D$vl1;わたしがメイド服を脱ぐことだって」	"She won't receive a prize or anything... But I'll have to remove my maid uniform."
+251	景次	「え――」	"Huh...?"
+252	景次	「――脱衣？」	"...Like a strip show?"
+253	志乃	「え――ち、%D$vl1;違う違う！%D$vl2;　景くん、お店！%D$vl3;　お店での話！」	"Whaaaat!? N-no, no! Kei, I'm talking about work! Here at the cafe!"
+254	景次	「――店でストリップ？」	"...A strip show here at the cafe?"
+255	志乃	「違うよぉ！%D$vl1;　メイド服を着ずにお手伝いするということ！」	"No! I mean that I wouldn't be allowed to wear a maid outfit when I help out here anymore!"
+256	景次	「……ああ、そういう」	"...Oh. That's what you meant."
+257	志乃	「なんでそんなにあからさまにガッカリするかなぁ……%D$vl1;今更、%D$vl2;わたしが脱いでも興味ないくせに」	"What's with that blatant look of disappointment...? I bet you wouldn't even be interested if I put on a strip show."
+258	景次	「シチュエーション次第、という面はありますね」	"Well, it'd depend on the situation."
+259	志乃	「そーなんだ、シチュエーション次第……%D$vl1;なんだ……%D$vl2;そっかそーなんだ景くん……」	"I see, so it would 'depend on the situation'... Aww... I see, so that's how you feel, Kei..."
+260		そこで納得されたらこれ以上からかいにくいなぁ……。	It's hard for me to tease her if she's just going to let stuff like that slide...
+261	景次	「で、志乃さんが勝った場合はなんなんですか？」	"So what happens if %i1you%id win?"
+262	志乃	「あ――%D$vl1;えへへ、%D$vl2;さっきも奏さんにも言ったけど秘密。%D$vl3;でも、%D$vl4;もし勝てた時は、%D$vl5;景くんにも手伝ってもらうから%D$vl6;ね？」	"Ah... Ehehe, like I just told Ms. Kanade, it's a secret. But if I win, I'm going to need your help, OK?"
+263	景次	「うい、わかりました」	"Oh, sure."
+264		内容は知らないが、志乃さんが言うからには無茶なことではないだろう。	I don't know what it could be, but given that this is Shino we're talking about, I can't imagine it being anything too out of the ordinary.
+265	ユニィ	≪それでは、%D$vl1;ただいまより第１試合を始めたいと思いますので、%D$vl2;決闘者の方は段上へお上がりください≫	<<All right, let's get the first match underway. Would both contestants please come up to the stage?>>
+266	志乃	「あ、%D$vl1;呼ばれちゃった。%D$vl2;行ってくるね、%D$vl3;景くん」	"Ah, I'm up. I'll be back soon, Kei."
+267	景次	「はーい」	"OK."
+268	志乃	「もぉ、%D$vl1;気の抜けた返事だねぇ。%D$vl2;頑張ってとか応援してるとかないの？」	"Geez, what a lukewarm response. You're not going to wish me luck or tell me to 'do my best,' or anything?"
+269	景次	「志乃さんならいつも通りで大丈夫ですよ」	"You always do your best, so I know you'll be fine."
+270	志乃	「――――」	"..."
+271	志乃	「うん%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;」	"Yeah. ♡"
+272		志乃さんを見送り、壇上にメイドがふたり上るのを眺める。	I see Shino off, and watch the maids as they step up onto the stage.
+273	リリ	「ふっふっふっ、%D$vl1;今日ここに集まったみんなが%D$vl2;知ることになるだろう。%D$vl3;誰が一番のメイドかってことを%D$vl4;ねぇ！」	"Hehehe, everybody who's gathered here today will know who the number one maid is!"
+274	志乃	「あはは……と、%D$vl1;とりあえず、%D$vl2;お互いケガのないように頑張ろうね」	"Ahaha... A-anyway, let's both of us take care, OK?"
+275		さあ、決闘が始まる――。	And so, the duel begins...
+276	ユニィ	≪第１試合はスタンダードなところで入店の接客勝負です≫	<<The first task is a standard one: greeting customers as they enter the cafe.>>
+277	奏	≪店の第一印象を決める場面ですからね、基本にして最重要ともいえる項目ですねー≫	<<It's what provides customers with their first impression of the cafe, so it's arguably a pretty crucial role.>>
+278	ユニィ	≪公正を期すために、ウチのロボ従業員にカメラを持って入店したという体でお出迎えをしていただきます≫	<<To ensure impartiality, we'll have one of our robot employees enter the cafe with a camera, and they'll play the part of a customer.>>
+279	奏	≪その様子を、こちらの大型モニタで見ていただくということですねー≫	<<And that also means you can all watch how it goes up on the big screen over here.>>
+280	ユニィ	≪では、先攻、阿久根志乃選手宜しくお願いします！≫	<<Now then, introducing our first challenger: Shino Akune!>>
+281	志乃	「は、はいっ！」	"Y-yes!"
+282		言われ、志乃さんが所定の位置につく。……というか、なんで奏さんが解説してるんだ？	At Yunie's prompting, Shino makes her way to the designated spot. ...But why is Ms. Kanade doing the commentary?
+283	志乃	「お帰りなさいませ、ご主人様。今日は暑いですから、ゆっくり涼んでいってくださいね」	"Welcome home, Master! It's really hot outside today, so please take some time to relax and cool down."
+284	ユニィ	≪ここで、さりげなく冷たいおしぼりを差し出す志乃選手。%D$vl1;あと、カメラは一部に寄りすぎです≫	<<Contestant No. 1, Shino Akune, casually hands over a cool, wet towel. And it appears that the camera is zooming in rather too much on a particular area.>>
+285	奏	≪おしぼりは席に着いてから渡すのが[セオリー,1]定石ですが、あえて入り口で渡すことで一息つける。これは実家に帰ってきたときの安心感がありますね≫	<<Standard practice would be to give the customer a towel to wipe their hands with at their table, but by doing it at the entrance, they're able to relax right away. It provides a sense of security - almost like you're returning to your own home.>>
+286	ユニィ	≪玄関で“おかーさん、タオルー”というヤツですね。%D$vl1;だから寄りすぎです≫	<<So it's like saying, "Mom! Get me a towel!" when you walk in the door, right? That camera's still too close.>>
+287	奏	≪その後の客席への案内もスムーズに済ませ、メニュー提供までほどよい距離感の接客が続きましたね≫	<<She smoothly guides the customer to their seat, keeping a proper distance until it's time to present them with the menu.>>
+288	ユニィ	≪これは高得点が期待されますね。これを越えるには、リリ選手にはさらなる手が求められそうです。それでは、後攻のリリ選手宜しくお願いします≫	<<Shino can expect a high score for this. Lily, our next contestant, would need to show an even greater degree of skill to surpass her. Lady Lily, please stand by.>>
+289	リリ	「お帰りなさいませ――%D$vl1;って、ふん、ご主人、よくのこのこ戻ってこれたにゃぁ！」	"Welcome home... Hmph, Master, you've got some nerve, coming here again, meow!"
+290	ユニィ	≪おーっと、リリ選手、いきなりコップの中の水をぶっかけたぁ！≫	<<Oh my! Contestant No. 2 suddenly pours a cup of water on the customer's head!>>
+291	奏	≪これは……志乃選手とは違う角度で、涼をとらせる作戦……なのでしょうか？≫	<<That's... a very different approach to the one Shino took, but it is an effective way of cooling the customer down... I guess?>>
+292	ユニィ	≪ありえますね。ですが、上回ろうとしてその方法が直接水をぶっかけるというスタイル！　実に脳味噌ストロングであります≫	<<That may be. In any case, she's opting for the strategy of pouring the water directly on the customer's head, in the hope of outdoing Contestant No. 1, Shino! She's incredibly quick-witted that way.>>
+293	リリ	「別に席に座って欲しいわけじゃないんだけど、空いてるから仕方なく案内してあげてるんだからにゃ？！」	<<Not that I want you to sit down or anything, but we've got some open tables, so I guess I've got no choice but to show you to one. Got it, meow!?>>
+294	ユニィ	≪ツンデレ！　謎のツンデレ設定が入りました！　リリ選手、なぜこの大一番でそのようなトリッキーな接客を試みたのか？！≫	<<Tsundere! For some strange reason, she's playing the tsundere card! Why did Contestant No. 2 decide to try out such a tricky approach in the very first round!?>>
+295	奏	≪うーむ、意気込みすぎてるみたいですねー。先ほどのぶっかけもツンデレの延長線上でしょう。客のニーズにハマれば強いのですが……≫	<<Hmm... It seems like she's trying too hard. Pouring the water on the customer's head was probably an extension of the tsundere act. If that's what the customer %i1wants%id, it can be effective, but...>>
+296	ユニィ	≪ここで試合終了のホイッスルです。審査員の投票に入ります≫	<<That's the whistle signaling the end of the first round. The judges will now cast their votes.>>
+297	ユニィ	≪第１試合！　入店のご挨拶勝負！　審査の結果――≫	<<Well that concludes our first match - greeting the customers! Our results show...>>
+298	ユニィ	≪勝者、阿久根志乃選手ーッ！≫	<<That the winner is Contestant No. 1, Shino Akune!!>>
+299	志乃	「え……あ、ありがとうございます」	"Huh...? Th-thank you."
+300	リリ	「にゃんでにゃあああああああああああ！！！！」	"Why, meoooooooooooooooow!!!?"
+301	奏	≪うーん、志乃選手の勝利というよりは、リリ選手の自爆ですね。ツンデレメイドとはいえ、最初に水をぶっかけるのはどうかと……≫	<<Hmm, it's not so much Shino's victory as it is self-destruction on your part, Lily. Even if you're playing a tsundere maid, pouring water on your customer's head right away is a questionable choice...>>
+302	ユニィ	≪物理的な被害が出ると萌えも冷めてしまいますしね。さあ次！≫	<<And that moe appeal dries up pretty quickly when any physical damage is done. Now then, on to the next match!>>
+303		ソッコーで負けてるじゃないか……あと、奏さんホント普通に解説してんのね。	She's already losing... And Ms. Kanade really is doing the commentary, as if it's second nature to her.
+304		――という具合に決闘（？）は進み……。	...The duel (?) continues in the same fashion...
+305	リリ	「にゃああああ！！　なんでにゃあああ！？」	"Meeeeeew!! Whyyyyyyy!?"
+306	リリ	「異議あり%D$vl1;異議あり%D$vl2;異議ありにゃーーーーー！！」	"Objection, objection, objection! Meooooooow!!"
+307	リリ	「ああめんどくせぇ！%D$vl1;　さっさと出すもの出せってんだよ！」	"Aaaah, this sucks! Hurry up and get this over with!"
+308	ユニィ	≪第１０試合終了！　結果は６対４！　ニャンコティア・メイド十番勝負、勝者は阿久根志乃選手に決まりました！≫	<<And that's the end of the tenth round! The score is 6-4! The winner of this best-of-ten Nyancotian Maid Duel is Contestant No. 1, Shino Akune!>>
+309	リリ	「に゛ゅああああああああああああ――！！！」	"Nyuooooooooooooooooooo!!"
+310	志乃	「あ、ありがとうございます、あはは……」	"Th-thank you very much, ahaha..."
+311	奏	≪いやぁ、リリ選手にとっては地球はアウェイということで苦しい戦いでしたが、善戦したんじゃないでしょうかー。とゆーか、私はリリちゃんのスタイル好きよ？≫	<<Well, Lily must have struggled being so far away from her home turf, but she put up a pretty good fight, don't you think? I kind of like her style.>>
+312	リリ	「分かり易い慰めはメイドにとって万死に値するにゃー！！」	"You're obviously just trying to console me. For a maid, that's a fate worse than death, meow!!"
+313	ユニィ	≪マジお労しやです、リリ様≫	<<You have my sincerest sympathies, Lady Lily.>>
+314	リリ	「すかさずマイク越しにマジ憐れみぶっ込んでくんじゃねーにゃ！　相変わらず容赦ないニャねぇ！　にゃあああああ――！」	"Don't you friggin' offer me your 'sincerest sympathies' over the microphone for everyone to hear, meow! You're merciless! Meeeeeeeeeew!"
+315	志乃	「あの、リリちゃん、お疲れ様」	"Um, Lily, nice match back there."
+316	ユニィ	≪おおっと、ここで志乃選手から、リリ選手へねぎらいの握手です！　これにどう応えるリリ選手――！！≫	<<Oh my! Contestant No. 1 is offering her competitor a post-game handshake! How will Contestant No. 2 respond!!?>>
+317	リリ	≪フン――ッ！≫	<<HMPH!>>
+318	奏	≪おおーっと、払いのけましたー！≫	<<Ohh, she brushed her hand away!>>
+319	奏	≪かと思えば、そこからの大の字ですねー。これは大人げない！≫	<<No, wait, now she's sprawled out on the floor! What a childish move!>>
+320	ユニィ	≪大変ご立腹＆拗ねているときに見られる行動ですね。……こんな痴態を見られては今後の営業に悪影響が……最悪観客へのニャーニャー剤投与を急がねば……≫	<<It's a card she plays when she's sulking in anger. ...Might this have a negative impact on our business...? Worst case scenario, I'll have to quickly distribute some Meow Meow Drug to everyone in the audience...>>
+321	リリ	「うるさいにゃ、うるさいにゃ、うっるさいにゃあああああ！　もう殺せにゃ！　メイドとして負けたら、もう生きている価値もないにゃぁ！」	"Shaddup, shaddup, shaddup, meoooow! Kill me nyow! I've failed as a maid - life's just not worth living!"
+322	ユニィ	≪負けた上にこの痴態、さすが負けん気だけは宇宙一のリリ様、厄介――信念を貫き通しますね≫	<<She's not only lost - she's now throwing a tantrum. Lady Lily is the most competitive person in the universe, which can be a real pain in the- What I mean to say is, she holds fast to her beliefs.>>
+323	志乃	「リリちゃん……」	"Lily..."
+324	奏	≪志乃選手、再び優しくリリ選手に歩み寄ったぁ。完っ全に子供を相手にするときの姿勢ですねぇ！≫	<<Contestant No. 1 has gingerly approached her rival a second time. It's the exact same stance she adopts when she's dealing with young children!>>
+325	ユニィ	≪キンコンカンコーン、“爽やかな汗を流したい方は、是非『巽湯』へ！　今なら湯上がりにフルーツ牛乳を１本サービス！　これは沈まねば！”≫	<<Ding dong, ding dong! "If you want to wash off that sweat and refresh, please head for Tatsumi Baths! Visit now, and get a free bottle of fruit milk after your bath! Don't miss out!">>
+326	ユニィ	≪失礼、観客の好感度マックスの時に宣伝を入れろと、巽湯の主人から催促がありましたので≫	<<Excuse me for that. However, the owner of the bathhouse asked me to stick in his commercial when the audience's excitement was at its peak.>>
+327	志乃	「……えと、リリちゃん、この決闘はわたしの勝ちって事でいいんだよね？」	"...Um, Lily, are you going to acknowledge that I won this duel?"
+328	リリ	「ああ、煮るなり焼くなり好きにしろ」	"Sure, boil me, fry me, do whatever you want with me."
+329	志乃	「そこまではしないけど……でも、わたしが勝ったらのお願いはおぼえてるよね？」	"I'm not going to go that far... But you do remember what you promised if I won, right?"
+330	リリ	「う…………さて、なんのことやら――」	"Um... I wonder what you're talking about..."
+331	志乃	「おぼえてるよね？」	"You remember, don't you?"
+332	リリ	「…………」	"..."
+333	志乃	「ん？」	"Mm?"
+334	リリ	「……………………………………ハイ。覚えてます」	".........Yes, I remember."
+335	志乃	「そっかそっか。じゃあ、約束は果たしてね、船長さん%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;」	"Good, good. Then make sure to keep your promise, OK, Captain? ♡"
+336	リリ	「にぎゃあああああ！！　わかった、わかったよぉ！　やってやらぁなぁ！」	"Ngyaaaaaah! All right, all right! I'll do it!"
+337	志乃	「ふふ、良かった」	"Hehe, great."
+338	志乃	「それじゃー景くん、%D$vl1;あとはよろしくね？」	"OK then, Kei, can you take care of this for me?"
+339	景次	「…………え、俺？」	"...Huh, me?"
+340		完全に油断していた俺は、リリと同じぐらい間抜けな声をあげてしまった。	My guard down, I let out a noise that rivals Lily's in stupidity.
+341		そういえば、志乃さんが勝ったら俺にも協力してもらうって言ってたっけ……。	Come to think of it, Shino did say she would need my help with something if she won...

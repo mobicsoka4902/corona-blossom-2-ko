@@ -1,0 +1,96 @@
+0		神様、わたしのお願いを聞いてください。	God, please hear my prayer.
+1		あつかましいお願いです、わがままなお願いです、きっとよくあるお願いです。	It's a shameless, selfish request; I'm sure it's one you hear all the time.
+2		あなたにとって、つまらないお願いだと思います。	You'll probably think it just a silly little wish.
+3		けれど、聞いてください。	But please listen, all the same.
+4		わたしにとって、大事なお願いなんです。	This is very important to me.
+5		わたしの願いは叶えなくていいんです。聞いてくれるだけでいいんです。	You don't need to grant my wish. All you have to do is listen.
+6		だって、他の誰にも言えないから。	Besides, you're the only one I can tell.
+7		正直に言えば、聞いてくれるなら誰だっていいんです。	I mean, as long as there's someone who'll listen, I don't care who hears it.
+8		けれど、その誰かが他にいない。	But there is nobody else.
+9		だから聞いてください、神様。あなたにしか言えない、わたしのお願いを――。	So please listen, God. You're the only one I can trust with this...
+10	リリ	「やぁ、やぁ、いつもご愛顧ありがとうございますだ、地球のご主人様共！」	<<Hullo, hullo, thank you for your continued patronage, Earthling Masters!>>
+11	リリ	「喜びな地球人共、宇宙海賊リリ・ルカルサ・シャモーニ様が、そこの超レア金属である『アルネ』を頂戴しに来たよ！」	<<Rejoice, Earthlings! The great space pirate Lily Lucalusa Shamony is here to take hold of that super rare metal you call 'R-ne'!>>
+12	リリ	「だからさっさと引き渡しやがれ？　地球のご主人様共%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;」	<<So how about you hurry up and hand it over? Dearest Earthling Masters. ♡>>
+13	景次	「…………」	"..."
+14		スピーカーから響くその脅しの言葉を、俺たちは呆然と聞いていた。	Her threats echo from the speakers as we just stand there, dumbstruck.
+15	志乃	「景くん……今、宇宙海賊って言ってたけど、また新しい設定なのかな？　なにかの余興が始まったりとか？」	"Kei... She just said 'space pirate'... Is she taking on a new role? Is this the start of a show or something?"
+16	景次	「さあ。だけど、冗談や余興にしちゃ大がかり過ぎる気が……」	"Dunno... But they're going way too far if this is supposed to be some kind of joke, or a show..."
+17	景次	「それに――」	"And besides..."
+18	子分Ａ	「ニャー！」	"MEOW!"
+19	子分Ｂ	「ニャー！」	"MEOW!"
+20	景次	「この感じ、あんまり冗談って感じはしないんですけど」	"This doesn't feel like a joke at all."
+21	志乃	「だ、だよねぇ。%D$vl1;アルネちゃん、%D$vl2;離れちゃダメだよ」	"Y-yeah, you're right. R-ne, stay close."
+22	アルネ	「……うん？」	"......Nn?"
+23		よくわかってないという顔だ。	It doesn't look like she understands what's going on.
+24		けれど、俺たちの困惑と緊張を読み取ってか、表情に不安げな色が混じっている。	Though she seems uneasy, as if she senses our anxiety and confusion.
+25		あのアルネが、だ。	This is R-ne we're talking about. Calm and composed R-ne.
+26		――ならば、やることはひとつだろう。	...There's only one thing I can do in this situation.
+27	景次	「大丈夫だ」	"It's OK."
+28		アルネの背中をひと撫でし、そのまま彼女をかばうように前に出る。	I give R-ne a pat on the back, and take a step forward, as if to shield her.
+29	景次	「この感じ、アルネをお迎えに来たって訳じゃないんだろ！」	"It sure doesn't look like you're here just to welcome R-ne to your crew!"
+30	リリ	≪…………≫	<<...>>
+31	景次	「おい、答えたらどうなんだ！」	"Hey, how about you give me an answer!"
+32	リリ	≪あー？%D$vl1;　おい、%D$vl2;ユニィ、%D$vl3;原住民がなんか言ってんだけど？%D$vl4;　全然聞こえねーぞ≫	<<Huh? Hey, Yunie. I think one of the Earthlings is saying something, but I can't hear him.>>
+33	ユニィ	≪今指向性マイクを調整しています――%D$vl1;終わりました。%D$vl2;いけます≫	<<I'll adjust the direction of the microphone. ...There. That should do it.>>
+34	リリ	≪ったく、%D$vl1;しっかりしろよなぁ。%D$vl2;……%D$vl3;コホン。%D$vl4;おい、%D$vl5;そこの業者少年ボーイ。%D$vl6;聞こえるか？%D$vl7;　こっちの要求は聞こえていたろう？%D$vl8;　おとなしくその金属を渡せ≫	<<Sheesh, get your act together. ...Ahem. Hey, little Worker Boy! Can you hear me? You heard our demands, right? Hand over that lump of metal, nice and easy.>>
+35	景次	「断る！」	"Never!"
+36	リリ	≪まあ、%D$vl1;そうくるよなぁ。%D$vl2;でもさ、こんなド田舎の惑星だろうと、%D$vl3;宇宙海賊が『はいよそうですか』なんて引っこんだりしねぇーのはわかんだろ？≫	<<Well, that was to be expected. But not even a country bumpkin like you could possibly think a great space pirate like me would just up and leave after %i1that%id?>>
+37	リリ	≪その上で、%D$vl1;アタシが『お願い』してるように聞こえるか？%D$vl2;　だとしたら、%D$vl3;耳ン中掃除した方がいいぞ≫	<<And anyway, does it sound like I'm asking nicely? Looks like someone needs to get their ears cleaned.>>
+38	景次	「やっぱり、そういうことか」	"I see. That's what I thought."
+39	リリ	≪――で、%D$vl1;宇宙海賊の礼儀に則って、%D$vl2;こうして訊いてるわけだけど……%D$vl3;渡す気はないってことでいーんだな？≫	<<...All right, I just need to make sure, so I'm in line with the space pirate code of conduct... Am I right to assume you're not planning to hand it over?>>
+40	景次	「当然だろ！」	"No shit!"
+41	リリ	≪まあ、%D$vl1;小惑星ならまるまるひとつ買えるぐらいだもんな、%D$vl2;そうそう渡す気にはなんねーか≫	<<Well, you can buy a decent little planet with that stuff - makes sense you wouldn't be so quick to hand it over.>>
+42	景次	「小惑星が買える……？」	"Buy a planet...?"
+43	リリ	≪オマエたち、%D$vl1;出番だよ！%D$vl2;　捕まえろ！≫	<<Guys, you're up! Seize 'em!>>
+44	子分Ｃ	『「ニャン・ニャー！」\n「ニャン・ニャー！」\n「ニャン・ニャー！」』	"Mew meoooow!"
+45	景次	「――くっ、やっぱり力尽くか」	"...Kh-! They're planning to take her by force!"
+46	志乃	「どうしよう、景くん、囲まれちゃってるよ……」	"What should we do, Kei? We're surrounded..."
+47	景次	「どうしようたって――」	"That's what I'd like to know...!"
+48	茱萸子	「にゃー♪%D$vl1;　にゃにゃにゃー！」	"Meow. ♪ Meow meow meow!"
+49	子分Ａ	「オイ、ヤメロ、オレハボール、ジャナイ！」	"HEY, STOP! I'M NOT SOME BALL OF YARN!"
+50	志乃パパ	「にゃあ！　にゃあああ！」	"Meow! Meooooow!"
+51	乾湯主人	「フシャーーー！　ニャーニャー！」	"Hissss! Meow meow!"
+52	子分Ａ	「ダカラ、オイ！%D$vl1;　ボールジャナイッテ――アア！%D$vl2;　ダメ、ソコハ噛ンジャダメェ！」	"LISTEN, HEY! I'M. NOT. A. BALL. OF. YARN! NO! NO BITING!"
+53		町の人間は茱萸子を始め、ほとんどが猫化しちゃって、ニャーニャー言ってるだけで使い物にならない。	Kumiko and most of the other townspeople have started acting like cats. All they can say is "meow" - they're completely useless.
+54		頼みの綱になりそうなのはヴォークスだが、ウチのはさっきの花火騒ぎで使い物にならない。	Our last ray of hope would be a VORKS, but mine fell apart in the fireworks incident.
+55		そうだ！　そういや魚政さんとこのヴォークスがあったよな、アレを使えれば――！	Wait! I've just remembered - we have Mr. Uomasa's VORKS. If I could make use of that...!
+56	子分Ｂ	「オット、ドコニイクツモリダ！　逃ゲダソウトシテモ、無駄ダ！　コノ銃デ、マルコゲニナリタイノカ！」	"WHOA, WHERE ARE YOU GOING!? ESCAPE IS FUTILE! YOU WANT ME TO TURN YOU INTO CHARCOAL WITH MY PLASMA GUN!?"
+57	景次	「く……」	"Gah...!"
+58	志乃	「あの銃、オモチャ……じゃないよね？」	"That's... not a toy, is it?"
+59	子分Ｂ	「オラオラ、ハヤク観念シロ！　ジャナイト、光線銃ガンデ、真ッ黒焦ゲニナルゾ！」	"COME ON! HURRY UP AND SURRENDER! YOU GET STRUCK BY THIS PLASMA GUN, YOU'RE GONNA GET BURNED TO A CRISP!"
+60	子分Ｃ	「オイ、アマリハシャグナ、暴発シタラ、メンドウダゾ」	"HEY, CALM DOWN. IF THAT THING GOES OFF, THERE'LL BE TROUBLE."
+61		なんだ、撃てない理由でもあるのか？　一か八か、突破を試みるか？	What? Does that mean there's a reason they can't fire? Should I take the gamble and try to break through?
+62	リリ	≪オイ、ナニしてんだテメーら。さっさとふん縛ってその金属捕まえてこい≫	<<Hey, what's taking so long? Just tie 'em up, and grab the metal.>>
+63	子分Ａ	「デスガ親分、未開ノ惑星ノ原住民ヲ傷ツケタラ、大親分ガウルサイノデ……」	"BUT CAPTAIN, IF WE HURT THE INDIGENOUS PEOPLE OF AN UNCIVILIZED PLANET, THE BIG BOSS IS GOING TO COMPLAIN..."
+64	リリ	≪ああもう、めんどくせぇーなー！　ユニィ、ヤレ！≫	<<Aah, sheesh, what a pain! Yunie, you do it!>>
+65	ユニィ	≪ニャン・ニャー≫	<<Mew meoooow!>>
+66	志乃	「な、なに？　何が起こるの？」	"W-what? What's going on?"
+67	景次	「さあ……でも、アルネと後ろに隠れてて」	"I don't know... But grab R-ne and hide behind me..."
+68	志乃	「う、うん……！」	"Y-yeah...!"
+69	ユニィ	≪発射≫	<<Fire.>>
+70	景次	「――って！　網？！？？」	"...Huh!? A net!?!?"
+71	志乃	「ひあああああああ！？？」	"Eeeeeeek!??"
+72	景次	「ちょ、ちょ――おあああああ？！」	"W-wai-! Whoaaaaa!?"
+73	アルネ	「おおおお……！？」	"Ohhhhhh...!?"
+74	志乃	「な、なにこれ！　わたしたち、魚じゃないんだから――！」	"W-what %i1is%id this!? We aren't fish, you know!!"
+75	リリ	≪よーし、捕まえられたな？≫	<<All right, you get 'em?>>
+76	ユニィ	≪現場、報告をお願いします≫	<<Report in. What's the situation?>>
+77	子分Ａ	「確認、ピンク！」	"CONFIRMED. CODE PINK!"
+78	子分Ｂ	「現地語デハ、モモイロ！」	"OR 'PEACH,' IN THE LOCAL TONGUE!"
+79	志乃	「ヒィ――ッ！？　ちょ、見ないで！　っていうか、ナニをーーーっ！！」	"Eeeeek!? Hey, don't look there! What are you-!!?"
+80	アルネ	「シノ、暴れないで、狭い」	"Sheeno, don't move. Cramped."
+81	志乃	「そ、そんなこと言ったって、スカートが！　スカートがぁっ！」	"I-I know, but my skirt! My skiiiirt-!"
+82	景次	「志乃さん、暴れないで、網が余計絡まりますよっ」	"Shino, stop moving. The net is only gonna get tighter."
+83	志乃	「で、でも、でもこれぇーーー！　丸見えでっ！」	"B-but... But this is just...! They can see everything-!"
+84	リリ	≪ああもううっせぇなぁ。まあ、オマケ付きだが目的の物は手に入れた、ズラかるぞ。ユニィ！≫	<<Oh, do shut up. Well, looks like we've picked up a couple of extras, but we got what we came for, anyway. Let's go, Yunie!>>
+85	ユニィ	≪ニャン・ニャー！　離脱します。離れつつ、徐々にステルスモードへ移行！≫	<<Mew meoooow! All aboard! Engaging stealth mode!>>
+86	志乃	「ちょ、け、景くん！　景くん、動きだしてるっ！　っていうか、わたしたち、このまま？！」	"Hey, K-Kei! Kei, we're moving! Wait, are they just going to drag us off like this!?"
+87	景次	「志乃さん、落ち着いて。ほんと、大変なことになってますからっ」	"Shino, calm down. We're in big trouble here!"
+88	志乃	「そんなこと言われたってー！」	"I know, but...!"
+89	アルネ	「…………」	"..."
+90	子分Ａ	「チョ、マッテー！　マッテクレー！　オレタチマダノッテナイ！」	"HEY, WAIT! PLEASE WAIT! WE'RE NOT ON BOARD YET!"
+91	ユニィ	≪ウチのボートがありますのでそれで付いてきてください≫	<<Feel free to paddle on over in the little boat.>>
+92	子分Ａ	「ユニたんノ鬼ィー！　デモ、ソンナトコロガイイ！」	"YUNITAN, YOU'RE A REAL MONSTER! BUT THAT'S WHY WE LOVE YOU!"
+93	茱萸子	「……にゃーん？」	"...Meow?"
+94	茱萸子	「……………………」	"..."
+95	茱萸子	「……あれ、あたし、なにして……」	"...Huh? What was I doing...?"

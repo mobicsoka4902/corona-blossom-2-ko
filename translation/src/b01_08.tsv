@@ -1,0 +1,448 @@
+0		――数日後。	...A few days later.
+1		午前中で仕事を終えた俺は、アルネを連れてここまでやって来た。	Having finished up my morning chores, I make my way out here with R-ne.
+2		理由はもちろん、リリの罰ゲーム履行とその監督のためである。	The reason? Obviously, I'm making sure Lily pays her forfeit.
+3	アルネ	「アルネも見たかった、%D$vl1;シャモの面白メイド殺法発表会」	"R-ne wanted to see Shamo's funny killer maid show too..."
+4	景次	「あの日は暑かったけど、それをおしてでも見る価値はあったと思うぞ」	"It was really hot that day, but I think it would have been worth your while braving the heat for that."
+5	リリ	「おいおい、%D$vl1;なに言ってんだ金属娘。%D$vl2;アタシのメイド作法はたしかに人を悶え殺せるほど華麗だが、%D$vl3;そんな見世物みたいな言い方は%D$vl4;万死に値するかんな？」	"Hey, watch what you're saying, Little Miss Metal. Sure, I'm such a splendid maid, the sight of me at work'd likely shock you to death - but then you deserve to die a thousand deaths, if you're going to make out it's just some kind of show."
+6	アルネ	「うに、シャモ、%D$vl1;やっと来た」	"Eep, Shamo finally here."
+7	リリ	「だから、%D$vl1;いつもシャモはやめろっつってんだろーが%D$vl2;金属娘」	"I keep tellin' you - stop calling me 'Shamo,' Little Miss Metal."
+8	アルネ	「なら、%D$vl1;シャモも金属娘やめる。%D$vl2;アルネには、%D$vl3;アルネというケージ達にもらったちゃんとした名前がある」	"Then Shamo should stop saying 'Little Miss Metal.' Kayjee and co. gave R-ne a name, and it's 'R-ne.'"
+9	リリ	「いっちょまえに名前に誇りがあるってか？%D$vl1;　……まあ、%D$vl2;その態度は認めてやらんでもないけど……」	"So basically, you're proud of your name? ...Well, it's not as if I don't understand where you're coming from..."
+10	志乃	「あ、みんな揃ったんだ。景くん、%D$vl1;アルネちゃん、%D$vl2;今日はリリちゃんをよろしくね」	"Oh, everyone's here I see. Kei, R-ne, please take care of Lily today, OK?"
+11	リリ	「だっろぉ！%D$vl1;　こ、%D$vl2;子供扱いすんじゃねーよ！」	"Ugh! D-don't treat me like a little kid!"
+12	志乃	「ご覧の通りじゃじゃ馬だけど、%D$vl1;基本悪い子じゃないから。%D$vl2;時々海賊の流儀が出てきて戸惑うかもだけど……%D$vl3;基本悪い子じゃないから」	"As you can see, she's a bit unruly, but she's not a bad girl at heart. Sometimes she gets confused when her old pirate habits rise to the surface, but... She's really not a bad girl."
+13		完全に『素行の悪い子』を預けるときの定型文である。	That's exactly the sort of thing you'd say when describing a badly behaved child.
+14	リリ	「っせーな、%D$vl1;いちいち見送りとかしなくても、%D$vl2;ちゃんと約束は守るってんだよ%D$vl3;ウシ乳」	"Shaddup, you don't have to see me off. I'll be sure to keep my promise, Jugs."
+15	志乃	「な――リ、%D$vl1;リリちゃん、%D$vl2;景くんの前でなんてこと――？！」	"Wha-!? L-Lily, what're you saying that for, in front of Kei...!?"
+16	リリ	「あん？%D$vl1;　なに焦ってんだ？%D$vl2;　約束守っちゃダメなのか？%D$vl3;　意味わかんねーぞ」	"Huh? Why are you panicking? You don't want me to keep my promise? I don't get it."
+17	志乃	「いや、%D$vl1;そうじゃなくてそのあと、%D$vl2;あとの方なんだけど……」	"No, not that - what you said afterwards..."
+18	リリ	「あとって%D$vl1;……？」	"Afterwards...?"
+19	志乃	「いい、%D$vl1;いい、%D$vl2;わからないならいい。%D$vl3;忘れて」	"It doesn't matter if you don't get it, really - forget about it."
+20	アルネ	「ウシ乳」	"Jugs."
+21	志乃	「アールーネーちゃーん……！」	"R-neeee...!"
+22	リリ	「あん？%D$vl1;　別にわるくねーだろ、%D$vl2;ウシ乳。%D$vl3;乳がデカいことは%D$vl4;ニャンコニア的にはポイント高いぞぉ？」	"Huh? There's nothing wrong with being called 'Jugs.' In Nyanconia, you score more points the bigger your boobs are, you know?"
+23	リリ	「つーか、%D$vl1;恥ずかしがるような乳じゃねーだろ、%D$vl2;この乳は――%D$vl3;うりうり♪」	"And you don't have any reason to be ashamed of that great rack... Poke poke. ♪"
+24	志乃	「あんっ……ちょ、%D$vl1;ちょっと、%D$vl2;リリちゃんっ！？%D$vl3;　だめっ！」	"Ahn! ...H-hey, Lily-!? Stop!"
+25	景次	「…………」	"..."
+26	志乃	「こーらー！%D$vl1;　揉まないの！%D$vl2;　あと、景くんも見ない！%D$vl3;　ていうか拝まない！」	"Hey! Don't fondle me! And Kei, don't look! Hey, don't go praying before them like they're idols, either!"
+27	リリ	「なんだよ、%D$vl1;減るもんでなし……」	"What, they're not shrinking...?"
+28	景次	「リリ、もう少し頑張れよ」	"Lily, try a little harder."
+29	志乃	「景くん？！」	"Kei!?"
+30	リリ	「いやー、%D$vl1;その名の通り牛みたいな馬鹿力でさー、%D$vl2;軽ーく外されちまって……」	"Like the name implies, she's super strong, 'cause she drinks big jugs of milk. I mean, she pushed me away so easily..."
+31	志乃	「……ねえ、%D$vl1;ふたりとも、%D$vl2;そろそろ行かない？%D$vl3;　わたし、%D$vl4;お店のお仕事があるから――」	"...Anyway, shouldn't you all get going? I have to start work at the cafe, you know..."
+32	志乃	「ね？」	"OK?"
+33	リリ	「ハ、ハイ！%D$vl1;　いくぞ、ケージ！%D$vl2;　アルネ！」	"Y-yes ma'am! Let's go, Keiji! R-ne!"
+34	アルネ	「シャモー、%D$vl1;引っ張らないでー、%D$vl2;シャモー……」	"Shamo, don't pull, Shamooo..."
+35	景次	「はは、んーじゃあ、行ってきます」	"Haha, all right, we're off."
+36	志乃	「はーい。%D$vl1;期待して待ってるから、%D$vl2;あんまり遅くならないでねー？」	"Sure. I'll be waiting for you here then. Don't stay out too late, OK?"
+37		リリに引きずられたアルネが両手を振っているのに苦笑しながら、俺も大きく志乃さんに手を振った……。	With a wary smile at R-ne, who's waving with both hands as she's dragged away by Lily, I bid Shino a spirited farewell myself.
+38		というわけで、本日は罰ゲームの執行日である。	So today's the day Lily receives her penalty.
+39		志乃さんの代わりに嫌がるリリを連れて向かった先は――。	I accompany a reluctant Lily to the venue Shino's chosen, in her stead...
+40	景次	「おーい、まだかー？」	"Hey, are you done yet?"
+41	リリ	「も、もう少し……%D$vl1;もう少し、だから……」	"N-no, just give me a little more time... Just a little longer... Just a little..."
+42	景次	「それは５分前も聞いたし、３回目だぞ」	"You said the same thing five minutes ago, and this is my third time asking."
+43	リリ	「あ、ああもう、%D$vl1;わかったよ、開けるよ、%D$vl2;開ければいいんだろ」	"A-ahh, sheesh, fine! I'll open it! That's all you want of me, right?"
+44	リリ	「はぁ――うぅ、あ、開けた、開けた……ぞぉ……！」	"Huff... Ugh, I-I did... it...!"
+45		更衣室のカーテンを開いただけで、なぜかリリは肩で息をしていた。	All Lily did was draw back the curtain to the fitting room, but she's breathing heavily for some reason.
+46		田舎の郊外のショッピングモールの更衣室如きで、宇宙海賊の船長様が追い詰められすぎだろ。	It's just a fitting room, in an exurban shopping mall. She's a space pirate captain; this shouldn't be freaking her out so much.
+47	アルネ	「おー」	"Ohh."
+48	景次	「相変わらず着替えぐらいで大げさだな。６着目だぞ、少しは慣れろよ」	"You're making such a big fuss over something as mundane as getting changed. This is the sixth outfit, now - get used to it already."
+49	リリ	「バ、バカぁ……！　海賊にとってアレは制服だ。制服を着てない海賊なんて、鱗のない魚みたいなもんだろー……うぅ」	"Y-you idiot...! That maid outfit of mine is my pirate uniform! And a pirate without her uniform is like a fish without its scales...! Uuh..."
+50		それだと、見た目はさほど変わってないと思うんだが……まあ、本人的には画竜点睛を欠くと言いたいのだろう。それにしても変なたとえだが。	I don't think fish look %i1that%id different without their scales... I guess she means she feels naked without her maid outfit, but it's still a weird analogy.
+51	リリ	「ああ……あのウシ乳、本当に恐ろしい女だよ……初めて聞いたときになんだそりゃと鼻で笑っていた自分のケツを蹴っ飛ばしてやりたいよ……」	"Ah... That Jugs girl is properly %i1scary%id... I want to go back to when she proposed this forfeit and kick myself for sneering and saying it was no big deal..."
+52	リリ	「まさか、メイド服以外の服を着るのが、こんなにも精神的ダメージが大きかったなんて……！　アイツは鬼だ、牛の乳を持った鬼だ、悪魔だ、悪鬼だ……！」	"I never would have thought that just wearing something else besides my maid outfit would be so psychologically damaging...! She's a monster! A milk jug-laden monster! A demon! A ghoul...!"
+53		翻訳システム超頑張ってるなぁ……。	That translation program's working at max capacity, I see...
+54		しかし、メイド服を着てないだけであの超強気なリリがここまでなりをひそめるとは……。	But who'd have guessed that simply being deprived of her maid uniform would put such a dent in Lily's seemingly boundless confidence...
+55	景次	「メイド服以外でも悪くないと思うけどな」	"I don't think these other clothes look bad on you, though."
+56	リリ	「ひぃっ……み、見ないでぇ……うぅ、こんなアタシを、やだ、そんなじっくりマジマジと見ないでぇぇぇ……」	"Mew...! D-don't loooook... Ugh, don't stare at me when I'm in this state...."
+57	景次	「…………あの、ここお店なんですけど」	"...Um, let's remember we're in a shop right now, OK?"
+58	アルネ	「リリ、顔面蒼白なのに顔真っ赤で面白い」	"Lily, face is all red, but pale at the same time. It's funny."
+59	リリ	「こっちは全然面白くないぃ……あああ、もう、もういいでしょ？　ねえ、約束通りメイド服以外の服を着たんだから……ね？　ねぇねぇねぇ！」	"I don't find this funny at all... Aah, sheesh, are we done yet? I've put on something different, as promised... OK? OK, OK, OK!?"
+60	景次	「――――！」	"...!"
+61		ぐい、と迫られて、いつもなら『ああもう追いすがるな！』とか突き放しているところだが、今のリリはなんていうか――。	Usually when Lily's driven into a corner, she'll just laugh it off and say something like, "Sheesh, leave me alone already!" Right now, though, she's a bit...
+62	景次	「いつもと違って可愛らしいな」	"You're actually kind of cute right now. It's a nice change."
+63	リリ	「ぬにゃ――――っ？！」	"Uhnyaaaaa!?"
+64		なんだ今の声。悲鳴？　奇声？	What was that noise? A shriek? A moan?
+65	リリ	「にゃ、にゃにゃにゃ、にゃに言ってんだにゃー！　ひ、ひひひ、人の弱みにじっくり三日三晩漬け込むのがこの[ほし,1]惑星の人間のやり方なのかにゃー！？」	"Wha... Wha-wha-wha-!? What are you saying, meow!? Windin' away the hours tryin' to find and exploit my weaknesses!? Is that how you Earthlings operate, meow!?"
+66	景次	「リリ、リリ、パニくりすぎてメイドキャラ漏れてる。ここ外だぞ」	"Lily, Lily! You're panicking so much that your maid alter ego is showing through. Remember we're in public."
+67	リリ	「そ、そんなこと言ったってぇ……自分たちがどれだけ酷いことをしてるか……わ、わかってるの？」	"H-how can you say that...? Do you have any idea... how cruel you're being right now?"
+68	景次	「人聞きが最大限に悪いことを言うな。ただの着替えだろう」	"Don't make out like we're terrible people - you just had to change clothes, that's all."
+69	リリ	「ニャンコニアの海賊にとっては、メイド服は正装。生まれたときから年がら年中メイド服オンリー……いわば、もうひとつの肌みたいなものなんだって……！」	"For the pirates of Nyanconia, the maid outfit is a uniform. It's all we ever wear, from the day we're born, to the day we die... It's practically a second skin...!"
+70	リリ	「なのに、それを剥かれて、こんな恥ずかしい服を、着せられて……っ！　ああ、ああ、アタシ今、つい最近まで見も知らぬ（惑星の）男に調教されているっ！」	"And yet you're making me strip it off and wear these shameful clothes instead...! Ohh, oh, I'm being dominated by a strange man, from a strange planet!"
+71	景次	「ちょ、お前――！」	"Hey, you little-!"
+72		ざわざわ……！	*murmur* *murmur*...!
+73		『ちょっと聞いた？　調教ですって』『昼間っから鬼畜ねぇ……』『最近の若い子って……』『ほら、あのネコ耳、隷属の印ってやつでしょ？　怖いわぁ……』	"Hey, did you hear that? She said 'dominated.'" "How awful... and it's still so early in the day, too..." "Kids these days..." "Look, those cat ears; aren't they a mark of her servitude? Scary..."
+74		聞きたくなくても周りの声が漏れ聞こえてくる。	As much as I try to block out the muttering all around me, I can still hear it.
+75		怖い。田舎の音速でねつ造され、光速で広まっていくネットワークが怖い……。	It is scary. Rumors get started at the speed of sound out here in the country, and spread at the speed of light. It's really quite terrifying...
+76	景次	「ちょっと褒めただけだろう、勘弁してくれ」	"All I did was give you a compliment. Give me a break."
+77	リリ	「それはこっちのセリフだ。こんな辱め、生きてて初めてだよ……さ、さっきから、股間がムズムズして……うぅ……はぁぅんっ……」	"That's %i1my%id line. I've never felt this humiliated in my whole life... A-And my crotch has been itching this whole time... Uuh... Aaahn...!"
+78		――変な吐息を漏らすな！	Stop sighing so suggestively!!
+79		『仕込んでる？』『仕込んでるの？』『遠隔で振動的なアレ？』『やだ、昼間っから鬼畜だわ』『ああ、ネコ耳ちゃんの尻尾も、ビンビンに……鬼畜ぅ！』	"Does she have one inside her?" "One of what, inside her?" "One of those remote-controlled vibrators." "In broad daylight? That's disgusting!" "Ah, he made the cat girl's tail stick straight up... What a brute!"
+80		ああ、もう俺、明日からこのショッピングモールですごいあだ名で呼ばれてそう……。	Ahh, I'm done for. I just know that, from tomorrow, I'm going to be called weird nicknames every time I go to the shopping mall...
+81		少なくとも、この店には来られないな！	I won't be able to visit this shop ever again, at the very least!
+82	景次	「と、とりあえず、行こうな？　ほら」	"A-anyway, let's go, OK? Come on."
+83		――と、リリの腕を掴むと。	...I grab Lily's arm.
+84	リリ	「にゃぁん！　やだ、そんな、衆人環視の元に連れ出そうなんて……ああ、あああ……ほんと、アンタって、どこまでも鬼なんだから……！」	"Meeew! No, don’t drag me out there in public where people can see me... Aah, aaah... Just how much of a monster are you...!?"
+85		『羞恥プレイ！』『露出プレイ！』『お漏らしプレイ！』『鬼畜プレイ！』『ああもう、一周回ってちょっと羨ましいわ……！』	"Humiliation play!" "Exhibitionism!" "Watersports!" "Sadomasochism!" "Ah, wow, I feel kind of jealous...!"
+86		あーあーあー、もう俺にどうしろっていうんだよ……！	*sigh* Just what am I supposed to do...!?
+87	リリ	「前にお風呂で……無理矢理剥かれたときも、こんな感じで……ああ、ムズムズが止まらない……うぅ、どうしよう、アタシ、おかしくなっちゃってる……」	"This is like when... you forced me to strip at the baths before... Aah, I'm so itchy... Uuh, what should I do? I think I'm going crazy..."
+88	景次	「――――」	"..."
+89		君も華麗に爆弾をぶち込んでくるね？　なに、実は罰ゲーム受けてるの俺じゃないの？　ドッキリなの？　むしろドッキリって言ってくれ、ほらユニさんそこの物陰からカモン！	Great. Now you're throwing more shit at me to deal with? What is this? Is this penalty actually intended for %i1me%id? Is there a hidden camera somewhere? Actually, please tell me that there is. Yunie, come out, come out, wherever you are!
+90	アルネ	「リリ、なにが恥ずかしい？」	"Lily, why embarrassed?"
+91	リリ	「だって……メイド服を、剥かれたんだぞ……？」	"Because he... ripped the maid uniform right off my back..."
+92	アルネ	「服は着てるし、水準以上に着こなしてると思う。アルネ的にも、可愛いの範疇」	"But you're still wearing clothes, and look above average in them. For R-ne, too, this falls in the 'cute' category."
+93	リリ	「か、可愛い？　ききき、金属に可愛いとか、言われて、ア、アタシはなんなんだ？　もう、お終いだぁぁぁぁぁ……！！」	"C-cute? N-n-now I'm being called 'cute' by a chunk of metal!? I'm finiiiiiiiished...!!"
+94	景次	「いや、アルネは正直に言ったまでで……」	"C'mon, I think R-ne was just being honest..."
+95	アルネ	「そう、リリはメイド服以外でも、充分可愛い」	"Right. Lily is plenty cute in clothes other than maid uniform."
+96	リリ	「…………すぞぉ……」	"......Pwee..."
+97	景次	「え？　なんだよ、もっとハッキリ言え」	"Huh? What? Can you repeat that more clearly?"
+98	リリ	「も、漏らす……ぞぉ……！」	"I-I gotta... pee...!"
+99	景次	「……はい？」	"...Excuse me?"
+100	アルネ	「膀胱エマージェンシー？」	"Bladder emergency?"
+101	リリ	「もう限界だ……こんな辱め、死んだ方がマシ……ううん、漏らした方がマシ！」	"I'm at my limit... I'd rather die than suffer any more of this humiliation... No, I'd rather wet myself!"
+102	景次	「待て待て待て、ニャンコティア星人の羞恥基準はわからんが、それは待て！」	"Wait, wait, wait! I have no idea how your planet's notions of shame and humiliation compare, but hold on!"
+103		『上級者！』『上位者！』『上流階級！』『鬼畜！』『ご褒美タイムキタコレ！』	"He's an expert!" "A champion!" "The elite!" "What a brute!" "Holy crap, it's time for the grand prize!"
+104		ああもう、好きにしてくれ……どうせこのお店とはもうさようならだしな！	Oh, fine. I don't care anymore... I've already bid farewell to this shop anyway.
+105	景次	「……とりあえず、行くぞリリ」	"...Come on. Let's go, Lily."
+106	リリ	「――%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;　もう、お終い？　メイド服着ていいのっ？」	"...♡ Are we done? Can I put my maid uniform back on?"
+107		うわぁ、めっちゃ良い笑顔。こんな心底嬉しそうなこいつの笑顔は初めてかもしれない。	Whoa, what a dazzling smile. This might be my first time seeing her smile reach her eyes.
+108	景次	「残念だが、その服は買って着て帰る。志乃さんにも見せる約束だろ？」	"Sorry to disappoint you, but we're buying these clothes, and you're wearing them home. You promised to show them to Shino, didn't you?"
+109	リリ	「あぅ……そーだった……やばい、[フェリダエ,2]海賊船に引きこもりたくなってきた……」	"Agh... That's right... Oh no, I feel like shutting myself up in the spaceship..."
+110	景次	「大丈夫だって。今のリリ、誰に見せても恥ずかしくないから。な、アルネ」	"Don't worry, Lily. You don't have to feel embarrassed about anyone seeing you in this get-up. Right, R-ne?"
+111	アルネ	「うん。見世物でも平気」	"Yeah. Good enough to display."
+112	リリ	「ケージ、アルネ……それ、ホント？」	"Keiji, R-ne... You telling the truth?"
+113	景次	「ああ、ほんとだって。だから自信を持って？」	"Yeah, it's true. Have some confidence in yourself, OK?"
+114	アルネ	「ん。リリは大丈夫、メイド服以外でも問題無い」	"Nn. Lily is fine. No maid outfit, no problem."
+115	景次	「あ――」	"Ah..."
+116	リリ	「……………………漏らすよ、このぉ……！」	"...I'm gonna leak, you bastard...!"
+117		なんという心の底からの脅し文句、見ているこっちが不憫になるほどだ……！	Now that was a loaded threat. Honestly, I'm feeling sorry just looking at her...!
+118	リリ	「……いない？%D$vl1;　ねぇ、%D$vl2;誰もいない？」	"...Is it OK? Hey, is there anyone around?"
+119	景次	「ああ、いないいない」	"Nope, not a soul."
+120		俺の背後でチョロチョロと周りの様子を窺っているリリに声をかける。	I make some effort to reassure Lily, who's restlessly glancing around, surveying our surroundings.
+121		店を出てからずっとこうだ。	She's been like this ever since we left the shop.
+122	景次	「というか、そんなにメイド服以外の姿を人に見られたくないのか……」	"Do you really hate being seen in anything other than a maid uniform...?"
+123	リリ	「アンタは、%D$vl1;股間から白鳥の生えたチュチュを着て堂々と歩けるのか？」	"How about if %i1you%id were to walk around in a tutu, with a swan's head sticking out from the crotch?"
+124	景次	「そんなにかよ……難儀だな、宇宙海賊も」	"It's %i1that%id bad...? Must be hard being a space pirate."
+125		裸はＯＫ、胸の話題も揉まれるのも抵抗なし、でも可愛い服は超絶ＮＧ。	Public nudity is A-OK, and they've got no problem talking about boobs, or having people fondle them. But these ordinary, cute clothes are an absolute no-go.
+126		あー、いかんなー、今までで一番宇宙人っぽいって思ってるかもしれない。	Well, damn. The fact that she's really an alien just hit me harder than ever before.
+127	アルネ	「シャモ、%D$vl1;これもらってきた」	"Shamo, I got this."
+128	リリ	「あん？%D$vl1;　なんだこれ？%D$vl2;　紙の……%D$vl3;パンツか？」	"Huh? What's this? Paper... panties?"
+129	アルネ	「ん、%D$vl1;紙おむつ。%D$vl2;漏らすならどうぞ」	"Nn. Disposable diaper. In case you pee."
+130	景次	「いやいや、待て待てアルネ。それはだな――」	"No, wait, R-ne. Listen..."
+131	リリ	「あーんー、%D$vl1;この際最悪の事態を想定して%D$vl2;ここで着替えておいた方がいいかな……」	"Ah, hmm, maybe I should change into one right now to prepare for the worst..."
+132	景次	「だから、お前らにとっての最悪の事態ってなんなんだよ？　スカートから紙おむつがチラリとするのは相当だぞ？」	"What exactly counts as a worst-case scenario for you? Having a disposable diaper peeking out from under your skirt is pretty bad too, you know?"
+133	リリ	「と言われてもなぁ……%D$vl1;嫌な物は嫌だ」	"But still... I don't like what I don't like..."
+134	景次	「わかったから、ナチュラルに紙オムツを穿こうとするな？　ここ外だからな？」	"I know, but are you seriously going to change into a disposable diaper right now, without batting an eyelid? We're in public, remember?"
+135	リリ	「外だからこそだろう。%D$vl1;なに言ってんだ？%D$vl2;　そうだアルネ、%D$vl3;これ、誰からもらった？」	"Yes, that's exactly why I need it. What are you even talking about? By the way, R-ne, who gave this to you?"
+136	アルネ	「ん、%D$vl1;肉屋。%D$vl2;聞いたら息子夫婦の子供のがちょうどあるからって」	"Nn. Butcher. Said he had some for his grandchild when I asked."
+137	リリ	「そっか……」	"I see..."
+138		と、リリは紙おむつを眺めてから、肉屋の方に向き直り――。	Lily takes a long look at the diaper, and then in the direction of the butcher shop...
+139	リリ	「おーい、肉屋の旦那ー、%D$vl1;紙オムツありがとなー！%D$vl2;　有り難く使わせてもらうぜー！」	"Hey, Mr. Butcher, sir! Thanks for the diaper! I'll be sure to make good use of it!"
+140	景次	「？！！」	"...!!?"
+141	肉花	「おうよ！　ボウズもマニアックな趣味してんなぁ！」	"No prob! You sure have some interestin' fetishes, young lad!"
+142	景次	「？！！！！！？？？！！」	"?!!!!!???!!"
+143	リリ	「ほんとだよ……%D$vl1;もぅ、%D$vl2;こいつに町中引きずり回されて大変でさー……」	"Right? Man, this guy keeps dragging me all over town. It's hell, I tell ya..."
+144	景次	「おいリリ」	"Hey, Lily."
+145		その肩を掴んで、紙おむつ片手のその顔を覗き込む。	I grab her shoulders, and look her hard in the face; she still has the diaper in her hand.
+146	リリ	「な、なに……？%D$vl1;　近いんだけど……」	"W-what...? You're too close..."
+147	景次	「ずいぶん町の人と仲よくなったみたいでその点は大変よろしいかと思うのですが、おまえの店に行くまでおとなしくしててくれませんかねえ？」	"I think it's great how friendly you've become with all the people in town, but could you please behave yourself and be quiet until we get back to the cafe?"
+148	リリ	「なんだよ、%D$vl1;それ……%D$vl2;堂々としてろと言ったり、%D$vl3;大人しくしてろっていったり、%D$vl4;オマエ、%D$vl5;訳わかんないよ……」	"What the heck...? First you tell me to be confident, and now you want me to be quiet? I don't get you..."
+149	景次	「――――」	"..."
+150		我慢、我慢だ俺。ここでキレてはいけない。相手は異星人……！　この[ほし,1]惑星のルールとちょっとズレてるだけなんだ。	Patience. Patience, Keiji...! I can't snap at her right now. I'm dealing with an alien here...! Her understanding of this planet's norms is just a little off, that's all.
+151		まあ……その摩擦で俺の精神が死にそうですがね。	But... This tension is killing me, psychologically.
+152	景次	「とりあえず、おまえは可愛い。さっきから商店街のみんなが振り返ったり、二度見したりしてるだろ、それは間違いない」	"Anyway, you're cute. You've been turning heads all over the shopping district. Everybody's taking a second glance when they see you. There's no mistaking it."
+153	景次	「その点は自信を持て」	"In that respect, you should be confident."
+154	リリ	「そ――そうか、%D$vl1;わかった……うん、%D$vl2;自信を、持つ……%D$vl3;だから、あの、%D$vl4;近い……」	"Oh... OK, I get it... Yeah... Be confident... So... Um, you're still too close..."
+155	景次	「こっちを良く見ろ、リリ」	"Take a close look at me, Lily."
+156	リリ	「…………は、%D$vl1;はいぃ……%D$vl2;こう、か」	"O-OK... Like... this?"
+157	景次	「ああ。自信を持っていいが、調子には乗るな。お前の行動は、この国の世間一般常識的には可愛さを半減させる行動だ。むしろ台無しだ」	"Yeah. It's good to be confident, but don't get cocky. That behavior'll pretty much cut the cuteness factor in half, at least when held against the usual social expectations here in Japan. It'd be such a waste."
+158	リリ	「そ、%D$vl1;そうなの……？」	"R-really...?"
+159	景次	「ああ、志乃さんに見せに行くんだろ？　なのに、やられっぱなしでいいのか？」	"Yeah. So you're going to show off for Shino, right? You don't want to be the underdog forever, do you?"
+160	景次	「相手の想像以上に着こなして、可愛くして、逆に罰ゲームになってないと相手に悔しがらせようとは思わないのか？」	"Don't you want to show her how little this 'forfeit' of hers has got to you? Prove that you can pull of that cute, casual look better than she'd ever imagine."
+161	リリ	「罰ゲームで復讐……%D$vl1;だと？%D$vl2;　ケージ、%D$vl3;アンタすごいこと考えるね……」	"So, like, take revenge for this whole charade today...? Keiji, you sure have some crazy ideas..."
+162		こっちも必死やねん。	No, I'm just desperate.
+163	景次	「わかったか、リリ。堂々と、けれど余計な事はせずに向かうんだ。わかったな」	"You understand, then, Lily? Be confident in yourself, but don't do anything unnecessary. OK?"
+164	リリ	「ニャ、%D$vl1;ニャン・ニャー……ん、%D$vl2;ケージの言う通りにする。%D$vl3;そして、%D$vl4;あのウシ乳にギャフンと言わせてやる……」	"M-mew meooow... Mm-hm, I'll do as you say. And I'll show that Jugs girl who's boss..."
+165	景次	「そうだ、その意気だ」	"That's the spirit."
+166	アルネ	「ねー、ケージー、%D$vl1;リリが腰を抜かした時のために、%D$vl2;ベビーカー借りてきたー」	"Hey, Kayjee. Borrowed a stroller, in case Lily gets weak-kneed."
+167	景次	「…………」	"......"
+168	リリ	「で、%D$vl1;でかしたぞ、%D$vl2;金属娘っ！%D$vl3;　もう足腰がガタガタだったんだ！」	"G-good job, Little Miss Metal! I was just starting to feel a bit shaky!"
+169	景次	「ねえ、話聞いてた？！」	"Hey, were you listening to anything I said!?"
+170	八百屋	「おいおい景次、いくらアルネちゃんが幼いからって、自分がリリ助に使うベビーカーぐらい自分で取りにこねーとなぁ？」	"Hey now, Keiji. However young an' spry R-ne is, if yer goin' to use that stroller for Lilysuke, at least come and get it yerself!"
+171		もう宇宙人相手は嫌だあああああああああ！！	I'm so sick of dealing with alieeeeeeeeeeens!!
+172	アルネ	「とーちゃくぅー」	"We're here!"
+173	リリ	「はぁ……%D$vl1;やっとついた。%D$vl2;でも、本番はこれからなんだよなぁ……%D$vl3;うぅ」	"Huff... We've finally arrived... But this is where the real trial starts... Ugh."
+174	景次	「…………」	"..."
+175	アルネ	「ケージ、%D$vl1;抜け殻になってる、%D$vl2;どうして？」	"Kayjee, looks like an empty shell. Why?"
+176	景次	「そりゃ、町行く知り合い全員に生ぬるい目で見られ続けたら精神もゴリゴリ減る」	"Well, I'm in a pretty bad place right now, psychologically - I was getting weird looks from every single person I know in town."
+177	リリ	「なんか、%D$vl1;悪いな……%D$vl2;アタシの用事で社会的地位にとどめを刺して」	"I feel kinda bad now... Thanks to me, you ended up committing social suicide."
+178	景次	「やめろ、その件に関しては考えたくない」	"Stop, I don't want to think about it."
+179	アルネ	「なら、早く行くー。%D$vl1;アルネ、水分希望ー」	"Then let's go now! R-ne wants water!"
+180	景次	「はいはい、ほら、行くぞリリ……」	"OK, OK. Come on, Lily. Let's go."
+181		さっさと用事を済ませたくてリリの手をとる。	I grab Lily's hand. After all, I want to get this over with as soon as possible.
+182	リリ	「あ――%D$vl1;うん……%D$vl2;ついてく」	"Ah... Yeah... I'm coming."
+183	景次	「？」	"...?"
+184		なんだ今の？　……まあ、いいか。	What was that? ...Oh well.
+185		もう考えるのも面倒になった俺は、リリの手を引いてさっさと店に向かうことにした……。	To be quite honest, I'm pretty tired of thinking altogether by this point. I drag Lily towards the cafe.
+186	志乃	「やーーーっぱり、%D$vl1;かわいい可愛いカワイイー！%D$vl2;　リリちゃんメイド服も良いけど、%D$vl3;普通の洋服もすっごく良いね！！」	"I knew it, you look absolutely adorable! Maid outfits are all well and good, but you look absolutely great just in everyday clothes!!"
+187	リリ	「はー……や、やめて、%D$vl1;頬ずりとか……！」	"Ah... S-stop rubbing your cheek against mine...!"
+188	志乃	「あれれ、%D$vl1;なんだかちょっとおとなしいね？%D$vl2;　ちょっと照れてるの？」	"What's this? You're better behaved than usual... Are you embarrassed?"
+189	志乃	「大丈夫大丈夫、%D$vl1;リリちゃん可愛いんだから。%D$vl2;前から一度メイド服以外の服を着てるの見たかったんだけど……%D$vl3;あーん、%D$vl4;やっぱり可愛かったぁ」	"It's fine, Lily - you look cute. I've always wanted to see you in something different... Oh... I just knew this was a good idea!"
+190	リリ	「……うぐぅ…………」	"...Hnngh......"
+191		何度も頬ずりをされ、グロッキーになっているリリ。	Having her cheek rubbed like that seems to have left Lily in something of a daze.
+192		もう許容量を超えたのだろうが……すまん、俺もグロッキーなので助けてやれん。	I wonder if she's had more than she can bear... Sorry, Lily. I'm pretty bowled over from today myself, so I'm not really in any position to help.
+193	リリ	「ああもう、%D$vl1;もーいいだろー！%D$vl2;　離れろー！」	"Ahh! Dammit, enough! Let go of me!"
+194	志乃	「んーん、%D$vl1;だーめ%f源ノ角ゴシックB;#00ff92cb;♥%D$vl2;%fuser;#;　勝ったのはわたしなんだから、%D$vl3;約束通り満足するまで愛でさせていただきます！」	"Mm-mm, nope. ♡ I won our little duel, and you promised to let me dote on you till I was satisfied."
+195	リリ	「うぅ……もう、好きにしてくれ……%D$vl1;あぁぁぁ……」	"Ugh... Whatever, do as you wish... Ahhh...."
+196	景次	「なんだアイツ、そんな物騒な約束もしてたのか」	"What, did she really make a crazy promise like that?"
+197	アルネ	「どゆこと？」	"What?"
+198	景次	「覚悟を決めないとなって事。志乃さん、カワイイ物には本当に目がないからな。アルネもよく知ってるだろ？」	"She's going to have to brace herself. Shino has a real weakness for cute things. You know that better than anyone, don't you R-ne?"
+199	アルネ	「おおう……%D$vl1;アレは長期戦」	"Ohh... Going to be a long battle."
+200	景次	「だな。まあ、アイツには悪いけど、その分、俺はゆっくりできるから……」	"Yeah, you're right. I feel sorry for her, but at least I'll be able to take it easy for a while..."
+201		と、近くの椅子に腰掛けようとしたところで――。	I move to sit down on a nearby chair, when...
+202	奏	「景次くんつっかまーえたっ♪」	"Kei! I've got you! ♪"
+203		このおっぱいと抱きしめられる感触……顔を見なくても誰だかわかる。	There's no need to turn and look at her; I can immediately tell who it is from the tightness of that embrace, and the plumpness of those boobs.
+204	景次	「……奏さん、今日も来たんですか？」	"...Ms. Kanade, you're here again today?"
+205	奏	「もちろん。だって、%D$vl1;今日はリリちゃんのカワイイ罰ゲーム姿が見られる日じゃない。%D$vl2;そりゃあなにを置いても馳せ参じなきゃ%D$vl3;嘘でしょう？」	"Of course. Because today's the day I get to see Lily in her cute penalty outfit. I can't believe more people aren't dropping everything to come and check it out!"
+206	アルネ	「あ、カナデ。%D$vl1;こんにちは」	"Ah, Kanaday. Hello."
+207	奏	「やーん、%D$vl1;アルネちゃん数日ぶりー♪%D$vl2;　ご挨拶上手になってるじゃないー、%D$vl3;もー、こっちおいでおいで、%D$vl4;可愛がってあげる」	"Oh my, R-ne, it's been a few days since we last saw each other. ♪ You've gotten so good at greeting people! Aww, c'mere, let me give you a hug."
+208	アルネ	「んにゃー」	"Nnyah."
+209		と、ほぼ無抵抗のままカナデブラックホールに吸い込まれ、なで回されるアルネ。	R-ne gets sucked into the Kanade black hole with little to no resistance.
+210		正直、俺は解放されて助かったけどさ……。	To be honest, I'm glad to have been set free, but...
+211	景次	「……仕事はいいんですか？」	"...Don't you have work to do?"
+212	奏	「いいのいいの、%D$vl1;フィールドワークフィールドワーク」	"It's fine! This is all fieldwork - %i1fieldwork%id."
+213	景次	「これが[フィールドワーク,3]実地調査ってどんな仕事ですか……あんまりサボってると、クビになりますよ？」	"If this counts as fieldwork, what exactly is your job description? You're going to get fired if you slack off too much."
+214	奏	「ふっふっふー。%D$vl1;こう見えて私は、%D$vl2;優秀な人材としてある程度の自由を認められているのです。%D$vl3;ちゃんと帳尻は合わせてるから大丈夫！」	"Heh heh heh. Whatever I may look like, I'm a valuable asset to my company, so I'm allowed a certain degree of freedom. Don't worry, I have no trouble making ends meet!"
+215	景次	「で、今回も帳尻合わせてきたんですか？」	"So you've come back to check up on us again?"
+216	奏	「うん、%D$vl1;リリちゃんが可愛がれると聞いて、%D$vl2;徹夜で仕事終わらせてきたからコンディションは最高だよ！」	"Yeah, when I heard I'd have a chance to dote on Lily, I decided to finish up all my work overnight, so I'm in top condition now!"
+217	景次	「……ダメな大人だ」	"...What a hopeless person."
+218		そして、この徹夜明けのハイな精神状態……リリ的には最悪のコンディションだよな。	Ms. Kanade in high spirits after staying up all night... That really is the worst possible situation for Lily.
+219		南無……なんて心の中で合掌していると――。	I'm about to start praying for Lily's soul, when...
+220	リリ	「はぁ……やっと解放された。%D$vl1;なんだあのウシ乳の無尽蔵なかわいがりっぷりは……%D$vl2;普通、すぐに飽きるだろー……%D$vl3;はぁ……」	"...*sigh*... She finally let me go. What's up with Jugs' limitless supply of love...? People usually lose interest after a little while, but her? *sigh*..."
+221	奏	「あ、リリちゃん、かわいいおべべ着てー%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;」	"Oh, Lily, your outfit is adorable!! ♡"
+222	リリ	「――――？！」	"...!?"
+223		リリがサッと俺の背後に隠れる。	Lily quickly hides behind me.
+224	景次	「どうした？」	"What's wrong?"
+225	リリ	「あの女……なんか、%D$vl1;ウシ乳と同じ匂いがする……！%D$vl2;　近づくとヤバそうな匂いがぷんぷんしてやがる」	"That woman... she's givin' off the same scent as Jugs...! Like a siren, blaring out the message that it's dangerous to get any closer."
+226	景次	「あー、まあ、志乃さんと同じでカワイイ物に目が無いからなぁ」	"Ah... Well, she's got a weakness for cute things, just like Shino."
+227	リリ	「やっぱりな――って、%D$vl1;ちょ、おい、%D$vl2;ケージ、なに押してんだよ！%D$vl3;　アタシを生け贄にするつもりか？」	"I knew it... Hey, wait, Keiji, why are you pushing me towards her!? You planning on throwing me to the wolves?"
+228	景次	「まあまあ、たまには思いっきり可愛がられろって」	"Now, now - why not just bask in their affection, for once in your life?"
+229	リリ	「や、やーめーろー！！」	"S-stop it!!"
+230		この格好だと力が出ないのか、リリの抵抗は思ったよりも弱々しくて、アッサリ奏さんの前に差し出せた。	Maybe that getup of hers really is draining her power. She's not fighting back nearly as much as I thought she would; it took almost no effort at all to shove her in the direction of Ms. Kanade.
+231	奏	「カワイイねぇ！%D$vl1;　ねえねえ、%D$vl2;ちょっとおねーさんも可愛がっていい%D$vl3;かな？」	"You're so cute! Hey, you don't mind if Ms. Kanade gives you a little attention too, right?"
+232	リリ	「な、なんでっ！%D$vl1;　ていうか、アンタ審査員だろ？%D$vl2;　罰ゲームとはなんの関係もないだろー！」	"W-why!? And wait, weren't you judging the competition? This forfeit we've agreed is none of your business!"
+233	奏	「まーまーまー、%D$vl1;まーまーまーまー！%D$vl2;　いっぱい票入れてあげたでしょー？」	"My my my! I cast a lot of votes for you, you know!?"
+234		『一方的な試合展開過ぎて可哀相』＆『このままだと早く終わってしまう』という運営からの同情票だったけどな。	They were probably just sympathy votes to drum up more business. You know - "people will pity her if the duel's too one-sided," "it'll be over too soon if we don't do something."
+235	リリ	「……そ、それは、%D$vl1;あ、%D$vl2;ありがとう」	"...O-oh, th-thank you for that."
+236	奏	「やだ、%D$vl1;素直にお礼を言ってもらえるなんて思ってなかったから%D$vl2;ビックリしたわ。%D$vl3;ねえねえどうしたの？%D$vl4;　カワイイお洋服を着ると性格まで変わっちゃうタイプ？」	"Oh my, I never thought you'd thank me so sincerely - that really took me by surprise. What's up with you? Are you the type to go through a complete personality change when you put on cute clothes?"
+237	奏	「奏さん、%D$vl1;そういうギャップ、%D$vl2;大好物よ、%D$vl3;ハイ」	"You know, Ms. Kanade loves eccentricities like that. Come over here."
+238	リリ	「あぁぁぁぁ……」	"Aaaaaaah..."
+239		もう、抵抗する気力も残ってないのか、『奏沼』に沈んでいくリリ。	She sinks deeper and deeper into Lake Kanade. I doubt she's got any strength left with which to resist.
+240		残念ながら、そんなに縋るような目で見られても俺にはどうすることもできない。	Too bad, but however plaintively you look at me, there's nothing I can do.
+241		なぜなら――。	Because...
+242	アルネ	「カナデ、%D$vl1;それ以上いけない」	"Kanaday, no more."
+243	奏	「あ、アルネちゃん、%D$vl1;ヤキモチ？%D$vl2;　いいよいいよ、%D$vl3;一緒に可愛がってあげる。%D$vl4;ほらおいでー♪」	"Ah, R-ne, are you jealous? All right, all right, I'll give you some love too. C'mere, you. ♪"
+244	アルネ	「？！」	"...!?"
+245	奏	「あー、美少女サンドイッチ最高ですー☆　徹夜に効くぅー♪」	"Ahh, this is the best - being sandwiched between two sexy girls! ☆ This is going to last me all night! ♪"
+246		あーあ、掴まってしまったか。	Oh no, has R-ne got herself captured too?
+247	景次	「アルネ、下手に止めようとしたらそんな風に誰彼構わず巻き込まれるからな気をつけろ？」	"R-ne, be careful. If you don't make some effort to stop her, she'll drag you into it, no matter who you are."
+248	アルネ	「もう手遅れー……」	"Too late..."
+249	景次	「うん、なんか地球人として申し訳ないけど、その酔いどれ相手に俺は無力だ！」	"Yeah, I apologize on the behalf of all us Earthlings, but I'm powerless against that drunkard."
+250	リリ	「なに格好付けてサジ投げてんだアンタは……って、ちょっと、どこ触ってるんだよ？！」	"Why are you tryin' to act all cool even as you throw in the towel... Hey, wait, where are you touching me!?"
+251	奏	「どこって……ふふふ、言わせたいの？　そういうプレイ？　おねーさん、結構そういうのも好きよ？」	"Where...? Hehehe, do you want me to say it? Is that what you're into? Ms. Kanade actually likes that too, you know?"
+252	リリ	「あー、ダメだ、分かる。ケージが諦めた理由が分かる。ウチのババア連中も、酔うとこんな感じで、絡んできて離さないんだよな……」	"Ahhhh, this is hopeless. I understand why you gave up, Keiji. The old grannies on my planet are like this too, when they get drunk. Once they've got you, they just won't let go..."
+253	奏	「失敬ねー。酔ってませんよー？　ちょっと徹夜明けで気が大きくなってるだけですよーだ」	"Excuse me? I'm not drunk, OK? I'm simply a little less restrained than usual, after being awake all night."
+254	景次	「下手に受け答えができてるのに噛み合わない分、酔ってるよりタチが悪い状態ですよね、ソレ」	"That's even worse than being drunk. You're able to answer us just fine, but your responses aren't exactly what I'd call coherent."
+255	アルネ	「カナデ、シャモの胸揉んで面白いの？」	"Kanaday, is it fun to squeeze Shamo's breasts?"
+256	奏	「回復します！」	"It's revitalizing!"
+257	リリ	「なにがだ！　――って、あ、ちょ、つまむな！」	"What is!? ...Wait, ah, sto-! Don't squeeze them!"
+258	奏	「えー、同性になら触られても平気でしょー？　私はおねーさんですよー♪」	"Huh? We're both girls - what's the problem? I'm like a big sister. ♪"
+259	リリ	「いや、女に触られたら乳が減る！　それ以前にアンタのはなんかいやらしくて嫌なんだよ。鳥肌が止まらないんだっ」	"No, boobs shrink when they're touched by another woman! And more importantly, you're a pervert, so I don't like it. Damn, these goosebumps just won't go away-!"
+260	奏	「えー、志乃ちゃんにはあれだけ好き勝手させてたのに、私だけ仲間はずれー？」	"Huh? You let Shino do whatever she wanted, but now you're shutting %i1me%id out?"
+261	アルネ	「カナデの、触り方、シノと違って、ムズムズする……」	"Kanaday's touching is different from Sheeno's... It tickles..."
+262	奏	「ふひひ、そうでしょうそうでしょう？　これがオトナのテクニックというヤツよ……ほれほれー♪」	"Teehee, I know, right? These are more 'adult' techniques... Take this! ♪"
+263	リリ	「んひぃっ……！　ちょ、ほんと、この変態女はぁ、先っぽばっかり……んんっ！」	"Meeeew...! Wai-! Seriously, you total perv, you keep touching... the tips... Nnh-!"
+264	奏	「あー、この若いすべすべのお肌。触れてるだけで私までモチモチお肌に生まれ変わっていくようだわ……」	"Ahh, such baby-smooth skin. I feel like if I just keep on touching it, I too can be reborn with skin just as smooth and springy..."
+265	リリ	「ちょ、なに直に触ろうとして――おいおい、ケージ、こいつ、服の隙間から指先突っ込んできて気持ち悪い！！」	"Wait, are you trying to touch my bare skin...? Hey, Keiji! This woman keeps stickin' her fingers under my clothes - it's friggin' creepy!!"
+266	景次	「いや、実況しなくていいから」	"Um, you really don't need to give me a play-by-play of the situation."
+267	奏	「あ、景次くんごめんなさい。ひとりで寂しかったわよね？　当然、混ぜてはあげられないけど……」	"Ah, Keiji, I'm sorry. You must be lonely by yourself over there. Obviously, I can't let you join in..."
+268	奏	「この桃源郷の写真を撮る権利をあげようじゃない」	"But I can grant you the right to take a photo of this Shangri-La."
+269	リリ	「な、ちょ――ケージ、こんな口車には乗らないよな？！」	"Wha-!? Hey, Keiji, don't you DARE fall for her sweet-talk!!"
+270	景次	「――――」	"..."
+271		――スッ。	...*rustle*
+272	リリ	「こんにゃろぉぉ！　なに無言でケータイかかげてんだよ！　撮るな！　撮るんじゃないぞ！」	"You bastard! Why aren't you sayin' anything, just taking your phone out!? Hey! Don't take a photo!"
+273	奏	「そんなにカタくなんないで？　ね？　ほらほら、奏さんに任せて、身体の力をヌいて……」	"Don't get so worked up, OK? Come on, trust Ms. Kanade and let yourself relax..."
+274	リリ	「あ、あああ、んふあぁ――やぁ……絶対、絶対撮っちゃ……だめ、なんだから、なぁ……」	"Ah, aaah, nhfaaah... No... Don't, don't take it... Don't you dare... Got it...!?"
+275	景次	「…………」	"..."
+276	リリ	「ひぐぅ――？！」	"Eek...!?"
+277	アルネ	「容赦ないシャッター音、ケージは敵の手に落ちた」	"With merciless click of shutter, Kayjee falls into enemy hands."
+278	奏	「さあさあ、美少女達の恥辱に塗れた顔をたくさん撮って、あとで私に横流しを宜しくお願いしますっ！」	"Go on, go ahead and take loads of pictures of these blushing beauties - just make sure to leak them to me later!"
+279	リリ	「テメェ――あふんっ！！　あとで覚えてろよー！」	"You... Oof!! I won't let you get away with this!"
+280		すまん、アルネ、リリ。	Sorry R-ne. Sorry Lily.
+281		しかし、このときばかりは嫌がる女の子の懇願する顔にちょっとなにかしらの情欲を感じてしまうとかナントカしてしまう人種の気持ちがよくわかるな。	But it's at times like these that I really sympathize with the type who lust after girls' desperate, pleading expressions.
+282		……癖にならないように気をつけないと。	...I have to be careful not to let this turn into a fetish.
+283	リリ	「おい、ケージ、もう、良いだろっ……ん、んはぁ、撮るなぁ、こんなの、こんなアタシ、残しちゃダメェ」	"Hey, Keiji... Are you... done yet...? Nh, nhaah, no more pictures! I can't have photos of me like this lying around..."
+284	アルネ	「ん、んはぁ……カナデ、なんでお尻、撫でてるの？」	"Nh, Nhaah... Kanaday, why are you rubbing my butt?"
+285	奏	「いや、アルネちゃんはこっちかなぁって……まー、記念記念♪」	"Oh, just wondering if this is the spot that does it for you, R-ne... It's a special occasion, after all. ♪"
+286	アルネ	「ん？　んー……うん」	"Nn? Nnnn... OK."
+287		ダメだ、アルネのヤツ完全に飲まれてるな。まあ、奏さんは酔っ払いでもタチが悪い方だしな。	This is bad. R-ne's being taken in completely. Ms. Kanade is the worst kind of drunk.
+288	リリ	「――って、こらぁ！　だめぇ――って、んはぁ……はぁ、はぁ……」	"...Hey, stop! Noo... Wait, nhaah... Huff, huff..."
+289	景次	「いや、やられっぱなしのリリって珍しいから、残しておこうかと」	"Well, it's unusual to see you at such a loss, Lily, so I wanted to record it for posterity."
+290	リリ	「あ？」	"Oh?"
+291	景次	「――え？」	"...Huh?"
+292	奏	「あ、あれあれ、リリちゃん？　なんだか顔色がものすごーっく危険色を示す赤色に近くなってきたんだけど……」	"U-uhhhh? Lily? Your face is turning a deep shade of crimson, and that usually signals danger..."
+293	リリ	「ケージてめぇ！%D$vl1;　人が調子悪いのをいいことに調子乗ってると%D$vl2;鼻からキムチラーメン流し込んで溺れさせ%D$vl3;殺すぞ！」	"Keiji, you bastard! If you keep making fun of my predicament, I'm gonna stuff so much kimchi ramen up your nose that you'll die drowning in it!"
+294	景次	「…………」	"..."
+295	リリ	「おい、%D$vl1;スマホいじってないでなんとか言えよ！」	"Hey, how about you stop playing around with your phone and say something!"
+296	景次	「奏さーん、今の写真送っておきました」	"Ms. Kanade, I sent you the pictures I just took."
+297	リリ	「ふえっ？！」	"Fweh!?"
+298	奏	「ありがとー景次くん。%D$vl1;じゃあ、%D$vl2;サーバにアップしてバックアップも取っておくわねー」	"Thanks, Kei. All right, I'll upload them to the cloud and make some backups while I'm at it."
+299	リリ	「え？%D$vl1;　え？%D$vl2;　あの、ちょっと、%D$vl3;待って、%D$vl4;待って待って待って？」	"Huh? Huh? Um, hey, wait! Wait, wait, wait."
+300	景次	「…………」	"..."
+301	奏	「…………」	"..."
+302	リリ	「……待って%D$vl1;？」	"...Wait?"
+303	景次	「もう全ての処理は終わってるぞ」	"She's already finished processing all the data."
+304	奏	「三次バックアップまで完了してるわよ」	"I've made three backup copies, too."
+305	リリ	「まじかぁあああああ！？%D$vl1;　なんだ？%D$vl2;　アンタら地球人は鬼か？！%D$vl3;　獣か？！%D$vl4;　外道か？！%D$vl5;　海賊に正装以外着せて撮って保存してバラ撒いて！！」	"Seriouslyyyyyy!? What the hell? Are you Earthlings really such monsters!? Beasts!? Fiends!? To think you'd spread around pictures of a pirate in such a state of undress!!"
+306	奏	「あ、まだバラ撒いてないから安心%D$vl1;して？」	"I haven't shown the photos to anyone else yet, so relax, OK?"
+307	リリ	「できるか！%D$vl1;　つーか、%D$vl2;んな恥ずかしい写真、%D$vl3;もしおねーちゃんに見られたりしたらどーすんだよ！%D$vl4;　アタシを社会的に抹殺する気か！」	"As if I can relax! What'll I do if my sister sees that embarrassing picture of me!? You want me to be a social pariah!?"
+308	奏	「え、%D$vl1;リリちゃんってお姉ちゃんいるの？%D$vl2;　カワイイ？%D$vl3;　それとも美人系？」	"Huh, you have a sister, Lily? Is she cute? Or she more the sexy type?"
+309	リリ	「うっせぇー！%D$vl1;　アンタには絶対教えねぇ！！」	"Shut it! I'm certainly not telling %i1you%id!!"
+310	リリ	「まあ、%D$vl1;今撮った画像データを渡してくれるなら、%D$vl2;あのダメ姉貴のことを教えてやらんこともないけどさ」	"Well, actually, if you'll send those photo files over to me, I don't mind telling you about my failure of a sister."
+311		なんか、なんだかんだで語りたそうな顔してませんかね、アレ。	Maybe it's just my imagination, but it looks like she's dying to talk about her.
+312	奏	「ふーん……%D$vl1;そう来るのねぇ」	"Hmm... I see what you're up to."
+313	リリ	「ホレホレ、%D$vl1;今ならデータを渡すだけだぜ？」	"Come on, all you have to do is hand over the data, OK?"
+314	奏	「で、%D$vl1;どんな感じの子なの、%D$vl2;アルネちゃん」	"So, what's she like, R-ne?"
+315	リリ	「！」	"...!"
+316	アルネ	「アルネにそっくりで、%D$vl1;胸だけが大きい」	"Exactly like R-ne, but with big breasts."
+317	リリ	「金属娘ェェェェェエエエエエエエエエエッ！！%D$vl1;　テメェ、%D$vl2;なに勝手に喋ってんだ！」	"Hey, Little Miss Metal!! Who gave you the right to flap your lips like that!?"
+318	奏	「へー、そうなんだぁ、%D$vl1;お姉ちゃんはアルネちゃんにそっくりなんだぁ――って、%D$vl2;金属娘？%D$vl3;　どういうこと？」	"Huh, really? Your sister looks just like R-ne? Wait - what do you mean, 'Little Miss Metal'?"
+319	景次	「あ――そういえば奏さん、その辺の理由知らないんでしたっけ……」	"Ah... Come to think of it, we never told you about that, did we...?"
+320	奏	「うん。%D$vl1;リリちゃん達が遠い空からやって来た猫型宇宙人っていうのは%D$vl2;みんなの口ぶりから何となく知ってるんだけどね」	"No. But from what everyone else was saying, I've at least gathered that Lily and the others are cat aliens who come from far, far away."
+321	リリ	「ね、%D$vl1;猫じゃないって言ってるだろぉ！%D$vl2;　アタシはニャンコティア星のニャンコニア%D$vl3;だ！」	"I-I keep telling you, we're not cats! I'm a Nyanconian, from the planet Nyancotia!"
+322	奏	「へー、%D$vl1;なんだか面白そう。%D$vl2;おっぱい揉まないから、%D$vl3;もっと詳しく教えて教えて♪」	"Huh... This sounds interesting. I promise I won't squeeze your boobs - can you tell me more? ♪"
+323	リリ	「ケッ、%D$vl1;お断りだ。%D$vl2;なんでアンタなんかに――」	"Tch, no way. Why should I tell the likes of you...?"
+324	奏	「えと、景次くん、%D$vl1;ＳＮＳに拡散するのって、%D$vl2;どこが一番早いんだっけ？」	"Um, Kei, which social network's best for uploading stuff, if you want to make it go viral?"
+325	リリ	「わかった！%D$vl1;　わかったから！%D$vl2;　全部話すから勘弁してくれー！」	"All right! I get it! I'll tell you everything - spare me, please!"
+326	奏	「素直でよろしい」	"Good girl. Honesty is the best policy."
+327		……ほらな、酔っ払いと年上のおねーさんには逆らわない方がいいんだよ……。	...It's really best not to go up against an older lady, especially not when she's drunk...
+328		というわけで、奏さんはアルネやリリの事情を聞くだけ聞いて――。	Kanade asks as much as she can about R-ne and Lily...
+329	奏	「はー、面白かったー。まさか生きている内に本当のスペースコメディを聞けるなんてねぇ」	"Ahh, that was fun! I never would've thought I'd get to hear about a real-life sci-fi comedy in my lifetime."
+330		と、ひとしきり満足した顔をして、帰って行ってしまった。	At that, she heads off home with a satisfied look on her face - for the time being.
+331	リリ	「……ったく、%D$vl1;なんだったんだあの嵐のような女は、%D$vl2;押しが強すぎる……%D$vl3;ウシ乳も将来はあんな感じになるのか？」	"...What's up with that woman? She's pushy - just a whirlwind of questions. Is Jugs gonna be like that when she grows up, too?"
+332	アルネ	「ひろーこんぱいれす」	"Totawy exhawsted."
+333		帰り道にある商店街の駄菓子屋、その店先のベンチでふたりがぐったりとしていた。	We plop ourselves down on a bench in front of the shopping district's candy store, on our way home.
+334	景次	「ははは、お疲れさん……ほれ、アイス買ってきたからみんなで分けような」	"Hahaha, I bet you are... Here, I bought some ice cream. Let's eat it together."
+335	アルネ	「Ｊａ！」	"Ja!"
+336	リリ	「そうやって物でつって誤魔化そうとするのは%D$vl1;お前たち斑馬町のヤツらの悪い癖だ」	"You Hanma Town types are always tryin' to manipulate others with food and trinkets. It's a bad habit."
+337	景次	「ソーダ、ストロベリー、チョコミント、どれがいい？」	"I've got soda pop, strawberry, and mint chocolate flavors. Which do you want?"
+338	アルネ	「アルネ、%D$vl1;ソーダ！」	"R-ne, soda!"
+339	景次	「はいよ。リリは？」	"Here you go. Lily?"
+340	リリ	「こんな格好をしていてもアタシは%D$vl1;“ニャゴヤ・コーチンⅡ世”の子孫だぞ。%D$vl2;物でつられるはずが――」	"Even in this ridiculous outfit, I'm still a descendant of the great Nyagoya Cochin II. Don't think you can win me over with food..."
+341		――ピト。	...*prod*
+342	リリ	「ひゃうんっ！！%D$vl1;　冷たっ！%D$vl2;　な、なにすんだよ！%D$vl3;　耳は、耳はやめろよなー！%D$vl4;　すっげー敏感なんだからな！」	"Hyaahn!! That's cold! W-what are you doing!? No, not my ears! They're sensitive, dammit!"
+343	景次	「悪い悪い、で、どっちにする？　お詫びにストロベリーとチョコミント、両方でもいいぞ？」	"Sorry, sorry. So what'll it be? Or, by way of apology, I'll let you have both the strawberry and mint chocolate ones if you want."
+344	リリ	「……ったく、見え透いた気を遣いやがって」	"...Tch. You're obviously just taking pity on me."
+345	リリ	「ストロベリーだ。%D$vl1;チョコミントなんて歯磨き粉の味みたいなもの%D$vl2;食えっかよ」	"I'll have the strawberry. As if I'd wanna chow down on mint chocolate - it tastes like toothpaste!"
+346	景次	「まあ、たしかに独特だけどな。慣れると結構おいしいぞ、チョコミント」	"Well, it's a unique flavor, I admit. But mint chocolate is pretty good once you get used to it."
+347	リリ	「へいへい……」	"Yeah, sure..."
+348		アイスを配り、各々封を解いて食べ始める。	After I hand out the ice cream, we open up the tubs and start eating.
+349	アルネ	「んー♪　んぅーー♪」	"Nn. ♪ Nnuh... ♪"
+350	リリ	「金属娘、%D$vl1;うまそうに食べるなぁ……」	"Little Miss Metal, you sure look like you're enjoying that..."
+351	アルネ	「んー♪%D$vl1;　冷たいの、おいしいっ、%D$vl2;好きっ」	"Nn. ♪It's cold and tasty. I like!"
+352	リリ	「アンタは幸せそうだなぁー。%D$vl1;アタシは、%D$vl2;この[ほし,1]惑星に来てからいいことなんてなにもないぞ」	"You look so happy. This planet's brought %i1me%id nothing' but trouble."
+353	景次	「まあまあ、今日のはほんとたまたまタイミングが悪かっただけだって」	"There, there. We just had bad timing today, that's all."
+354	リリ	「タイミングねぇ……%D$vl1;あむ、%D$vl2;んれろ」	"Bad timing, huh...? Mm... *lick*..."
+355		リリの小さな赤い舌が、ピンクのストロベリーアイスを削っていく。	Lily's little red tongue laps away at the pink ice cream.
+356	アルネ	「あむあむ、%D$vl1;んれろ……ん、%D$vl2;んふ♪」	"...Nom nom... *lick*... Nh, Nhf. ♪"
+357	リリ	「――――」	"..."
+358	アルネ	「シャモ、%D$vl1;欲しいの？%D$vl2;　交換する？」	"Shamo, want some? Want to trade?"
+359	リリ	「ちげーよ。%D$vl1;ってーか、%D$vl2;アタシのも喰うか？%D$vl3;　なんか腹一杯だ」	"No, I don't. Actually, do you want the rest of mine? I'm starting to feel full."
+360	アルネ	「うん！%D$vl1;　ありがとー、%D$vl2;シャモ」	"Yeah! Thanks, Shamo."
+361	リリ	「シャモ言うな、%D$vl1;シャモって……」	"Stop callin' me 'Shamo'..."
+362		いつもより幾分柔らかく苦笑して、アルネを見つめるリリ。	Lily fixes her gaze on R-ne, but that exasperated smile of hers looks somewhat softer than usual.
+363		その顔はなんだか懐かしそうで……。	That expression looks very familiar, somehow...
+364	景次	「アルネがどうした？」	"Why're you staring at R-ne? Something up?"
+365	リリ	「あ……%D$vl1;んや、%D$vl2;それにしても、%D$vl3;ほんとよく似てんなぁ……と思って」	"Ah... Nyah, I was just thinking about how similar she looks..."
+366	景次	「ああ、お姉さんのことか」	"To your sister?"
+367	リリ	「コレで乳があったら、%D$vl1;アタシでも一瞬見間違うかもしれねーなぁ」	"If she had tits, I might've mistaken her for Lala."
+368	景次	「そんなに似てるのか」	"They really look %i1that%id much alike?"
+369	リリ	「ああ、%D$vl1;こうしてアイスをなめてる姿とか、%D$vl2;姉貴の小さい頃にそっくりだ」	"Yeah. Even the way she's lickin' that ice cream is exactly how my sister did it when she was little."
+370	リリ	「そうそう、%D$vl1;姉貴ったらよ、%D$vl2;金属アレルギーのくせして、%D$vl3;金属製のカップでしか売ってないアイスばっか喰っててさ」	"My sister's allergic to metal, but she always insisted on eatin' this particular ice cream, that's only sold in metal cups."
+371	リリ	「調子悪くなるのに『食べないと死ぬー！』%D$vl1;とか言ってダダこねてさ。%D$vl2;結局アタシが真ん中だけすくって姉貴に食べさせて、%D$vl3;残りはアタシが食べてたんだよなぁ……」	"Even though it made her sick, she'd just throw these tantrums, sayin' she was gonna die if she didn't get to eat some. So I always ended up scooping the ice cream from the middle of the tub and feeding it to her, and then I'd have to eat the rest myself..."
+372	リリ	「ほんと、%D$vl1;自己中な姉貴だよなぁ……%D$vl2;ほんと、%D$vl3;今頃どこでなにやってんのやら……」	"Seriously, she's so selfish... But I really do wonder where she is and what she's doing right now..."
+373	景次	「なんか、俺のイメージの中のララさんと違うなぁ」	"That's kinda different from the image I have of her..."
+374	リリ	「なんだよ、%D$vl1;姉貴のことは全然覚えてねーんじゃなかったのかよ」	"What? I thought you said you didn't remember her at all?"
+375	景次	「そうなんだけどさ。でも、なんだかリリの話を聞いてて、懐かしいなぁって感じた」	"That's true, but... your stories about her feel familiar to me for some reason."
+376	リリ	「人間ってのは、%D$vl1;そんなに物忘れが激しいのか？%D$vl2;　さっきも、%D$vl3;わざわざ写真を撮ってただろ？」	"Do you humans really forget things that quickly? Is that why you were takin' all those photos just now?"
+377	景次	「え、いや……写真ぐらい普通だと思うけど」	"Huh? Nah... It's pretty normal to take photos of stuff like that..."
+378	リリ	「そうか？%D$vl1;　大事なモノならだいたい１度見たら覚えるだろ。%D$vl2;忘れるから写真なんか撮るんだろ？」	"Really? If something's important, you really should be able to remember it at just a glance. You take photos of this stuff 'cause you'd forget it otherwise, right?"
+379	景次	「ああ、そういやリリは、アルネの耳に気付いたら、すぐにララさんと同じって気付いたな」	"Oh, come to think of it, when you first saw R-ne's cat ears, you immediately noticed they were the same as Lala's, didn't you?"
+380	リリ	「ば、ばっか、%D$vl1;別に姉貴が好きとかそういうことじゃなくてだな、%D$vl2;姉貴の耳は特徴的っていうか、%D$vl3;その、だな――」	"Y-you moron! It's not 'cause I love my sister, or anything like that... Her ears just happen to be pretty unique, so... You know..."
+381	景次	「わかってるって」	"I know, I know."
+382	リリ	「んな顔で言われても信じられねぇーよ」	"C'mon, don't look at me like that!"
+383	景次	「ははっ……どんな顔だよ」	"Haha... Like what?"
+384	リリ	「…………」	"..."
+385	景次	「リリ？　なんだよ、改まって顔を見られるとなんか身構えるんだが……」	"Lily? What is it? Don't stare at me up close like that - it makes me nervous..."
+386	リリ	「……アンタってさ、%D$vl1;姉貴のことろくすっぽ覚えてないクセに、%D$vl2;なんでおせわになった人と思ったり、%D$vl3;時計を大事にしてたりするんだ？」	"You barely even remember my sister - why're you so convinced she was nice and friendly? Why do you treasure that watch so much?"
+387	景次	「そうは言われても、そう感じるんだから仕方ないだろ」	"I see where you're coming from, but it's just a feeling I have. That's all there is to it."
+388	リリ	「……そっか？%D$vl1;　記憶があるならそれはわかるんだけどよ。%D$vl2;アンタにはそれがない」	"...Really? I'd understand if you actually had some memories of her to back that up, but you don't."
+389	リリ	「なのにどうして、%D$vl1;姉貴にそんな思い入れがあるんだろーと%D$vl2;思ってさ」	"So I'm just curious about why you're so attached to her."
+390	景次	「………………言われてみたら、そうだな」	"...Come to think of it, you have a point."
+391		ララさんの記憶は無い。なさ過ぎるほどないのに。なぜ、こんなに思い入れがあるんだ？	I have no memories of Lala whatsoever. None at all. So why %i1do%id I have such a strong emotional attachment to her?
+392		子供の時の記憶だから、といえばソレまでなんだろうけど。	If it was just another childhood memory, it wouldn't matter so much.
+393		……それでも、歯車が噛み合ってないような心地悪さを感じる。	...But something here doesn't add up, and it doesn't sit well with me.
+394	リリ	「ま、%D$vl1;なんでもいーや、%D$vl2;姉貴はムチャクチャな人だしなー、%D$vl3;深層心理にトラウマとして植え付けられて、%D$vl4;記憶に蓋をしてるってこともあるかもだしな」	"Oh well, whatever. My sister's crazy. I wouldn't be surprised if she caused some kind of deep psychological trauma that's impaired your memory."
+395	景次	「いやいや、そんなことはないと思うけど……良くしてもらった感じしかないけど」	"No, no, I don't think it was anything like that... I get the feeling she was nothing but kind to me."
+396	リリ	「記憶がないのにか？」	"Even though you don't remember anything?"
+397	景次	「…………だよな」	"...Yeah."
+398		あれ、なんで俺、そんな風に思ったんだ？	Huh? Why do I feel that way about her?
+399		考えてみるが、思考の海に潜れば潜るほど靄がかかっていくようで。	I try to think back, but the deeper I dive into my memories, the hazier everything seems...
+400	景次	「…………なんだろ、これ」	"...What's going on?"
+401		――拭いきれない違和感。	I can't get rid of this unease.
+402	景次	「俺、ニャーニャー剤でも飲まされたんじゃないのか？　あれって、記憶を消せるんだろ？」	"Could someone have slipped me some Meow Meow Drug, or something? That stuff erases your memories, right?"
+403	リリ	「いや、%D$vl1;それはねーって。%D$vl2;あれは猫になっている前後の記憶がなくなるだけで、%D$vl3;何日もさかのぼって記憶を消せるわけじゃない」	"Nah, it wouldn't be that. The drug erases your memories, but only from right before you start acting like a cat. You can't use it to erase several days' worth of memories."
+404	景次	「そっか……なら、ララさんのこと全く思い出せないのもおかしいよな」	"I see... But then it's strange that I can't remember Lala at all."
+405		俺がずっと猫でいたら、それはそれでさすがに周りが大騒ぎしただろうし。	If I'd been acting like a cat that whole time, I'm sure everyone would've made a big fuss.
+406		だからといって、自分ではララさんのことはなにも掘り返せない。	But I still can't seem to dig up any memories related to Lala.
+407		ほんと、なんなんだこれは――。	Seriously, what's going on...?
+408	リリ	「ちょっと、%D$vl1;マジに調べてみるか、%D$vl2;その辺」	"Do you want me to look into it properly?"
+409	景次	「……いいのか？」	"...You'd do that?"
+410	リリ	「んあ？%D$vl1;　どういうことだよ、%D$vl2;知りたくねえのか？」	"Huh? What, you don't really want to know?"
+411	景次	「いや、そっちに得なんて全然無いのになんか悪いなぁと」	"It's just that I don't want to impose - you wouldn't get anything out of it."
+412	リリ	「はん、%D$vl1;しかたねーだろ、%D$vl2;こっちだって姉貴を探さなきゃなんだし」	"Hmph, what's the alternative? I've gotta look for my sister too, you know."
+413	景次	「……ああ、そーだな。早く見つけないとな」	"...Oh yeah, that's right. You want to be reunited with her as soon as possible."
+414	リリ	「おい、%D$vl1;なんだそのニヤケ顔はっ！%D$vl2;　言っとくが、%D$vl3;姉貴捜しはあくまでついでだからな、%D$vl4;ついで！」	"Hey, what's with the creepy grin!? I told you, I'm here on business - I'm just searchin' for her on the side, that's all!"
+415	景次	「ああ、わかってるって――」	"Yeah, yeah, I know..."
+416	アルネ	「ケージ、%D$vl1;アイス！」	"Kayjee, ice cream!"
+417	景次	「ああっ。あぶねっ！」	"Aah! That was close!"
+418		溶け落ちそうになっていたチョコミントを口で咥え込む。	I catch the melting mint chocolate ice cream in my mouth before it drips.
+419	アルネ	「はは、%D$vl1;セーフっ」	"Haha, safe."
+420	景次	「あむ……アルネ、食べるか？」	"Mm... R-ne, want some?"
+421	アルネ	「いいの？%D$vl1;　もらう♪%D$vl2;　ありがと」	"Really? Want it.♪ Thanks."
+422		アイスを受け取って微笑むアルネはいつものアルネで。	R-ne's the same as always; she takes the ice cream from me with a smile.
+423		そこにララさんの面影は一寸たりとも挟まったりしない。	I don't see a single trace of Lala in her.
+424		リリ曰く、ララさんにうり二つだというのに。	Even though, according to Lily, they look exactly alike.
+425		なんだか俺の中で、最近はすっかりアルネとララさんは別々になっていて。	I've recently come to think of R-ne and Lala as two totally separate individuals.
+426	景次	「まあ、アルネが成長したってことなのかな……」	"Well, maybe that's because R-ne's matured so much..."
+427	アルネ	「？？？%D$vl1;　ケージ？　どしたー？」	"...? Kayjee? What's wrong?"
+428	景次	「んーん、こぼれるから急いで喰えよ」	"Nothing. You should eat that quickly before it melts."
+429	アルネ	「うん%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;」	"OK. ♡"
+430		頭を撫でると、アルネが嬉しそうに喉を鳴らした。	I pat R-ne on the head, and she purrs contentedly.
+431	リリ	「…………」	"..."
+432		そんな俺たちを、リリがじっと眺めている。	Lily just sits there, quietly observing us.
+433		それにちょっと照れくささを感じていると――。	I'm starting to feel a bit embarrassed, when...
+434	リリ	「――！%D$vl1;　おい、ケージ、%D$vl2;誰かに見られている」	"...! Hey, Keiji, we're being watched."
+435	景次	「……？　そりゃ、まあメイド服以外のおまえって珍しいからな」	"...? Of course we are. It's so unusual to see you in anything other than your maid uniform."
+436	リリ	「な――そ、%D$vl1;そうじゃなくてだな、%D$vl2;もっと危険なヤツだ。%D$vl3;しいていうなら――%D$vl4;そう、%D$vl5;獲物を狙うような、%D$vl6;そんな視線だ」	"Wha...? Not like that. It feels more threatening. ...Yeah, it's kinda like when a predator's eyeing its prey."
+437	景次	「なっ……もしかして、アルネの存在がどこかにバレたのか――？！」	"Wha-!? Could it be that someone's found out about R-ne...!?"
+438		そう思い、あたりを見渡してみると――。	Suddenly on high alert, I survey our surroundings...
+439	犬	「がぶがぶがぶがぶがぶッ！」	"Ruff ruff ruff ruff ruff!"
+440	景次	「…………」	"..."
+441		あー、コレはたしかに狙ってたわー。完璧に狙われてたわー。	Ah. Looks like there is a predator about. And we really are its prey.
+442		そんな犬に、アルネはアイスを食べ終えて指を舐め、そっと手を伸ばし――。	R-ne, who's finished her ice cream, licks her fingers and stretches her hand out towards the dog...
+443	アルネ	「ほれほれほれほれー！　ここか、ここなんだろー！」	"Here you go! You like it there? You do, don't you!?"
+444	犬	「きゃふぅ！　わふわふ、わふぅーーーーーーん★」	"Woof! *pant* *pant*... AROOOOO...! ★"
+445	リリ	「なんだこりゃ……」	"What the heck...?"
+446		そりゃ、俺もいつも思うけど、もはや恒例行事なので……。	That's exactly my reaction every time, but this is pretty much a daily ritual now.
+447		でもまあ、どこかの組織に狙われてるとか、そういうのじゃなくて良かった良かった……。	Anyhow, I'm glad we're not actually being targeted by some kind of shady organization...

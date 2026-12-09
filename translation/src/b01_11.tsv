@@ -1,0 +1,321 @@
+0		――結局、あのあとも急ぎの案件が入ってしまい、一段落して家に帰ったのは夜だった。	...I ended up squeezing in another rush job after that, and by the time I was ready to wrap it up and go home, it was already late.
+1	景次	「ただいま。奏さん、志乃さんは？」	"I'm home. Ms. Kanade, how's Shino?"
+2	奏	「大丈夫よ。%D$vl1;さっき電話で話した通り、%D$vl2;夏風邪と貧血で倒れただけだから」	"She's fine. Like I told you on the phone, she has a summer cold, and she collapsed due to a touch of anemia."
+3	景次	「でも――」	"But..."
+4	奏	「景次くん。%D$vl1;落ち着いて」	"Keiji, calm down."
+5	景次	「――――」	"..."
+6	奏	「心配なのはわかるわ。%D$vl1;でも、%D$vl2;そんな汗だくのドロドロで病人に会っちゃダメ」	"I understand that you're worried. But you can't go visit a sick person all drenched in sweat and grease."
+7		言われ、そこで自分がいかに汗をかいていたかに気付く。	It's only when she says this that I realize how sweaty I actually am.
+8	奏	「心配なのは分かるけど、%D$vl1;そんなんじゃ余計気を遣わせてしまうわよ」	"I understand that you're worried, but if you go to see her like that, you'll only end up passing those worries on to %i1her%id."
+9	景次	「……はい」	"...OK."
+10	奏	「ん、%D$vl1;聞き分けがあってよろしい。%D$vl2;じゃあ、%D$vl3;顔と手を洗って、%D$vl4;シャツだけでも着替えてきなさい」	"Mm, it's best to try and stay level-headed, and listen to what others have to say. All right, go wash your face and hands, and change out of your shirt, at least."
+11	景次	「わかりました。ダメですね、そんな簡単なことにも気付けないなんて」	"OK. I'm really useless, aren't I, not to have noticed something so basic."
+12	奏	「あ、でもね、%D$vl1;景次くん。%D$vl2;私だったら、%D$vl3;そんな風に駆けつけてくれたら、%D$vl4;その汗、%D$vl5;舐めてあげたくなるぐらい嬉しいわよ？」	"Well you know, Keiji, if you came running to %i1me%id covered in sweat, I'd be so happy I'd want to lick it all off for you."
+13	景次	「いや、それはちょっと嬉しくないです」	"Um, that doesn't exactly make %i1me%id very happy."
+14	奏	「え――そう、%D$vl1;なの？」	"Huh...? Really?"
+15		よくそんな新鮮な驚きが見せられるなこの人は。	It's amazing that she's genuinely surprised at the tenor of my answer.
+16		念入りに身体を綺麗にしてから着替えを済ませ、志乃さんの部屋に向かう。	After making an effort to clean myself off, I head for Shino's room.
+17	景次	「志乃さん、景次だけど……入ってもいい？」	"Shino, it's Keiji... Can I come in?"
+18	志乃	「うん、いーよー」	"Yeah, sure."
+19		良かった――声で聞く限りは元気そうだ。	Good... Judging by her voice, she seems to be in good spirits, at least.
+20	志乃	「おかえり、景くん」	"Welcome back, Kei."
+21	景次	「志乃さん……ただいま。起きてて大丈夫なの？」	"Shino... I'm home. Should you be sitting up like that?"
+22	志乃	「うん。へーき。あ、でもあんまり近づかないでね、うつっちゃうと大変だし」	"Yeah. I'm fine. Ah, but don't get too close, OK? I wouldn't want you to catch my cold."
+23	景次	「あ……うん」	"Ah... OK."
+24		とりあえず、座布団が置かれている場所に座る。	I sit down on a cushion on the floor.
+25		布団から離れてるのは、志乃さんがそう言ったのだろう。	The cushions are positioned some distance from the bed, presumably under Shino's instruction.
+26	景次	「……良かった、元気そうで」	"You seem well - that's a relief."
+27	志乃	「もう、みんな大げさなんだから」	"Geez, you're all overreacting."
+28	奏	「それでも、大事にしなきゃね？」	"But you do need to take better care of yourself, OK?"
+29		振り返るとそこには、さっき部屋に入るときは姿が見えなかった奏さんが。	Turning around, I spot Ms. Kanade, who wasn't there when I entered the room.
+30	志乃	「あ……すみません、ご迷惑をおかけします」	"Ah... I'm sorry for troubling you."
+31	奏	「もう、ここに来る度にそれを聞かされて……ちょっと、姑いじめなのかしらって思っちゃうわ」	"My, you say that every time I come here... Like I'm some evil in-law."
+32	志乃	「姑って、わたし、結婚もまだなのに……」	"In-law? But I'm not even married yet..."
+33	奏	「いや、そこは“奏さん、姑とかいう年じゃないですよ！”とか突っ込んで欲しかったのだけれど……」	"No, that's where you're supposed to say, 'Ms. Kanade, you're far too young to be someone's mother-in-law!'"
+34	志乃	「あ……すみません。わたし、ボーッとしてて」	"Oh... I'm sorry. I was spacing out."
+35	景次	「いや、志乃さんの場合、いつも通りでも気付かなかったと思うけど」	"Uh, I don't think that's something you'd have picked up on even if you were your usual self."
+36	志乃	「もぉー、景くん？」	"Geez, Kei."
+37	奏	「２人ともナチュラルにおねーさんに厳しいなぁー。やけ酒していい？」	"That natural rapport of yours was making me feel left out. Mind if I go and drown my sorrows?"
+38	景次	「いいですけど、おじさん達誘ってやってくださいね」	"Not at all, but make sure to invite Pops and the others too."
+39	奏	「もう、本当にイケズになっちゃってまぁ……ふふふ」	"My, you've grown up to be so mean... Hehehe."
+40	アルネ	「シノー、水とヒエヒエシート持ってきたー」	"Sheeno, brought water and cold compress."
+41		と、今度は盆にミネラルウォーターと、冷却シートを載せたアルネがやってきた。	R-ne arrives with both objects balanced on a tray.
+42	志乃	「アルネちゃん、ありがとー」	"Thanks, R-ne."
+43	アルネ	「うん。%D$vl1;あ、カナデ、また勝手に。出て行くー」	"Nn. Ah, Kanaday - you're back in here again. Go outside."
+44	奏	「えー、ちょっとぐらいいいじゃないー、せっかく景次くんが来たんだし……」	"Huh? I'll just stay a little while - it'll be fine. Keiji's finally here, too..."
+45	アルネ	「人間は、病気うつるかもだから、ダメ」	"Humans pass illnesses to each other - no."
+46	奏	「ハイハイ分かったわ、だから押さなくても出て行くから」	"OK, OK, I get it, I'll leave by myself, no need to push me."
+47	アルネ	「ケージも、終わったらすぐ出る。シノのお世話は、アルネのお仕事だから」	"Kayjee, you go out too, when finished. Taking care of Sheeno is R-ne's job."
+48	景次	「お、おう……わかった」	"O-oh... OK."
+49	アルネ	「それじゃ、シノ、お大事に」	"Later, Sheeno. Take care."
+50	奏	「じゃねー、あとは２人でごゆっくり」	"See you. Enjoy yourselves, both of you."
+51	志乃	「ふふ、はぁい」	"Hehe, we will."
+52		柔らかな志乃さんの声に押されるように、２人が部屋を出て行く。	Shino's gentle tone appears to nudge them through the door.
+53	景次	「アルネ、張り切ってますね」	"R-ne's really eager to help, isn't she?"
+54	志乃	「うん。“自分は病気がうつらないから、適材適所”なんだって。張り切って可愛いよねぇ……あーん、だっこしてぎゅーぎゅーしたい」	"Yeah. 'R-ne doesn't get ill, so R-ne's the right person for the job' - that's what she said. It's really adorable when she tries so hard... Ahh, I just want to give her a massive hug."
+55	志乃	「――けほけほっ」	"...*cough* *cough*..."
+56	景次	「ほら、体調悪いんだからあんまり興奮しないで」	"Hey, you're still sick. Don't get too carried away."
+57	志乃	「えへへ……気をつけるね」	"Ehehe... I'll be careful."
+58	景次	「ほんと、気をつけてくださいね」	"Seriously, please do."
+59	志乃	「んー、平気だと思ったんだよ？　ただ、ちょっと色々重なっちゃったみたいで」	"Mm. I thought I was fine, you know? But then, it was just too much at once..."
+60	景次	「…………」	"..."
+61	志乃	「景くん？」	"Kei?"
+62	景次	「その、朝も咳き込んでたのに、気付けなくて――」	"Um, you were coughing this morning too, but I didn't realize-"
+63	志乃	「それ以上はダーメ、景くん。謝らないで」	"Hold it there, Kei. Don't apologize to me."
+64	景次	「…………うん。ごめん」	"...OK. I'm sorry."
+65		柔らかいけど、ハッキリとした言葉で諭され、素直に頷いた。	That gentle but unambiguous instruction coaxes a meek nod from me.
+66	志乃	「景くん……わたしはね、むしろ、気付かれなくて嬉しいんだよ？」	"I was actually glad you didn't notice, Kei."
+67	景次	「――――」	"..."
+68		その言葉が、スッと胸に刺さり、抉っていく。	Her words are a shot through the heart.
+69	景次	「そっか――そうだよね、志乃さん」	"I see... You're right, Shino."
+70	志乃	「――うん。そーだよ、景くん。わたし、ほんとーに嬉しい」	"...Yeah. Really, Kei - I'm pleased not to have worried you even more."
+71	景次	「……ん」	"...Hm."
+72		言葉もなく、ただ、志乃さんが優しく微笑んでいる顔をじっと眺めていたかった。	I just want to keep gazing at Shino's gentle smile, without saying a word.
+73		穏やかに笑う、少し熱っぽいその頬の赤。	Her cheeks are red - she's likely a little feverish - but her smile is perfectly tranquil.
+74		その姿に、先ほど抉られた胸が、ゆっくりと元に戻っていくのを感じる。	The pain in my chest from earlier slowly fades away.
+75	志乃	「でも、本当に大丈夫だと思ったんだけどなぁ……」	"But I genuinely thought I was OK."
+76	景次	「そうだ、やっぱり原因は夏風邪？」	"So do you think it's just a summer cold?"
+77	志乃	「うん、たぶんね……あとは……」	"Yeah, probably... And also..."
+78	景次	「？　どうしたの？」	"...? What's wrong?"
+79	志乃	「あ、や……ほら、女性特有の……ね？」	"Ah, nothing... It's just... That thing all girls have... You know?"
+80	景次	「あ、ああ……」	"Ah, oh..."
+81		だから今朝、だるくて起きられずに寝坊してたのか。	So that's why she was so tired that she overslept this morning.
+82	志乃	「頭痛と貧血に猛暑が重なっちゃってね……いつものバス停を下りたところでフラッときちゃって」	"My headache, and the anemia, and the heat outside today... It all just piled up, and I ended up staggering a little when I got off the bus at my usual stop."
+83	志乃	「近くにいた常連のおばーちゃんも、最初わたしがひなたぼっこしてるだけかと思って、あとで聞いて驚いたって言っててね……悪いことしちゃったなぁ」	"An old lady who's a regular at the cafe saw me and thought I was just sunbathing at first. She was shocked when she heard what happened later... I feel kind of bad."
+84	景次	「それで、そのお婆さんの知らせで、ユニさんたちが駆けつけたってことですか」	"So she let the staff know, and then Yunie and the others came to get you?"
+85	志乃	「うん……。思ったよりも疲れてたみたい。あはは……」	"Yeah... I guess I was more tired than I thought. Ahaha..."
+86	景次	「最近色々抱えすぎなんですって」	"You've been working too hard lately."
+87	志乃	「えー、これぐらいどうってことないって。むしろ、[ウチ,1]銭湯のお仕事を景くん達に手伝ってもらって、楽させてもらってるよ？」	"Huh...? It's nothing. Since you guys have been helping me out at the bathhouse, I've actually been able to take it pretty easy..."
+88	景次	「こんなときぐらい、俺にまで気を遣わなくていいですから」	"You really don't have to shower me with flattery when you're in this state, OK?"
+89	志乃	「……んーん、本当だよ」	"...Mm-mm, I mean it."
+90	志乃	「たしかに、アルネちゃんのことや、喫茶店のお手伝いとか大変なことはたくさんあるよ？」	"With the whole R-ne situation, and my helping out at the cafe, things have gotten pretty hectic around here."
+91	志乃	「でも、それは大変な事だけど、辛いことじゃないから」	"It's a lot of work, though it's not unpleasant."
+92	景次	「志乃さん……」	"Shino..."
+93	志乃	「わたしこそ、ごめんね。心配かけて。お仕事に集中できなかったでしょ？」	"I'm the one who should be apologizing. I made you worry, after all. Were you able to concentrate on work at all today?"
+94	景次	「志乃さん、俺にはダメって言って、自分は謝るんですか？」	"So you're allowed to apologize, Shino, but not me?"
+95	志乃	「あ――ほんとだ。ごめんね」	"Ah... You're right. I'm sorry."
+96		笑ってまた謝る俺の大好きなおねーさん。	The girl I so care for smiles and apologizes once more.
+97		ほんと、この人は自分のコトとなるといいかげんだ。	Honestly, she has absolutely no clue how to take care of herself properly.
+98	志乃	「――けふけふっ」	"...*cough* *cough*..."
+99	景次	「あ、大丈夫？」	"Uh, are you OK?"
+100	志乃	「ん、ヘーキ。むしろ、景くんの顔見たら元気出たよ？　いつもありがとね」	"Mm, I'm fine. I feel a lot better for seeing you, actually. Thanks for everything."
+101	景次	「……そっか」	"...Sure."
+102		やっぱり元気なかったんじゃないか、と思うのは考えすぎだろうか。	Maybe I'm overthinking things, but she really isn't feeling good from the sounds of it.
+103	志乃	「うつっちゃ悪いし、わたしもそろそろ眠くなってきたかな……」	"Well, I'd feel bad if you caught my cold, and I'm starting to feel a little sleepy..."
+104	景次	「ん。わかった。ゆっくり休んで、志乃さん」	"Yeah, got it. Get some rest, Shino."
+105	志乃	「はーい、お見舞い、ありがとぉー」	"OK. Thanks so much for checking in on me."
+106		甘ったるい声は、どこかもう夢心地だったので、俺は静かに部屋を出た……。	From that syrupy tone of voice, it sounds like she's already drifting off to the land of nod, so I quietly head out the room...
+107	リリ	「申し訳ない！%D$vl1;　完全にアタシの監督不行届だ！%D$vl2;　なんでもするから言ってくれ！」	"I'm so sorry! It's all my fault for not keeping a close eye on her! I'll do anything you say!"
+108		部屋を出たところで海賊の土下座である。	On exiting the room, I find a certain pirate on her knees.
+109		志乃さんに聞こえてないことを祈るばかりだ……。	I'm just praying that Shino can't hear her...
+110	景次	「よし、じゃあリリ。おまえは私服で志乃さんの看病な！　喜ぶぞ！」	"OK then, Lily. Go wait on Shino in your casual clothes! She'll love it!"
+111	リリ	「よっしゃわかった！%D$vl1;　それぐらいお安い御用ってんだ――%D$vl2;って、%D$vl3;えええええええええ？！」	"All right, let's do this! That's a piece of- Wait, whaaaaaaaat!?"
+112	リリ	「どうか！%D$vl1;　どうにかそれだけは勘弁してくれ！%D$vl2;　それ以外は看病でも家の手伝いでも%D$vl3;なんでもやるからっ！」	"Please! I'm begging you, anything but that! I'm fine nursing her, or doing the housework - but please, not that!"
+113	景次	「そこは、海賊行為じゃないんだな……」	"Is that really behavior befitting a pirate?"
+114		すっかり身も心も[ローカライズ,2]現地化されているみたいで一安心だ。	Looks like she's gone native both inside and out - that's reassuring.
+115	リリ	「やっぱりどうしても……%D$vl1;着なくちゃダメか……%D$vl2;アレを、%D$vl3;再び……%D$vl4;おおおおおおお」	"Do I %i1really%id have to wear it...? There's really no alternative...? I have to go through %i1that%id all over again...? Ohhhhhhhh!"
+116	景次	「そんな思い詰めた顔をするな。冗談なのに本当に着せたくなるだろ」	"Don't torture yourself over this. It was just a joke, but you're making me want to do it for real."
+117	リリ	「アンタ、%D$vl1;おちょくってるのか？！」	"Are you messin' with me!?"
+118	景次	「そもそも、お前が私服姿で出て行ったら、志乃さん興奮して更に寝込むと思うぞ」	"Well, for starters, if you were to go in there in your casual clothes, Shino'd get so excited she wouldn't get any sleep."
+119	リリ	「そ、そうか……」	"I-I see..."
+120	ユニィ	「では、%D$vl1;私が用意したナース服も無用ですね」	"So then I assume we won't be needing the nurse uniform I prepared either?"
+121	景次	「うん、詫びの方向性が相変わらずちょっとズレてますね」	"No, that doesn't seem like the right course of action, if you're looking to apologize."
+122	茱萸子	「とかなんとか言って、%D$vl1;本心じゃ見たいと思ってるんでしょ？」	"You say that, but deep down, you really want to see it, don't you?"
+123	景次	「あのなぁ、志乃さん寝込んでるのにコスプレパーティーするとか、鬼だろ」	"Listen, it'd be pretty damn mean of us to have a cosplay party while Shino is sick in bed."
+124	茱萸子	「うん、%D$vl1;興奮しすぎて本当に危険そうだしねぇ……」	"Yeah, and the danger of her getting herself all worked-up is very real..."
+125	アルネ	「安心する。%D$vl1;シノの部屋に変な格好で入るヤツは、%D$vl2;アルネが剥く」	"Don't worry. R-ne will strip anyone who tries to enter Sheeno's room in weird outfit."
+126	茱萸子	「それはそれで、%D$vl1;志乃さんあまりの事態に倒れるとおもうなー」	"Now that'd be sure to make Shino faint."
+127	景次	「冗談はさておき、リリにユニさんも、来てくれたんですね」	"Jokes aside, thank you both for coming, Yunie and Lily."
+128	リリ	「当たり前だろ。%D$vl1;ウチの店に来る途中で倒れたんだ……その、%D$vl2;看板娘がさ」	"Course we did. She collapsed on the way to our cafe... And, well, she's our poster girl."
+129	ユニィ	「我らも、%D$vl1;志乃様のご厚意に甘えすぎていたと、%D$vl2;深く反省しております」	"We're very sorry to have taken advantage of her kindness."
+130	リリ	「ほんとは、%D$vl1;子分達も来たいって騒いで騒いで抑えるのが%D$vl2;大変だったぞ」	"The underlings actually wanted to come with us too. They got so rowdy, it was a real pain in the ass trying to keep 'em from tagging along."
+131	景次	「ああ、目に浮かぶなぁ……」	"Yeah, I can imagine..."
+132		苦笑しつつ、この場に集まった面々を見る。	I smile dryly, as I glance across the faces of everyone who's gathered here.
+133		みんな、なんだかんだで志乃さんを心配して来てるんだよな……人望が出てるよなぁ。	They all came over because they were worried about Shino... That just goes to show how popular she is.
+134	リリ	「でさ、%D$vl1;あのウシ乳が言ってたことって、%D$vl2;どーゆー意味なんだ？」	"So, what did Jugs mean by what she said just now?"
+135	景次	「？　なんのことだ」	"...? What are you talking about?"
+136	ユニィ	「ああ、%D$vl1;不作法を承知で申し上げますが、%D$vl2;先ほど、%D$vl3;部屋の中に入ろうとしたところで、%D$vl4;おふたりの会話が聞こえてしまったのです」	"Oh, please forgive our rudeness, but we happened to overhear your conversation as we were about to enter Miss Shino's room."
+137	ユニィ	「『体調不良であることに気付かれなくて嬉しい』――%D$vl1;という旨のことを%D$vl2;仰っていたので」	"She said she was happy that you didn't realize she was feeling poorly, or something along those lines."
+138	景次	「いや、えと――」	"Well, um..."
+139	茱萸子	「そういや、%D$vl1;あたしも気になってたんだけど、%D$vl2;志乃さんが倒れたって聞いて、%D$vl3;景次すっごい慌ててたよね。%D$vl4;ちょっと珍しいぐらいに」	"Oh yeah, that bothered me too. When you heard that Shino had collapsed, you almost flew into a total panic. I hardly ever see you act like that."
+140	茱萸子	「いや、%D$vl1;慌ててたのはあたしもだけど、%D$vl2;でも、%D$vl3;やっぱちょっと気になる感じ%D$vl4;というか……」	"Well, I was panicking a bit myself, but still, it kinda bothered me..."
+141	景次	「…………」	"..."
+142	茱萸子	「あ、ごめん、%D$vl1;言いたくないならいいよ。%D$vl2;詮索する気はないから」	"Ah, sorry, it's OK if you don't want to talk about it. I don't mean to pry."
+143	茱萸子	「ただ……ここにいるみんな、%D$vl1;なにか力になれるなら、なりたいんだと思うし」	"It's just... We all want to know if there's some way we can help her."
+144	景次	「いや、別に志乃さんは――」	"No, I think Shino's-"
+145	奏	「昔、志乃ちゃんってね、%D$vl1;難病を患っていて、%D$vl2;長い間入院してたの」	"A long time ago, Shino fell seriously ill, and had to be hospitalized for quite a long time."
+146	景次	「ちょ――奏さんっ」	"Hey... Ms. Kanade!"
+147	茱萸子	「え……%D$vl1;どういうこと、%D$vl2;ですか？」	"Huh...? What do you mean?"
+148	リリ	「おい、%D$vl1;マジなのか？」	"Hey, are you serious?"
+149	景次	「奏さん、勝手に……！　なにを考えてるんですか」	"Ms. Kanade, You can't...! What are you thinking?"
+150	奏	「景次くん。%D$vl1;おおっぴらに話すことではないけれど、%D$vl2;彼女たちに隠すようなことでもないわ」	"Keiji, I know it's not the sort of thing you want to talk about in public, but there's no reason to hide it from this lot."
+151	景次	「でも……」	"But..."
+152	リリ	「そーだぞ、%D$vl1;ケージ。%D$vl2;アンタ、%D$vl3;船ん中でアタシに言ったよな？%D$vl4;　アルネは家族だって」	"That's right, Keiji. Back on the spaceship, didn't you say that R-ne was family?"
+153	リリ	「アタシたちもそれに混ぜろとは言わないが、%D$vl1;大事にしてるヤツには教えてやってもいいんじゃないのか？」	"I'm not saying that we fall into the same category, but we care a lot for Shino, too - surely you can tell us what happened?"
+154	リリ	「アンタは秘密を守れて良いかもしれないけど、%D$vl1;なにも言われずに、%D$vl2;でも大事に扱われてるだけってのは……%D$vl3;酷く寂しいんだぞ」	"You might be fine keeping it a secret, but... It's pretty damn lonely to have everybody tiptoe around you without knowing why."
+155	景次	「リリ……」	"Lily..."
+156		勝手に去っていったララさんのことを言ってるのだろうか。	I wonder if she's thinking about when Lala left without saying a word.
+157	アルネ	「ケージ。%D$vl1;大事なコト、%D$vl2;共有したい」	"Kayjee. Want to share important things."
+158		言って、アルネが俺の胸に触れてくる。	R-ne touches my chest as she speaks.
+159	アルネ	「だって、%D$vl1;ケージのここ、%D$vl2;今にも泣き出しそうになってる」	"Because Kayjee is about to cry inside - right here."
+160	景次	「…………アルネ」	"...R-ne."
+161		アルネの手に、自分の手を重ねる。	I cover her hand with my own.
+162		相変わらず少し冷たい手のひらのくせに、温かいなにかを胸に感じている。	The flat of her hand is slightly chilly, as usual, but it nevertheless warms me inside.
+163	茱萸子	「景次……」	"Keiji..."
+164	景次	「……ん」	"...Yeah."
+165		茱萸子の視線に頷き、みんなに向き直る。	I give Kumiko a nod before turning to face the others.
+166	景次	「ここじゃなんだから、場所を変えていいかな」	"It's awkward to talk about this here, so why don't we head somewhere else?"
+167		その申し出に、みんな頷いてくれた。	Everyone agrees with my suggestion.
+168	景次	「……とりあえず、ここでいいかな。やっぱり、志乃さんが寝てる隣で話すのは抵抗があるんだ」	"...All right, let's talk here. It doesn't feel right to do this next-door to where Shino's sleeping."
+169		ここに来る前に、奏さんが部屋を覗いて志乃さんが既に寝ていることは確認済みだ。	Before we arrived here, Ms. Kanade had peeked into Shino's room to make sure she was already asleep.
+170		けれど、だからといってやっぱり居間では話しづらかった。	It still felt wrong to discuss this in the living room, though.
+171	茱萸子	「問題無いよ。%D$vl1;ね、%D$vl2;あるねん」	"It's no problem. Right, R-nen?"
+172	アルネ	「ん。大事なのは、%D$vl1;話してくれること」	"Nn. The important thing is that you tell us."
+173	景次	「……ああ、そうだな」	"...Yeah, you're right."
+174		場所なんて関係ない。それこそ、生まれた場所が異星であっても。	The place we do this really doesn't matter. Especially not to those of us born on other planets.
+175	リリ	「でも、%D$vl1;アタシたちもいていいのか？」	"But is it really OK for us to be here too?"
+176	ユニィ	「気にせずに、%D$vl1;都合が悪ければそう仰ってください」	"If you'd rather we didn't listen, please feel free to say so."
+177	景次	「ふたりにも聞いて欲しい。だってもうそういう側だと思ってる」	"No, I want you two to hear this too. You're already a part of our community."
+178	リリ	「……わかった、%D$vl1;聞かせてくれ」	"...All right. Let's hear it then."
+179	ユニィ	「結納の日は近いですね――%D$vl1;ああ、%D$vl2;リリ様、%D$vl3;やめてください。%D$vl4;脇だけはくすぐらないでっ、%D$vl5;あひゃ――」	"Yes - the day of our betrothal draws near, after all... Ah, Lady Lily, please stop! Not my armpits, it tickles, ahyaaah-!"
+180	リリ	「ウチのがバカですまない」	"Sorry, my subordinate's an idiot."
+181	景次	「ははっ……」	"Haha..."
+182		まあ、ユニさんなりに気を使ったんだろう。……たぶん、きっと、だといいな。	Well, I expect Yunie's just trying to lighten the mood... Probably. Maybe. Hopefully.
+183	奏	「私から話しましょうか%D$vl1;？」	"Shall I begin?"
+184	景次	「いえ、俺が。ありがとうございます」	"No, I'll do it. Thank you though."
+185	奏	「……ん、%D$vl1;わかったわ」	"...Mm, OK."
+186	景次	「えと、どこから話せばいいのかな――」	"Um, where should I start...?"
+187		それは、もう１０年以上前のこと。	It happened over ten years ago.
+188		夏のある日、中学生になったばかりの志乃さんは、通学途中で倒れてしまった。	Shino had just started middle school. One day that summer, she collapsed on her way there.
+189		最初はただの貧血だろうと言っていた医者も、精密検査の結果を見て血相を変えた。	At first, the doctor said it was probably just anemia, but everything changed when the results of her tests came back.
+190		――下された診断結果は、珍しい血液病だった。	...She was diagnosed with a rare blood disorder.
+191		それは、珍しくはあったものの、完治の例がないわけでもない病気だった。	However rare her illness was, though, it's not as if there was no chance of recovery.
+192		５年も治療に専念すればだいぶ良くなると言われ、志乃さんは市内の大きな病院に入院することになった。	She was admitted to a large hospital in the city, after being told that it would take about five years of intensive treatment to cure her.
+193		発見した当時は結構危ない状態だったが、それでも当初の志乃さんは弱音を吐かずに頑張ってた。	When it was first discovered, Shino's condition had been critical, but she put on a brave face, and initially sat through her treatment without complaint.
+194		何度も見舞いに行ったし、千羽鶴だって何度も作った。	I visited often, and folded thousands of paper cranes for her.
+195		でも、同じ天井を眺める日々は、人を弱らせていく。	But people tend to grow disheartened, staring at the same patch of ceiling for days on end.
+196		孤独な夜は、簡単に心をすり潰していく。	Those lonely nights crushed Shino's spirit.
+197		未来の見えない生活は、魂を濁らせていく。	Living with no future in sight dulls the soul.
+198		色々あったんだ。	A lot of things happened.
+199		本当に色々。	A whole lot.
+200		志乃さんは、朦朧とするからと、飲むべき薬を隠したりしたし。	For example, at one point Shino started hiding her medicine instead of taking it, because she didn't like how it clouded her senses.
+201		少しでも血を失いたくないと、歯磨きで歯茎から出る血ですら飲んでいた。	She couldn't afford to lose the tiniest drop of blood - she even had to swallow any blood from her gums when she brushed her teeth.
+202		あのときの志乃さんは、穏やかな顔でどこかずっと張り詰めていた。	Back then, Shino concealed any feelings of anxiety behind a tranquil smile.
+203		自分が生きていることに感謝しながら、感謝しなければならない現状を悲しんでいた。	She was grateful for the fact that she was still alive. It was the fact that she had no choice but to be grateful that saddened her.
+204		擦り切れて、擦り切って、どんどんと尖っていった。	As the illness wore her down, she became more irritable by the day.
+205		そんな彼女を見ていられずに、俺も消耗していった。	I couldn't bear to see her like that, so it exhausted me too.
+206		だから――あの知らせを聞いたときは、趣味の悪い冗談だと思った。	That's why I thought it was some kind of tasteless joke when I received the message:
+207		志乃さんの病気が治った。	Shino's illness had cleared.
+208		そう、５年も待たずして、志乃さんは完治した。	That's right. Nothing like five years had passed, and yet she'd made a full recovery.
+209		医者も治療が実を結んだと言っていたけど、正直半信半疑という顔だった。	The doctors said it was the result of the treatment, but to tell the truth, they looked somewhat doubtful about it themselves.
+210		でも、そんなことはどうでも良かった。	But that didn't matter.
+211		志乃さんは治ったんだ。	Shino was cured.
+212		その年の出来事は、それ以外なにも覚えてない。	I don't remember anything else of that year.
+213		全部が全部、吹き飛んだぐらい嬉しかった。	All I remember is the sudden joy I felt.
+214		ダメだってどこかで思ってたやつらに、『どうだ』って、『ウチの志乃さんはすごいんだぞ』って、言って回りたかった。	I wanted to go around gloating at everybody who thought it had been hopeless, that Shino could beat anything, because she was just so amazing.
+215		過去の自分にも、言ってやりたかった。	I wanted to go back in time and tell my past self, too.
+216	景次	「――今の志乃さんを見てもらえば分かるけど、本当に完治してるんだ」	"...It's obvious just to look at Shino nowadays, but she really did make a complete recovery."
+217	景次	「だって、知らなかったら、普通に生活してるようにしか見えないだろ？」	"I mean, if you weren't aware of her childhood sickness, you'd think she was living a pretty normal life, right?"
+218	景次	「自分でもわかってるんだ。そのことは、何度も何度も、自分の中で確認した。再発の危険性もないって」	"Look, I %i1know%id she's all better now. I keep telling myself, to make sure. There's no risk of a relapse, either."
+219		一息。	I inhale deeply.
+220	景次	「……だから、俺が志乃さんを心配するのは、ただの過保護なんだ」	"...So when I worry about her, it's just me being overprotective."
+221	景次	「志乃さんが“病気だと気付かれなくて嬉しかった”というのはきっと……きっと――」	"When Shino said she was happy I hadn't realized she was feeling ill, she probably... probably..."
+222		言葉に詰まってしまう。	I stumble for the words.
+223	茱萸子	「そんな景次が気付かないぐらい、%D$vl1;健康体になったことを言ってるんだよね？」	"She meant that she was glad she's healthy enough for you not to have noticed anything, right?"
+224	景次	「……だと思う」	"...Yeah. I think so."
+225	アルネ	「ケージ、%D$vl1;心配？」	"Kayjee, worried?"
+226	景次	「そりゃもちろん。大事な人だからね」	"Of course. She's important to me."
+227	ユニィ	「恋敵が強すぎるのですが」	"The competition's too strong."
+228	景次	「いや、そういう意味じゃなくて……家族という意味でですよ」	"No, not in that sense... She's like family."
+229	ユニィ	「本当にそうだといいのですが……」	"I hope that's truly the case..."
+230		この人は変わらないなぁ……。	This girl never changes...
+231	リリ	「まあ、なんだ、話はわかった。%D$vl1;つまり、%D$vl2;ケージがビビりすぎってことだな」	"I think I get the gist of it. You're a big scaredy-cat, basically."
+232	景次	「乱暴だけど、まあ、そのとおりだ」	"That's a rude way of putting it, but yeah, you're not wrong."
+233	景次	「だからさ、話を聞いたからって――」	"Anyway, now that you've heard the story, please don't..."
+234	茱萸子	「大丈夫。態度を変えたりしないって」	"It's OK. We won't act any differently towards her."
+235	アルネ	「ん。%D$vl1;むしろ、シノ、%D$vl2;もっと好きになった」	"Nn. Only like Sheeno even more now."
+236	リリ	「まあ、%D$vl1;あの根性の座り方、%D$vl2;ただ単にウシみてーな乳してるだけとは思ってなかったしな」	"Well, with that perky posture of hers, I'd come to suspect that there was more to her than those cow-tits."
+237	ユニィ	「それに、%D$vl1;景次様が心配するのはやむなしかと」	"And it's perfectly understandable that you'd worry, Master Keiji."
+238	茱萸子	「景次、ごめんね、%D$vl1;ありがとう、話してくれて」	"Keiji, I'm sorry. Thanks for telling us."
+239	景次	「いや、俺のことじゃないし……一番頑張ったのは志乃さんだから」	"Well, this isn't about me... Shino's the one who's had to fight the hardest through it all."
+240	奏	「あ、%D$vl1;でもこうして話したことは志乃ちゃんには……%D$vl2;ね？%D$vl3;　秘密にしろというわけじゃないけど、%D$vl4;自分から振る話題でもないし」	"Ah, but don't tell Shino that we talked about this... OK? I'm not telling you to keep it secret from her, but don't just bring it up out of nowhere."
+241	奏	「自然な流れで話題に出たときに、%D$vl1;話せばいいんじゃないかしら」	"Best to save it for when it comes up naturally in conversation."
+242	茱萸子	「ん、%D$vl1;そーですね。結局、%D$vl2;景次がしっかりしてたら、%D$vl3;志乃さんも気にしないと思いますし」	"Hm, that's right. I doubt Shino'll mind, as long as you keep a cool head, Keiji."
+243	景次	「なんだよそれ……」	"What the heck...?"
+244	茱萸子	「だって、%D$vl1;景次うろたえ過ぎなんだって。%D$vl2;もっとどっしり構えてあげなきゃ」	"You're always getting yourself worked up! You need to keep calm."
+245	景次	「分かってるよ。努力してる」	"I know. I'm trying."
+246	茱萸子	「うんうん……%D$vl1;えらいえらい」	"OK, OK... Good boy."
+247	景次	「おいこら、頭を撫でるなっ、乳を揉むぞ」	"Hey, don't pet my head. I'm gonna squeeze your boobs if you don't stop!"
+248	茱萸子	「揉めば？%D$vl1;　志乃さんにチクってやる」	"Be my guest. I'll tell Shino all about it."
+249	景次	「ぐあぁぁぁぁ……嫌だ。怒るならまだしも、志乃さんのドン引きした目だけは心折れる……」	"Gaaaaah... No. Getting her angry is one thing, but she'd be so disappointed if you did that, it'd break my heart..."
+250	奏	「あははは、そうそう、%D$vl1;その調子でいいの。%D$vl2;忘れないでね。%D$vl3;傷を癒やすのは、%D$vl4;なにも薬だけじゃないんだから」	"Ahahaha! Right, that's the spirit. Don't forget, it takes more than just medicine to heal some wounds."
+251	景次	「――ええ」	"...Yeah."
+252		俺たちは顔を見合わせ、頷きあった――。	We exchange glances and nod...
+253		みんな、上で寝ている働き者のおねーさんのコトを想って……。	Everybody here shares a similar concern for the indefatigable Shino Akune, asleep upstairs...
+254	アルネ	「んぅ…………」	"Nnuh..."
+255		何度目か分からない寝返りを打ったかとおもえば、アルネが起き上がった。	She's been tossing and turning for ages, but now, after the umpteenth time, R-ne finally sits up in bed.
+256		それにつられて、俺も読んでいた文庫本から意識を剥がす。	Her sudden movement draws my attention away from the paperback I'm reading.
+257	景次	「どーした、やっぱり眠れないのか？」	"What's wrong? You can't sleep?"
+258	アルネ	「ん……」	"Nn..."
+259		頷き、その視線は志乃さんの部屋へ。	She nods, and looks in the direction of Shino's room.
+260		……まあ、気になるよなぁ。	...Well, I get that she's worried.
+261	景次	「……そういや、おやすみの挨拶をしてなかったな、行ってみるか？」	"...Come to think of it, we didn't say good night to her, did we? Wanna go?"
+262	アルネ	「Ｊａ！」	"Ja!"
+263	景次	「しーしーっ、寝てたら起こしちゃうだろ？」	"Shh, she might be sleeping. You'll wake her up."
+264	アルネ	「んー！　んー！」	"Nn! Nn!"
+265		自分で口を塞ぎながら大きく頷くアルネを見て、俺は苦笑しつつ布団を出た……。	R-ne nods vehemently, her hand clamped over her mouth; I smile mildly, and climb out of bed...
+266	景次	「志乃さん、起きてる？」	"Shino, are you awake?"
+267	志乃	「んぅー、起きてるよー？」	"Mm, I'm up."
+268		と、若干眠そうな声で、すぐに返事がくる。	She replies immediately, her voice somewhat groggy.
+269		まどろんでいたのか……早く済ませてしまおう。	Maybe she was already dozing off... Let's do this quickly.
+270	アルネ	「シノ、寝てた？」	"Sheeno, asleep?"
+271	志乃	「んー？　ぼんやりしてたー。なーに？　怖い夢でも見ちゃった？」	"Mm? No, just spacing out. What's up? Did you have a nightmare or something?"
+272	アルネ	「んーん、アルネ、夢は見ない」	"Nn-nn. R-ne doesn't dream."
+273	志乃	「そっかぁ……」	"I see..."
+274	アルネ	「ん」	"Nn."
+275		頷き、トテトテと歩いて行ったアルネが、そのまま志乃さんにぎゅっと抱きつく。	R-ne nods and walks silently over to Shino, before hugging her tight.
+276	志乃	「んー、なになに？　どーしたの？」	"Hm? What? Is something wrong?"
+277	アルネ	「んーん」	"Nn-nn."
+278	景次	「お休みの挨拶ができてなかったからだって」	"She wanted to say good night to you."
+279	志乃	「そっかぁ、おやすみ、アルネちゃん」	"Oh, OK. Good night, R-ne."
+280	アルネ	「ん……おやすみ、シノ」	"Nn. Night, Sheeno."
+281		ポンポンと背中を叩かれたアルネは、志乃さんからそっと離れ――。	Upon receiving a reassuring pat on the back, R-ne parts gingerly from Shino.
+282	アルネ	「じゃあね」	"See you."
+283	志乃	「ん、ありがと、アルネちゃん、景くん」	"Mm, thanks, R-ne, Kei."
+284	景次	「ん、おやすみ、志乃さん」	"Yeah, good night, Shino."
+285	アルネ	「あ」	"Ah."
+286		退出しようとしたところで、アルネが振り返った。	As we're about to leave the room, R-ne spins around once more.
+287	アルネ	「……寂しくない？　シノ」	"...Not lonely? Sheeno?"
+288	志乃	「え――――」	"Huh...?"
+289		――はらり。	...*drip*
+290		よくそう形容されるのが実感できるぐらい、すっと一筋の雫がその頬を伝った。	A single tear runs down her cheek - exactly as I've seen it depicted in movies.
+291	景次	「志乃さん――」	"Shino..."
+292	アルネ	「シノ！　シノ！　ゴメン！　アルネ、悪いことした？」	"Sheeno! Sheeno! Sorry! Was R-ne bad?"
+293	志乃	「え――あ、や、違う違う」	"Huh...? Ah, no, not at all."
+294		笑みを浮かべながら頬の涙を拭う。	She smiles and wipes the tear from her cheek.
+295	志乃	「風邪の時は仕方ないの。熱を出そうと、勝手に涙が出ちゃうの」	"It must be my cold. My eyes start tearing up whenever I feel a fever coming on."
+296	志乃	「だからアルネちゃんはなーんにも悪くないの」	"It's not your fault, R-ne."
+297	アルネ	「シノ……」	"Sheeno..."
+298	志乃	「……本当だよ？　だから、そんな顔しないでアルネちゃん。今度こそ、おねーちゃん、悲しくなっちゃうよ？」	"...I mean it. Don't look at me like that, R-ne. You're going to make me sad for real."
+299	アルネ	「……うん」	"...OK."
+300	景次	「…………行こうか、アルネ」	"...Let's go, R-ne."
+301	アルネ	「……ん、おやすみ、シノ」	"...Nn. Night, Sheeno."
+302	志乃	「ん、ありがとー、お陰でぐっすり眠れそう」	"Mm, thanks. I'm sure I'll sleep like a log now."
+303	アルネ	「ん」	"Nn."
+304	アルネ	「…………」	"..."
+305	景次	「……アルネ、どーした」	"...R-ne, what's wrong?"
+306	アルネ	「ケージ、アルネわからない」	"Kayjee, R-ne doesn't understand."
+307	景次	「なにがだ？」	"What?"
+308		問いに、彼女はそっと俺の手をとり、自分の胸へ。	She quietly takes my hand and puts it on her chest.
+309	アルネ	「――この中にあるのが、%D$vl1;寂しい、なの？」	"...This feeling inside... Is it loneliness?"
+310	景次	「……さあな、わからない」	"...I'm not sure, R-ne."
+311	景次	「でも、大丈夫だ。アルネは悪いことはしてないし、志乃さんも大丈夫」	"It's OK, though. You didn't do anything wrong, and Shino's fine."
+312		その小さな身体を抱き寄せ――。	I pull her small body towards mine...
+313	景次	「大丈夫」	"It's OK."
+314	アルネ	「……ん」	"...Nn."
+315		腕の中で、小さな頷きが返ってきたのがわかった。	Cradled in my arms, she gives a tiny nod of the head in response.
+316	アルネ	「ケージ……一緒に、寝ていーい？」	"Kayjee... Can I sleep together with you?"
+317	景次	「いつもそうだろ」	"Don't you %i1always%id sleep with me?"
+318	アルネ	「いつもより、一緒」	"More together than normal."
+319	景次	「……ああ、わかったよ」	"...Oh, OK."
+320		微笑むと、細い腕が俺に絡みついてきた……。	As I grin at her, she wraps her slender arms around me.

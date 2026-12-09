@@ -1,0 +1,274 @@
+0	アルネ	「ケージ、%D$vl1;ケージッ、%D$vl2;おーきーてー」	"Kayjee, Kayjee, wake up!"
+1	景次	「んぁ、なんだ……アルネ……？」	"Nnh... What, R-ne...?"
+2	アルネ	「ん、%D$vl1;朝ご飯！」	"Nn, breakfast!"
+3	景次	「え、朝ご飯って……ああ、そうか」	"Huh, breakfast...? Oh, right."
+4		今日は志乃さんは風邪で寝込んでいるから、まだ誰も準備してないのか。	Shino's still in bed, and full of cold, so nobody's made breakfast yet.
+5		アルネに起こされるなんて珍しいなと思ったが、納得した。	I thought it was unusual for R-ne to wake me up, but that makes sense.
+6	景次	「ふあぁぁ……わかったわかった、今準備するな」	"...*yawn*... All right, all right, I'll go fix something up right now."
+7	アルネ	「ん、%D$vl1;顔、手、%D$vl2;洗って」	"Nn, wash face and hands."
+8		と、タオルを渡された。	She passes me a towel.
+9	景次	「……お？」	"...What?"
+10	アルネ	「朝ご飯、冷めるから、%D$vl1;はーやーくー」	"Breakfast will get cold, hurry."
+11	景次	「朝ご飯って……おおおおお？」	"Breakfast? What do you... Ohhhh?"
+12		立ち上がりながら何気なく食卓を見て、思わず変な声をあげてしまった。	Casually glancing over at the table as I stand, I accidentally let out a strange gasp.
+13	景次	「朝飯が用意してある……」	"Breakfast's already on the table..."
+14	アルネ	「ん！」	"Yeah!"
+15	景次	「もしかしてこれ、アルネが作ったのか？」	"Did %i1you%id make this, R-ne?"
+16	アルネ	「Ｊａ！%D$vl1;　アルネが加工した」	"Ja! R-ne processed it."
+17	景次	「だから、加工と言うな、加工と……」	"I told you, you don't 'process' food..."
+18		改めて食卓に目を向ける。	I turn back to the table.
+19		洗ってむしっただけのレタスオンリーのサラダ（ドレッシング漬け）に、カリカリに焼けたベーコンの目玉焼き（黄味は潰れている）、黒焦げの食パンと牛乳（表面張力全開）。	There's a salad containing only washed and shredded lettuce (with dressing), crispy bacon with fried eggs (the yolks broken), some charred toast, and a glass of milk (filled right to the brim).
+20		そして、皿の上に山盛りにされたボルト。	On another plate lies a stack of bolts.
+21	景次	「……これ、ひとりで全部作ったのか？」	"...Did you make this all by yourself?"
+22	アルネ	「ん。%D$vl1;火はダメだから、使ってない。%D$vl2;全部電気」	"Nn. Fire is bad, didn't use stove. All microwave."
+23	景次	「ああ、火は志乃さんに止められてるもんな」	"Ah, Shino told you not to go anywhere near fire."
+24		でも、寝込んでいる志乃さんの代わりに、自分からお手伝いをしたんだよな。	Since Shino's sick in bed, R-ne decided to help out by making breakfast in her stead.
+25		……ひとりで、か。	...All by herself.
+26	景次	「なあ、アルネ、今度から御飯を作るときは、俺や志乃さん、茱萸子たち大きな人と一緒にやろうな？」	"Hey, R-ne, next time you want to prepare food, you should do it together with a grown-up like me, Shino, or Kumiko, OK?"
+27	アルネ	「……アルネ、%D$vl1;悪いことした？」	"...Was R-ne bad?"
+28	景次	「いや、そうじゃない。一緒の方がおいしくなるし、楽しいから」	"No, you didn't do anything wrong. But it's more fun to cook together, and food tastes better that way, too."
+29	アルネ	「Ｊａ！%D$vl1;　わかった！」	"Ja! R-ne understands!"
+30		不安げなものから一転、弾けるような笑みに、アルネの頭を撫でてやる。	Seeing her look of anxiety transform suddenly into a broad smile, I give her a pat on the head.
+31	アルネ	「あ、ケージ、%D$vl1;早く準備。%D$vl2;御飯、冷めるー」	"Ah, Kayjee. Get ready - hurry! The food will get cold."
+32	景次	「そうだな、急いでやってくる」	"You're right, I'll be there in a moment."
+33	アルネ	「あと――%D$vl1;んっ」	"And... Nn!"
+34	景次	「なんだその手は」	"What are you holding your hand out for?"
+35	アルネ	「お駄賃」	"Reward."
+36	景次	「ああ、１０円か。ＯＫＯＫ、あとで払ってやる」	"Oh, you're after another ten yen. Hold on, I'll pay you in a moment."
+37		何だかんだで、こういうところはちゃっかりしてるのな。	For some reason, she's incredibly sharp when it comes to getting money out of people.
+38		苦笑しながらアルネの頭をポンポンと撫で、早速洗面所に向かった。	Smiling wryly, I pat R-ne on the head again, and promptly head over to the sink to wash my face.
+39		――そこで、洗剤の入れすぎで泡を吹いてる洗濯機を発見するのだが、それはまた別のお話。	...Only to find the sink overflowing with foam. She must have used too much soap, but I'll talk to her about that another time.
+40	アルネ	≪ケージ、%D$vl1;この部品はどこにもっていけばいい？≫	<<Kayjee, where should I take these?>>
+41	景次	「ああ、曲がってるのは裏のスクラップ置き場に。それ以外は鋼材置き場においといてくれ」	"Ah, the crooked ones can go on the scrapheap out back - you can leave all the rest with the other steel parts."
+42	アルネ	≪Ｊａ≫	<<Ja.>>
+43	景次	「一気に運ばずに、ちょっとずつ、数回に分けて持って行けよー？」	"Don't try to carry them all at once. Make a few trips, and take the stuff over there bit by bit, OK?"
+44	アルネ	≪だいじょうぶー≫	<<R-ne knows.>>
+45		と、ヴォークスの腕いっぱいに鋼材を抱え込んで、運んでいくアルネ。	R-ne grabs a bunch of steel components using the VORKS' clawed arm, and carries them off.
+46		今日は茱萸子が定期検査で１日休みというわけで、アルネに簡単な作業を手伝ってもらってるのだが……。	Kumiko has the day off today for her regular check-up, so I'm having R-ne help me with some simple jobs...
+47	景次	「張り切ってるなぁ……」	"You're really getting into this..."
+48		人の役に立つことに目覚めたのか、それとも背伸びの延長線上か。	Has she discovered a newfound passion for helping others, or is this an extension of her 'grown-up' act?
+49		少し前まで、暑い暑いとダラダラ延びてたヤツとはおもえない。	It's hard to believe that this is the same girl who, until not that long ago, was just lazing around complaining about the heat.
+50		でもまあ、トータル的には良い方向に行ってるハズだ。そう思いたい。	But she should be on the right track now. Or so I'd like to believe.
+51	アルネ	≪ケージ、%D$vl1;次はなに？%D$vl2;　早く終わらせるのー≫	<<Kayjee, what's next? I'll get it done quickly.>>
+52	景次	「はは、そうだな――」	"Haha, let's see..."
+53		こうして度々、こちらが与える作業を考えなきゃいけないのは……まあ、ご愛敬ってことで……。	This is why I keep having to come up with new jobs to give her. Well, it %i1is%id cute, so I guess I can look past the inconvenience of it...
+54		『俺：夜、なに食べたい？』『志乃さん：おみかんー』	Me: "What do you want to eat tonight?" Shino: "Satsumas!"
+55		というやりとりがスマホで行われ、俺とアルネは仕事帰りに買い物をしていくことにした。	When I see Shino's reply on the screen of my phone, I decide to go shopping with R-ne after work.
+56		それを聞いたアルネは『ちょうどいい』と、なにやら上機嫌になった。	Upon hearing the news, R-ne brightens up and says that would be "perfect."
+57		志乃さんのことでお手伝いができるのが嬉しいようだ。	She must be delighted at another opportunity to help Shino.
+58	果物屋	「なにやら、志乃ちゃん風邪ひいたらしいねぇー、昨日今日とどおりで見ないと思ったら……大丈夫なのかい？」	"Y'know, I heard through the grapevine that Shino's gone an' caught a cold. That explains why I didn't see her today or yesterday... She OK?"
+59	景次	「ああ、心配ないよ。んで、その志乃さんからのリクエストで、みかんをもらいにきました」	Yeah, nothing to worry about. We're actually here to pick up some satsumas at Shino's request.
+60	果物屋	「ああ、巽の嬢ちゃん好きだもんねぇ、柑橘系。シーズンじゃないけど、いちおう置いてあるよ」	"Yeah, Tatsumi's lil' girl sure likes her citrus fruits. They're not in season right now, but I do have a few lyin' around."
+61	景次	「やっぱ数が少ないですね……よし、それもらいます」	"I figured you wouldn't have many... But sure, I'll take them."
+62	果物屋	「風邪なら、グレープフルーツとかもいいんじゃないかな？　あと、やっぱイチゴかな」	"If it's a cold she's got, some grapefruit might do her good. And don't forget the strawberries, too."
+63	景次	「イチゴかぁ……でも、シーズンじゃないからなぁ……」	"Strawberries, huh... They're not really in season, though..."
+64	アルネ	「大将ー」	"Hey, boss."
+65	果物屋	「お、なんだい？　パンチをしてきて……俺ッチが、昔拳闘をしてたって知ってての挑戦かい？」	"Hey, what's that for? Why'd you punch me...? You challengin' me? You know I used to be a boxer?"
+66	アルネ	「Ｎｅｉｎ．グレープフルーツをちょーだい」	"Nein. Grapefruit, please."
+67	景次	「アルネ？　今日はみかんを買いに来ただけだぞ」	"R-ne? We came to get satsumas today."
+68	アルネ	「んーん、それだけじゃダメ」	"Nn-nn, not enough."
+69	アルネ	「これで、たくさんちょーだい」	"Here, lots of grapefruit, please."
+70	果物屋	「んー、これっぽっちじゃ、グレープフルーツ半分ぐらいにしかなんないねぇ」	"Hmm... You can barely afford half a grapefruit with this kinda money."
+71	アルネ	「ふぇ――――」	"Feh..."
+72	景次	「アルネ、おまえそれ、小遣いだろ？　いーって、俺が出すから」	"R-ne, isn't that your allowance? It's fine. I'll pay."
+73	果物屋	「なんだい、おじょーちゃんの小遣いか、はーっ、殊勝だねぇ。自分の小遣いは菓子かオモチャにでも使いなよ」	"What? Is that the money you worked so hard to earn, missy!? Whew, that's so nice of you! But you should really spend that on candy, or toys for yourself."
+74	アルネ	「Ｎｅｉｎ！　お菓子もオモチャも要らない。グレープフルーツが欲しいの！」	"Nein! Don't need candy or toys. I want grapefruit!"
+75	アルネ	「ほら、お金たくさんある！　シノの風邪を治すのに必要なの、いくらでも言って！」	"Look, I have lots of money! Tell me how much I need to make Sheeno's cold better!"
+76	景次	「アルネ……」	"R-ne..."
+77	果物屋	「――じょーちゃん……」	"...Missy..."
+78	アルネ	「お願い、足りないならいっぱいお手伝いする！　アルネ、壊れた機械、動かせる！　いっぱい働く、病気にもならない！」	"Please, if not enough, I'll help lots! R-ne can make broken machines move! Can work lots, and doesn't ever get sick!"
+79	アルネ	「アルネも本で調べたから知ってる。グレープフルーツ、食べれば治るんだよね？　シノ、すっごい、すっごい苦しそうなの！　助けてあげて！　お願い！」	"R-ne read in book, so R-ne knows. If you eat grapefruit, you get better, right? Sheeno looks %i1really%id sick! Help her! Please!"
+80		強く訴えるアルネ。	R-ne's practically begging.
+81		――それを見て、俺は自分を恥じた。	...Seeing her like this makes me feel ashamed of myself.
+82		朝、ポシェットを持ち出したこいつを、大人の真似をしたくて背伸びをしている子供だと思った。	When I saw her take out her pouch this morning, I thought she was just being a kid, trying to act all grown-up.
+83		早く仕事を終わらせようと張り切る姿を、可愛いなんて思ってしまった。	I thought it was cute how she was trying to get her work finished as quickly as possible.
+84		――なんて失礼なのだ。	...That was unfair of me.
+85		こいつはただ、一秒でも早く、志乃さんを助けてあげたい。その一心だったんだ。	She just wanted to do her bit for Shino. Nothing more.
+86	果物屋	「はーーーーーーーーーーーっ！　なんだいなんだいこりゃ、泣かせるじゃないか！　今日日、人間の子供でもこんな親思いなのはそうそう見ねぇ！」	"...*sigh*...! What the heck is this!? You're gonna make me cry, missy! Even most human kids these days aren't this nice to their parents!"
+87	アルネ	「……？　全然、足りないの？　“お札”じゃないと駄目なの？」	"...? Money, not enough? Need paper money?"
+88	果物屋	「なに言ってんだよ！　金は金だ、上下なんてない！　好きなだけどんどん持ってきなよ！　お代は要らねぇ！」	"What're you talking about!? Money's money. It doesn't matter how much ya have! Take whatever ya want! No need to pay!"
+89		と、バンバンとグレープフルーツを袋に詰め始める大将。	The owner starts stuffing grapefruit into a bag.
+90	景次	「――って、悪いですよ大将。そんなに！」	"...Wait, we can't take that, sir! That's way too much!"
+91	果物屋	「細かいこと気にすんじゃない！　こんなちっさい子が、しかも宇宙人がこんな[おとこぎ,1]侠気見せてんだよ！　こっちがみみっちいことできるかってんだ！」	"Don't sweat it! Just look how chivalrous this lil' girl, this lil' alien girl, is bein' right now. I can't go lookin' like a money-grubbin' miser at this point!"
+92	アルネ	「お金、要らないの？」	"Don't need money?"
+93	果物屋	「ああ、金なんて取れるかよ！　もってけドロボー！」	"No way, I won't be acceptin' nothin'! Ya might as well be robbin' me blind, but take this and scram!"
+94	アルネ	「ドロボーはダメ。お金払う。じゃないと、シノも嬉しくない。はい、必要なだけ取って！」	"Robbery is bad. I'll pay money. If not, Sheeno won't be happy. Here, take all you need!"
+95	果物屋	「やめろよぉ～～～～！　俺ッチをこれ以上泣かしてなんになんだよォ！　はーーーーぅっ！」	"C'mon, stop it! What good's it gonna do, makin' me cry even more!? Waaaaaah!"
+96	果物屋	「わかった、じゃあ特別サービス！　この２袋を“宇宙人割”で１００円でどうだ！」	"All right, I'll give ya a special discount, then! How 'bout it? A hundred yen for two bags of these - special alien discount!"
+97	アルネ	「買った！」	"Deal!"
+98	果物屋	「売った！！！」	"Deal!!!"
+99	アルネ	「ありがとー、果物屋さん！」	"Thank you, Mr. Fruit Seller!"
+100	果物屋	「はーーーーーっ！　よせやい、照れるじゃないか！」	"Haha! Stop that! You're makin' me blush!"
+101	アルネ	「ケージ、これでシノ治るよね！」	"Kayjee, now we can make Sheeno better!"
+102	景次	「そうだな。一歩近づいたな」	"That's right. Or, at least, we're one step closer."
+103	アルネ	「早く治して、遊んでくれないと、アルネ暇！」	"R-ne will be bored if Sheeno doesn't get better soon and plays with R-ne!"
+104	景次	「……感心した俺の心を返せ、利子付きで」	"...And all the admiration I had for you disappears, just like that."
+105	アルネ	「さあ、さあっ！　もっともっと、治るもの買おう！　八百屋と魚屋も行く！　ブリ大根もいいって聞いた！」	"Come on, come on! Let's buy lots more things to make Sheeno better! Let's go to the grocer and fishmonger too! I heard daikon and yellowtail stew is good for colds!"
+106	景次	「……ああ、そうだな。志乃さんの好物だし喜ぶはずだ」	"...Yeah, you're right. It's one of her favorite dishes, so I'm sure that'd make her happy."
+107		たとえ、その動機に利己的で邪なものが混じってたとしても。	Even if R-ne's motives are tainted by a measure of self-interest...
+108		志乃さんの回復を願う気持ちは一緒だ。	...we're united in wishing for Shino's recovery.
+109	アルネ	「えへへ♪」	"Ehehe. ♪"
+110		頭を撫でてやると、アルネが嬉しそうに笑顔を咲かせた。	R-ne fixes me with a bright smile when I pat her on the head.
+111		その後、アルネ先導で商店街の店をいくつか回ったわけだが――。	We continue visiting a bunch of stores in the shopping district, with R-ne leading the way, but eventually run into a problem.
+112	アルネ	「うぅ……ケージ、%D$vl1;こんなに運べない」	"Ugh... Kayjee, can't carry this much."
+113	景次	「もらいにもらったもんだなぁ……」	"Well, we did end up taking everything they were willing to give us..."
+114		ベンチにおいた買い物袋の山を数えようとして、両手で足りなくなったところでやめた。	She's trying to count the number of shopping bags we've placed on the bench, but she gives up when she runs out of fingers.
+115		あのあと、八百屋や魚屋などにも寄ったのだが、アルネがお金を払おうとすると、みんながサービスしてくれたのだ。	We went to the greengrocer and fishmonger next, but as soon as R-ne offered to pay, they each gave us a big discount.
+116		まあ、あのポシェットを見たら、そうなるわなぁ……。	Well, that's a perfectly natural reaction upon seeing that little pouch of hers.
+117		そして、断っても断ってもくれるから、数件回っただけでとうとう限界が来た。	However much we tried to refuse, they weren't having any of it, so after only a few shops, we had as much as we could carry.
+118	景次	「……とりあえず、小分けにして運ぶか。足が早い物もあるし」	"...Anyhow, let's split everything up into batches and take a few bags back at a time. Some of these things are perishable."
+119	アルネ	「あ……%D$vl1;ぼーくす、%D$vl2;呼ぶ？」	"Ah... Should I call BORKS?"
+120	景次	「おいおい、呼ぶって……」	"What do you mean, 'call'...?"
+121	アルネ	「えーと…………」	"Um..."
+122		と、アルネは周りを見渡して。	R-ne looks around.
+123	アルネ	「ぼーくす、%D$vl1;かもーん！%D$vl2;」	"BORKS, come here!"
+124	景次	「そんな、指を鳴らしてくるなら楽――」	"Life %i1would%id be a lot easier if we could just call it over with a whistle..."
+125		――――。	......
+126	景次	「！！？？！！！！！？！？！？」	"!?!?!?"
+127		虹色の残光を舞わせながら、目の前にウチのヴォークスが着地した。	Our VORKS lands right in front of us, leaving an iridescent afterglow.
+128		重量のわりにソフトな着地だったのは、この虹色の燐光のせいだろう。	Considering how much the thing weighs, that was a pretty soft landing - which probably has something to do with that rainbow-colored phosphorescence it somehow emitted.
+129	景次	「アルネ、おま――どうやって？！」	"R-ne... How did you do that!?"
+130	アルネ	「ん？%D$vl1;　ちょっとかいぞーしたの。%D$vl2;ジャンプで来るように」	"Nn? Just modified it a bit. Now it can jump."
+131	景次	「ジャンプって……いや、おまえの能力を使ったら、できるんだろうけど……」	"Jump...? Well, I don't doubt that you're capable of that, with your powers, but..."
+132	アルネ	「あ、%D$vl1;エネルギーは、%D$vl2;御飯の分を使ってるから、%D$vl3;大丈夫！」	"Ah, only used energy from food, so it's fine!"
+133	景次	「……当然だ。コレで記憶削ってたら、さすがに怒るぞ」	"...Right - I'd be mad if you sacrificed any memories for something like this."
+134	アルネ	「さ、ケージ、%D$vl1;早く運ぶ！」	"OK, Kayjee, let's hurry up and carry it back!"
+135	景次	「おい、ちょっと待てアルネ。コレはいくら何でもやり過ぎ」	"Hey, wait a minute, R-ne. I know we need to get everything home, but this is really overdoing it."
+136	アルネ	「……アルネ、%D$vl1;悪いことした？」	"...Was R-ne bad?"
+137	景次	「ああ、人の物を勝手に改造したり、こんな重たい物をここまで飛ばしてきたり。人に迷惑がかかるようなことはしちゃダメだ」	"Yeah, it might cause trouble for others if you keep modifying people's machines without asking - and it's not a good idea to make heavy objects fly around like that. You really shouldn't do that."
+138	アルネ	「…………%D$vl1;ごめんなさい」	"...I'm sorry."
+139		肩を落とすアルネに、かがみ込んで目を合わせてやる。	I crouch down in front of R-ne, whose shoulders are drooping, and I look her in the eye.
+140	景次	「……うん。よくごめんなさいできたな。でも、アルネ、なにがよくて、なにがダメか、その辺まだよくわかんないよな」	"...Right. It's good to say sorry when you've done something wrong. But you don't yet have a very good understanding of what's good and what's bad."
+141	アルネ	「……ん」	"...Nn."
+142	景次	「だから、今度からはやる前にちゃんと相談しような？　そうすれば、大丈夫だ」	"So, from here on out, always make sure to ask me before you do something like this, OK? Then you'll be fine."
+143	アルネ	「うん！」	"OK!"
+144	景次	「じゃ、せっかく呼んだし、コイツに荷物積んでいくか」	"All right. Anyway, now that it's here, we might as well use it to carry our stuff back."
+145	アルネ	「Ｊａ♪」	"Ja. ♪"
+146		と、ヴォークスに荷物を積みながら、なにかが挟まっているのに気付く。	As I'm loading our bags onto the VORKS, I notice that something's stuck to it.
+147		見覚えのあるそのトタンの破片は――。	That's a very familiar-looking piece of corrugated metal...
+148	景次	「ヴォークスを入れてたガレージの屋根……」	"The roof of the VORKS' garage..."
+149	アルネ	「ん？　ちょっとかいぞーしたの。“ジャンプで来るように”」	"Nn? Just modified it a bit. Now it can jump."
+150		…………。\n………………。\n……………………。	...
+151	アルネ	「ケージ、どーしたの？」	"Kayjee, what's wrong?"
+152	景次	「いや、なんでもない……さっさと載せちまおう」	"No, it's nothing... Let's load this thing."
+153		あーあ、もう今更怒れねぇな……まあ、濡れて困る物はないから別にいいけどさ。	Ah, I can't stay mad at her... And I'm sure the other stuff in the garage can withstand a little rain.
+154		…………はーぁ。	...*sigh*
+155	アルネ	「んしょ……んしょ……んしょ……」	"Umph... Umph... Umph..."
+156		夜。夕食の準備をしながら、志乃さんのために買ってきた果物をカットすることにした。	It's evening. We're preparing for dinner, cutting up all the fruit we bought for Shino.
+157		まあ、アルネがやりたいと言ったので、ほとんどを任せてるんだけどさ。	Or rather, as R-ne said she wanted to do it herself, I'm leaving it all to her.
+158	アルネ	「できたーっ♪」	"It's done! ♪"
+159	景次	「おう、よく頑張った」	"Oh, good job."
+160		盛りつけはまあ、採点項目から除外するとして、結構ちゃんと切り分けられただろう。全部一口サイズにできてるし。	If you leave appearances out of the equation, she actually did a pretty good job. All the fruit is properly chopped up into bite-sized pieces.
+161	アルネ	「シノー、%D$vl1;できたよー！%D$vl2;　今持っていくねー！」	"Sheeno, it's done! I'll bring it up right now!"
+162	志乃	「うん。楽しみにしてるー……こほこほっ」	"OK. I can't wait! *cough* *cough*..."
+163	アルネ	「……いっぱい食べてもらって、%D$vl1;元気になってもらうの」	"...Eat lots and get better."
+164	景次	「だなー、ついでに太らせてしまえ」	"That's right, put on some weight while you're at it."
+165	アルネ	「えへへー」	"Ehehe..."
+166	アルネ	「シノー、入るよー」	"Sheeno, coming in."
+167	志乃	「まってましたー♪」	"At last! ♪"
+168	景次	「あれ……なんか、すごいことになってるね」	"Huh... Now this is a sight to behold."
+169		帰ってきてから、襖越しにしか会話をしていなかったから、中を見て驚く。	Since coming home, I've only been able to chat with Shino through the door, so I'm pretty surprised when I finally get a look inside her room.
+170	アルネ	「これ、全部“お見舞い”？」	"These all 'get-well gifts'?"
+171	志乃	「うん、そーだよ。昼間に茱萸子ちゃんやリリちゃんたちに、ご近所さんまできてくれて、色々くれたの」	"Yeah, that's right. Kumiko and Lily came by this afternoon, as did some of the neighbors. They all brought me stuff."
+172	景次	「まあ、志乃さんが病気で寝込むなんて、滅多にないことだしね」	"Well, it's unusual for you to be bedridden like this."
+173	志乃	「イベントにされても困るんだけど……でも、有り難いよね」	"I don't want people to make a big deal out of it... But I'm very grateful."
+174	景次	「モアイや招き猫まであるんだけど、どういうチョイスだよ」	"You've even got moai and lucky cat statues here. Who gives stuff like that?"
+175	志乃	「ふふふ、ほんとにねぇ」	"Hehehe, I wonder..."
+176	アルネ	「……果物も、ある」	"...There's fruit, too."
+177	志乃	「ああ、うん。あとでみんなで食べよーね」	"Oh, yeah. Let's eat it together later."
+178	アルネ	「……Ｊａ」	"...Ja."
+179		アルネが思わずフルーツを盛り合わせた皿を後ろに隠す。	R-ne hides the plate of chopped fruit behind her back.
+180		……しょうがないな。	...I see what she's up to.
+181	景次	「……でも、グレープフルーツがないな。志乃さん、グレープフルーツ食べたくない？」	"...But I don't see any grapefruit. Shino, don't you fancy some grapefruit?"
+182	志乃	「え――」	"Huh...?"
+183		『なに言ってるの？』という顔が、俺の頷きですぐにハッとする。	She gives me a puzzled look at first, but when I nod in R-ne's direction, she immediately lets out a gasp of realization.
+184	志乃	「あ、うん。食べたい食べたい、なんだか、ものすごーく、酸っぱいものが欲しくなっちゃってねー」	"Ah, yeah, I'd absolutely love some. I'm really craving something sour right now."
+185	アルネ	「あ――あるよっ！　シノ、食べて！」	"Ah... We have grapefruit! Sheeno, eat up!"
+186	志乃	「ふふっ……わぁ、本当だ。全部、アルネちゃんが切ってくれたの？」	"Hehe... Wow, you really do. Did you cut all of these, R-ne?"
+187	アルネ	「ん！　ちゃんと、のーりょくじゃなくて、ナイフで切った！」	"Nn! Cut them properly with a knife, not using powers."
+188	志乃	「そっか。ありがとー。おお、種まで取ってある。ありがとー」	"Really? Thanks. Oh, you even removed the seeds. Thank you so much."
+189	アルネ	「えへへ♪　今、どこが痛い？　これは、喉に良くてっ、こっちは――」	"Ehehe. ♪ Does it hurt anywhere? This is good for your throat, and this one's..."
+190		アルネがデザートの説明をするのを、『へぇー』だの、『はぁー』だの言って熱心に聞く志乃さん。	Shino listens carefully to R-ne's explanation of the different dessert options, occasionally responding with a "wow" or a "huh."
+191		その合間合間で、こちらを見て『ありがと』という無言のメッセージが、なんだかこそばゆい。	The looks of gratitude she shoots my way whenever there's a pause in the conversation make me feel a bit uncomfortable.
+192	アルネ	「はい。じゃあこれ……あーん」	"Here, have this... 'Ahhh'..."
+193	志乃	「あーん。……もぐもぐ」	"Ahhh. ...*munch* *munch*..."
+194	志乃	「……ごくん。んー、この梨、おいしいねぇ」	"...*gulp* Mm, these pears are delicious."
+195	アルネ	「ん、じゃあ、今度はグレープフルーツ」	"Nn. Next, grapefruit."
+196	志乃	「え、いきなり。あ、嫌じゃないよ、ちょっとビックリしただけ」	"Ah, already? Oh, but that's not to say I dislike them - I'm just a bit surprised."
+197	志乃	「ほら、食べさせて？　……あーん」	"Can you feed me some? ...Ahhh."
+198	アルネ	「あーん」	"Ahhh..."
+199	志乃	「んー♪　酸っぱくておいしいー」	"Mm. ♪ It's so tart - it's really tasty."
+200	景次	「それ、全部アルネが自分のお小遣いで買ったんですよ」	"R-ne bought all this fruit with her allowance."
+201	志乃	「え……うそ、これ全部？　そんな、いいのに――」	"Huh... No way, all of it? You shouldn't have..."
+202	アルネ	「いいの！　ちゃんと大事なコトに使ったから、無駄遣いじゃない。……だよね？」	"It's fine! I used money on important things, so it's not a waste! ...Right?"
+203	志乃	「……うん。そーだね。素敵な使い方できたね。えらいえらい」	"...Yeah, that's true. You found a great way to use up your pocket money. Good girl."
+204	アルネ	「えへへへ……」	"Ehehehe..."
+205	景次	「でも、それだけじゃないんですよ。台所にあるの見たら、ビックリすると思いますよ」	"That's not all. Just wait till you see how much is left in the kitchen."
+206	志乃	「えー、どうやってそんな……わたし、そんなにお小遣いあげてたっけ？」	"Huh? How were you able to buy so much...? I don't remember giving you %i1that%id much money..."
+207	アルネ	「にゃふふ、“宇宙人割”してもらったの」	"Nyahaha, got special alien discount."
+208	志乃	「ふふふ、そーなんだ。そっかあ、宇宙人割かぁ。なら、今度からアルネちゃんに買い物行ってもらおうかなぁ」	"Hehehe, I see. A special alien discount, huh. Maybe I should let you do the shopping more often."
+209	アルネ	「ん、どんとこいなのだ！」	"Nn, bring it on!"
+210	景次	「また……どこでそんなの覚えてくるんだ」	"Honestly... where do you pick up stuff like that?"
+211	志乃	「あははは――――ごほ、ごほっ」	"Ahahaha... *cough* *cough*..."
+212		咳き込んだ志乃さんに、アルネが近づいてその手を握る。	R-ne sidles up to Shino, in the midst of her coughing fit, and clutches her hand.
+213	アルネ	「シノ、大丈夫？　いっぱい食べて、早く良くなって」	"Sheeno, you OK? Eat lots and get better soon."
+214	志乃	「うん……へーき。グレープフルーツもらったから大丈夫だよ」	"Yeah... I'm fine. With all this grapefruit you've prepared, I'll be OK."
+215	アルネ	「ん、ブリ大根もあるから、いっぱい食べて、アルネと遊ぶっ」	"Nn, we have daikon and yellowtail stew, too. So eat lots, and play with R-ne again."
+216	志乃	「へぇ、ブリ大根も作ってくれたんだ楽しみだなぁ。たくさん食べて、すぐ良くなるからね」	"Wow, you made that for me? I can't wait. If I have plenty of it, I'll get better in no time, OK?"
+217	アルネ	「うん。約束。だって――」	"Yeah. It's a promise. Because..."
+218	アルネ	「――ひとりぼっちは寂しいから」	"...I'm lonely by myself."
+219	志乃	「アルネちゃん――――」	"R-ne..."
+220		また、葉が落ちるようにすっと雫がこぼれた。	Another tear trickles softly down her cheek, like a falling leaf.
+221	アルネ	「シノ、まだ熱があるの？」	"Sheeno, still have fever?"
+222	志乃	「んーん、ちょっとグレープフルーツが酸っぱかったのかも」	"Mm-mm, maybe the grapefruit was a little too sour."
+223		『大丈夫だよ』と、微笑みを向けて――。	She smiles at us reassuringly.
+224	志乃	「ねえ、昨夜、アルネちゃんはわたしに聞いたよね？　“寂しい？”って」	"Hey, you asked me if I was lonely last night - right, R-ne?"
+225		そこで、志乃さんはお見舞いの品を示して――。	Shino gestures at all the gifts surrounding her...
+226	志乃	「まさか、こんな状況で寂しいなんて言ったら、罰が当たるよ」	"It would be super ungrateful of me to say I'm lonely, when I'm surrounded by all of these."
+227	アルネ	「……本当に、へーき？　シノ、我慢しないで欲しい」	"...Is that true? You're really OK? Sheeno, don't hold back."
+228	志乃	「もう、ばか――」	"Geez, you idiot..."
+229		志乃さんは、おもむろにアルネの肩に腕を回して――。	Shino gently drapes her arms over R-ne's shoulders...
+230	志乃	「本当だよぉ？　もぉ、可愛いなぁ……！！」	"Yes, it's true, you know? Oh, you're so cute...!!"
+231		頬をすり寄せ――。	She rubs her cheek against R-ne's...
+232	志乃	「これでも、まだ我慢してるように思える？」	"Do you still think I'm holding back?"
+233	アルネ	「……んーん、思わない」	"...Nn-nn, don't think so."
+234	志乃	「変な話だけどね、わたし……病気になる度に、嬉しいことがあるの」	"It's kind of strange, but... Every time I get sick, good things happen to me."
+235	志乃	「周りの人がこんなにわたしのことを気にかけてくれて……本当に、幸せだって思えるの」	"I'm really happy that the people around me are so warm and considerate."
+236	志乃	「今も、昔も……みんながわたしを大事にしてくれる」	"Both now, and in the past... Everybody's always been so nice to me."
+237	志乃	「ありがとうとは思うけど、寂しいなんて……全然思わない」	"So I feel grateful... But never lonely."
+238	アルネ	「……うん」	"...OK."
+239	志乃	「それにね――」	"And, you see..."
+240		涙目が、こちらに向けられる。	She turns her teary eyes on me.
+241	志乃	「わたしにはね、寂しさを吹き飛ばす魔法のスイッチがあるの」	"I have a magic switch that drives away all the loneliness."
+242	アルネ	「どこに？」	"Where?"
+243	志乃	「心の中に」	"In my heart."
+244	アルネ	「……心の中……」	"...In your heart..."
+245	志乃	「うん、わたしだけのものだから、アルネちゃんにはわからないかもね」	"Yeah. But it's something inside of me, so you may not understand."
+246	アルネ	「アルネにも……欲しい」	"R-ne... wants one too."
+247	志乃	「んー、きっとできるよ」	"Mm, I'm sure you can make one."
+248	志乃	「ううん、もしかしたらもうあるかもしれない、アルネちゃんの中に、そのスイッチは」	"In fact, maybe you already have one. A switch, inside your heart."
+249	アルネ	「…………アルネの中に……」	"...Inside R-ne's heart..."
+250	志乃	「うん……見つかるといいね」	"Yeah... I hope you find it."
+251		アルネを抱きしめ、その頭を撫でる志乃さん。	Shino gives R-ne a hug and strokes her hair.
+252		そんな抱擁を受け止めながら、アルネは、言われたことを心の中で反芻しているように見えた。	Caught in the warmth of Shino's embrace, R-ne looks like she's pondering what she's just been told.
+253	奏	「あらら、お見舞いに来てみたら……どうしたのこの状況は」	"Oh my, I just came round to visit Shino, but... what's going on here?"
+254	志乃	「奏さん、また来たんですか」	"Ms. Kanade, you're here %i1again%id?"
+255	奏	「いやー、アルネちゃんが色々もらったって聞いてさぁ。だから私も、お見舞いにコレをね」	"Well, I heard that R-ne's been out buying lots of things for Shino, so... here's a gift from me too."
+256	景次	「いや、日本酒じゃないですか。お見舞いに何持ってきてんですか」	"Um... Isn't that sake? Is that your idea of a get-well present?"
+257	奏	「えー、快復したら飲んでやろうと思って、身体が一刻もすぐに治そうとしない？」	"Huh? Doesn't the prospect of a stiff drink make you recover that much faster?"
+258	景次	「それは奏さんだけじゃないでしょうか」	"I think that only works for you, Ms. Kanade."
+259	奏	「いや、それはないわね」	"No, it doesn't."
+260	景次	「ヤケに言い切りますね」	"It doesn't even work for %i1you%id?"
+261	奏	「私の場合、治りきる前に飲んじゃうから」	"Because I always end up polishing it all off %i1before%id getting better."
+262	景次	「駄目だこの人」	"You're hopeless."
+263	志乃	「ふふっ、奏さんらしいですね」	"Hehe, that's so like you, Ms. Kanade."
+264	奏	「あ、いいね、その顔。そのポーズ、一枚撮らせて」	"Ah, I like that expression. Hold on, let me take a picture of you in that pose."
+265	志乃	「え、えと、そんな、こんなぼさぼさの髪で――」	"Huh? Um, no way... My hair's a mess..."
+266	奏	「はーい、撮るよー。アルネちゃんも、笑顔でー」	"All right, say cheese! R-ne, give me a smile."
+267	アルネ	「……？　シノ？」	"...? Sheeno?"
+268		『どうすればいいの？』という問いに、答えは決まっていた。	She looks at Shino questioningly, but there's only really one course of action.
+269	志乃	「しょうがない、笑おっか」	"We've got no choice. Just smile."
+270	アルネ	「――うん」	"...OK."
+271	奏	「はい、撮るわよ――？　せーの」	"All right. Are you ready...? One, two..."
+272		――こうして、志乃さんの騒がしいお見舞いは幕を閉じた。	And so, our noisy visit to Shino's sickbed comes to an end.
+273		そのあとみんなで食べたブリ大根は、ほどよく味が染みてとてもおいしかった。	The daikon and yellowtail stew we eat afterwards is seasoned perfectly. It really is delicious.

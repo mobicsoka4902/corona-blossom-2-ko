@@ -1,0 +1,331 @@
+0		――とある日の昼下がり。	One day, in the early afternoon...
+1	景次	「なー茱萸子ー」	"Hey, Kumiko."
+2	茱萸子	「はーい、なんですかー」	"Yep, what is it?"
+3		お互いにかがみ込んで、ヴォークスの両足に取り付きながら言葉を交わす。	We're both leaning over, propped up on the legs of a VORKS.
+4	景次	「フックと、あとドライバー使わないなら貸してくれー」	"Can you hand me the hook, and also the impact driver, if you're not using it?"
+5	茱萸子	「あいあい、%D$vl1;どーぞ。%D$vl2;インパクトドライバーはこれ締めたら暫く使わないんで、%D$vl3;もうチョイ待ってくださいねー」	"Aye-aye, cap'n. After I've fastened this, I won't need the impact driver for a while, so can you wait a moment?"
+6	景次	「うい、受け取ったー。……で、アルネを宇宙に帰す方法だけど、妙案は思い浮かんだか？」	"OK, thanks. ...So, do you have any brilliant ideas for how we return R-ne to space?"
+7	茱萸子	「耐久度は、%D$vl1;あるねん、%D$vl2;宇宙から来た時点である程度証明済みなんですけどね－、%D$vl3;やっぱり重さがネックかなーと」	"R-ne's already proven her endurance, by the mere fact that she survived the initial impact of the crash, so I think her weight is the biggest obstacle."
+8	景次	「はぁ……やっぱ、そこになるよな」	"...*sigh*... That's what I'd figured."
+9	茱萸子	「こうしてロボットいじりができるとはいえ、%D$vl1;やっぱり宇宙関係は素人ですからね」	"We may work with robots, but we're total amateurs when it comes to rocket science."
+10	景次	「あと、航空法とかもあるしなぁ……」	"And we have to consider aviation law, too..."
+11	茱萸子	「それ、%D$vl1;一般家庭のペットボトルロケット遊びの延長……%D$vl2;なんて扱いにはならないですかねぇ」	"We can't just pretend we're playing with bottle rockets anymore... can we?"
+12	景次	「可燃の動力積んでる時点でだいぶアウトだろ」	"We'd be using combustible fuel for propulsion, so that's out of the question."
+13	茱萸子	「ですよねー、%D$vl1;危険物打ち上げるわけですもんねぇ。%D$vl2;うー、%D$vl3;しょせん素人の浅知恵の域を出ませんよね」	"I guess so. We'd be launching a potentially hazardous object into space. Hm... I'm just a novice, so I don't have anything useful to offer."
+14	景次	「とはいえ、『宇宙人を助けるために協力してください』なんて話を外にするのは……」	"But we can't just turn around and ask people for help sending an extraterrestrial off into space..."
+15	茱萸子	「奥の手というか、%D$vl1;最終手段というか……%D$vl2;あるねんに危害を加えないでいてくれるという保証もないですしね。%D$vl3;あ、%D$vl4;インパクトどーぞ」	"It'll be our last resort - our trump card... But there'd be no guarantee that they wouldn't hurt R-nen. Oh, here's your impact driver."
+16	景次	「ああ、サンキュー。――はぁ、とはいえ専門家の意見も欲しいところだ」	"Oh, thanks... *sigh* But I would like to hear a professional's opinion on this."
+17	茱萸子	「……%D$vl1;やっぱいっそのこと、%D$vl2;海賊船に乗せて連れてってもらうのが一番確実じゃないかなぁ」	"...Asking the pirates to take her with them might be the most viable option after all."
+18	景次	「そーだな、あの船が飛べたら万々歳なんだが……」	"You have a point. If they can get their spaceship flying again, that is..."
+19		ただいま大絶賛故障中で、デッキをメイド喫茶の店舗として利用しているぐらいだしなぁ。	The pirates have set up the maid cafe on the deck, seeing as the ship's completely down for the count.
+20	茱萸子	「……そういえば、%D$vl1;聞いた？%D$vl2;　あの船の修理費」	"...By the way, did you hear? About the repair costs on their spaceship, I mean."
+21	景次	「ああ、聞いた。業者を地球に呼ぶだけで俺たちにとっちゃ天文学的数字だったな」	"Yeah, I heard. Just calling a mechanic to Earth is astronomically expensive in our terms."
+22	茱萸子	「あたしたちの出張費なんて、%D$vl1;県をまたいでもたかが知れてるのにね……」	"Going on a business trip, even going outside the prefecture, seems like peanuts by comparison..."
+23	景次	「むしろ、アルネを売ったら余裕でそれが賄えるとか言ってて、ほんとアルネの価値幾らなんだよと」	"Makes me wonder just how much R-ne is really worth, if selling her would pay for all that."
+24	茱萸子	「それこそ、%D$vl1;天文学的数字ってやつだねぇ……%D$vl2;はあ、%D$vl3;コレって俗に言う無理ゲーだよね」	"Now %i1that's%id gotta be an astronomical figure. ...*sigh* It's like playing a game on 'impossible mode.'"
+25	景次	「……そういうこと、アルネの前で言うなよ？」	"...Don't talk about this in front of R-ne, OK?"
+26	茱萸子	「あたりまえじゃん。%D$vl1;心配しないで、%D$vl2;これでも乙女の心の機微には詳しいので」	"Of course. Don't worry - I'm more than familiar with the workings of a maiden's fragile heart."
+27	景次	「へいへい――と、喋ってばっかりいないで、作業に集中するぞ」	"Sure, sure... OK, let's stop talking and concentrate on work."
+28	茱萸子	「あ、%D$vl1;はーい、%D$vl2;わかりましたー。%D$vl3;親方に見つかったら“ゲンコ”ですもんね」	"Ah, yes, got it. If the boss sees us, there'll be blood."
+29	景次	「あれ、寝るまで痛むんだよなぁ……」	"That guy's fists leave me sore till bedtime, I'll tell ya..."
+30		苦笑し、手を動かしていく。	I start working my hands, a pained smile on my face.
+31		手前どものヴォークスのメンテも、立派な仕事のウチだ。	Doing maintenance on a VORKS that's been entrusted to you is an honorable job in itself.
+32		よく使う分、劣化する部品も多い。特に、接地する足回りは命を預ける箇所だから念には念を入れてもやり過ぎということはない。	The more you use a mech, the more worn down its parts get. Especially the feet, as they touch the ground. Since the pilot's life basically depends on the legs functioning properly, you can really never do enough maintenance on them.
+33		背後に気配を感じる。	I sense a presence behind me.
+34		また茱萸子が見てるのだろう。時々こうして、俺の作業をじっと見ていることがある。	Kumiko must be watching me again. Sometimes she quietly observes me while I work.
+35		俺がじいちゃんの作業を見て参考にするのと一緒だ。	It's just like when I watch Gramps to study his techniques.
+36	景次	「――と、悪い、インパクト貸してくれ」	"...Um, sorry, can you hand me the impact driver?"
+37		と、手を伸ばしたら――。	I reach out my hand...
+38		――ふにゅ。	...*squish*
+39	景次	「――んんん？」	"...Hmm?"
+40		なんだこの感触は――。	This sensation...
+41		――ふにゅ。	...*squish*
+42	ユニィ	「ン……%D$vl1;いきなり積極的ですね。%D$vl2;でも、%D$vl3;嫌いではないです」	"Mm... Feeling bold today, are we? I don't dislike that though."
+43	景次	「え……おっぱ……えええ？」	"Wha... Boob- Huuuuuh?"
+44	茱萸子	「景次ー、%D$vl1;それ、%D$vl2;たしかにインパクトあるけど、%D$vl3;電動じゃないよー」	"Keiji, I guess in a way those bazongas %i1do%id have impact, but they aren't electric, y'know."
+45	景次	「ばっか、オヤジギャグ飛ばしてんじゃ――って、す、すみませんっ！」	"You idiot, don't make stupid puns- Um, I-I'm sorry!"
+46	ユニィ	「おや、%D$vl1;ふた揉みでもうよろしいのですか？%D$vl2;　お約束で３揉みぐらいはするものかとおもいましたが」	"Oh my, are two squeezes enough for you? I thought three squeezes was the general rule."
+47	景次	「いやいやいや、なんのお約束ですか」	"No way! What kind of rule is that?"
+48	ユニィ	「お客さんが残していく漫画ですが%D$vl1;……はて、%D$vl2;景次様の方がお詳しいのでは？」	"It was in a manga one of the customers left behind... Or are you more knowledgeable on that subject, Master Keiji?"
+49	景次	「いや、まあそういうのありますけど……」	"Well, there certainly are manga like that, but..."
+50	ユニィ	「というわけで、%D$vl1;お約束まで残りひと揉み、%D$vl2;ヤッておきますか？%D$vl3;　ん？」	"Which means that you still have one squeeze left. You want to use it? Hm?"
+51	景次	「しません。というか、おっぱいを突き出さないでください」	"No. And can you please not stick your boobs in my face like that?"
+52	ユニィ	「先ほどまでの積極性はどこに……%D$vl1;ラッキースケベぐらいサクッと%D$vl2;受け入れてくださいね？」	"Where did that boldness from before disappear to...? Just accept the fact you got lucky, you pervert."
+53	景次	「なんで俺責められてんですかね？」	"Why is this all %i1my%id fault?"
+54	茱萸子	「部外者だから深くは追求しないけど……%D$vl1;揉まれて平気なの？」	"I don't mean to pry since I'm not really involved, but... Do you seriously not mind having your boobs fondled?"
+55	ユニィ	「ええ、全く。%D$vl1;当然相手にもよりますが。%D$vl2;むしろ、%D$vl3;これぐらいで興味を抱いて頂けるのなら安い買い物です」	"No, not at all. Of course, it depends who's doing the fondling. And since I've managed to command so much of your attention, I consider it a fairly good bargain."
+56	茱萸子	「だってさ、%D$vl1;よかったねー景次ー」	"You heard her. Good for you, Keiji."
+57	景次	「そんな目で見るな。俺もどちらかというと巻き込まれてるんだからな」	"Don't look at me like that. She's the one who dragged me into this."
+58		ああ、やばい、まだ手にあの胸の感触が……。	Oh man, this is bad... That sensation against my palm...
+59		――って、駄目だ駄目だ、平常心だ。	...Wait, stop, stop. Get it together, man.
+60	景次	「それで、ユニさん、こんなところまで来てどうしたんですか？」	"So what brings you here, Yunie?"
+61	ユニィ	「本日の奉仕活動が思ったよりも早く終わったので、%D$vl1;なにかお手伝いできることはないかと思いまして」	"We finished up today's community service much sooner than I'd anticipated, so I was wondering if I could make myself useful around here."
+62	景次	「あー、ありがたいんですけどウチは結構ですよ」	"Oh... I appreciate the thought, but we're good."
+63	景次	「早く終わったならその分休んでてください。また少ししたら、店に戻るんですよね？」	"If you're finished, you should take a break. You're going back to the cafe in a bit, right?"
+64	ユニィ	「ええ。%D$vl1;ですが、%D$vl2;ここ数日、%D$vl3;貴方がたには世話になり通しですので」	"Yes. Though I must say you've all been taking wonderful care of us over the past few days."
+65	茱萸子	「償いじゃなくて、%D$vl1;恩返しってこと？」	"So you're not here to apologize, but to repay favors?"
+66	ユニィ	「ええ、%D$vl1;意外と物わかりが良いですねグミ子。%D$vl2;どうやら頭の中にはお好み焼き以外にも詰まってるようですね」	"Yes. You're more perceptive than you seem, Gumiko. It appears your head's made up of more than just okonomiyaki."
+67	茱萸子	「はいはい。%D$vl1;全く、%D$vl2;まだエンジンのことで脅したの根に持ってるの？%D$vl3;　謝ったじゃんかー」	"Yeah, yeah. Man, you're still holding that grudge, just 'cause I threatened that engine of yours? I already apologized."
+68	ユニィ	「私にしてみれば手塩にかけた子供を人質に取られたようなもの%D$vl1;ですので」	"It felt like my own child - my own, lovingly raised child - had been taken hostage."
+69	茱萸子	「いやいや、%D$vl1;実際に人質を取ってた海賊がなにを言うって話だよね」	"No, no, %i1you're%id the pirate who was taking hostages. You can't exactly say that, can you?"
+70	景次	「ユニさんが、ミニョンを作ったんですか？」	"Yunie, did you build Mignon yourself?"
+71	ユニィ	「いえ、%D$vl1;正確には引き継いだという形ですね。%D$vl2;元々あの船は、%D$vl3;ララ様のものですので」	"No, it would be more accurate to say I adopted him. That spaceship used to belong to Lady Lala."
+72	景次	「ああそうか、船だけ戻ってきたんでしたっけ……」	"Oh yeah, you told me that the ship returned on its own..."
+73	ユニィ	「ええ、%D$vl1;ですのでもうかれこれ１０年以上面倒を見ています。%D$vl2;私は尽くす女なのです」	"Yes. And I've therefore been looking after him for over ten years now. I'm a devoted woman."
+74	景次	「あの、わかりましたからくっつかないでくれますかー。俺、すげーオイルで汚れてるんで」	"Um, I get it, so can you please stop clinging to me? I'm covered in oil."
+75	ユニィ	「気にしません。%D$vl1;むしろご褒美です。%D$vl2;バッチ来いです」	"I don't mind. In fact, I rather enjoy it. Bring it on."
+76	景次	「…………茱萸子、助けて」	"...Kumiko, save me."
+77	茱萸子	「あー……%D$vl1;ごめん。%D$vl2;ユニィ」	"Uhhhhh... Sorry. Yunie..."
+78	ユニィ	「なにがですか？」	"What is it?"
+79		あ、引き剥がしてくれないんだ。	Well, damn. She's not going to pull Yunie off me.
+80	茱萸子	「えとさ、%D$vl1;まあ、%D$vl2;そんなに大事にしてる物だなんて知らずに、%D$vl3;状況が状況だからって脅しちゃって……」	"Um, well, I didn't know that it was so precious to you - I just threatened it in the spur of the moment..."
+81	茱萸子	「あたしもさ、%D$vl1;大事にしてる物を壊すって脅されたら……%D$vl2;やっぱり、%D$vl3;傷つくと思うから」	"If someone threatened to break something I hold dear... I think I'd be hurt too."
+82	ユニィ	「……いえ、%D$vl1;あのときはああするのが当然だったかと」	"...It's all right. Your actions at that point in time were perfectly understandable."
+83	茱萸子	「わかってる。%D$vl1;間違ったことをしたとは思ってない。%D$vl2;そこは謝んない」	"I know. I don't think I was wrong - I'm not gonna apologize for that."
+84	茱萸子	「でも、%D$vl1;やっぱり傷つけちゃったのはたしかだから、%D$vl2;そこは謝る。%D$vl3;うん」	"But I did end up hurting you, so for that, I am sorry. Yeah."
+85	ユニィ	「グミ子……%D$vl1;いえ、%D$vl2;茱萸子……」	"Gumiko... No, Kumiko..."
+86	茱萸子	「えへへ……やっぱりさ、%D$vl1;ずっと険悪な空気ってヤだしさ。%D$vl2;ゆっくりでいいから、%D$vl3;許してってよ」	"Ehehe... Well, y'know, I don't want to leave any bad vibes between us... So please forgive me. Take your time."
+87	ユニィ	「あなた、%D$vl1;気持ち悪いですね」	"You really are revolting."
+88	茱萸子	「えええええええええええええええ？！」	"Whaaaaaaaaaaaaaat!?"
+89	茱萸子	「この流れ？！%D$vl1;　この流れでそんなこと言う？！%D$vl2;　言える？！%D$vl3;　宇宙人こっわー！？」	"Really!? That's what you choose to say in this moment!? How could you!? Wow, aliens are super scary!"
+90	ユニィ	「気持ち悪いものは気持ち悪いので%D$vl1;気持ち悪いと漏れてしまったことは%D$vl2;申し訳ないですが、%D$vl3;本心です」	"Really, %i1revoltingly%id revolting - sorry for letting that slip out. But it comes from the heart."
+91	茱萸子	「わかったから連呼すな！」	"I get it - you don't have to repeat yourself!"
+92	ユニィ	「ですが、%D$vl1;自分の中で適当に誤魔化してしまえば良いところを馬鹿正直に――%D$vl2;そんなまるでウチの船長みたいな融通の利かない%D$vl3;馬鹿正直さは親愛に値します」	"However, you're honest to a fault, just like the Captain... You seem to think that as long as you can convince yourself that everything's all right, it will be. That does rather inspire affection."
+93	茱萸子	「うーん、%D$vl1;微妙に誉められてる気がしないんだけど……」	"Hmm... That doesn't really feel like a compliment..."
+94	景次	「ユニさん、もうちょっと分かり易くした感じでお願いします」	"Yunie, could you clarify that?"
+95	ユニィ	「……%D$vl1;こちらこそ、%D$vl2;海賊として大人げない対応でした」	"...I'll admit that, as a pirate, I dealt with the situation quite immaturely."
+96		俺に身を寄せたまま、ぺこり、と頭を下げるユニさん。	Still leaning close to me, Yunie bows her head.
+97		なんか、子供みたいで意外だ。	She's more childlike than I thought.
+98	茱萸子	「んじゃ、%D$vl1;これにて一件落着完全手打ちってことでいい？」	"So, I take it that this settles the issue, and we're all friends now?"
+99	ユニィ	「そういう流れかと」	"I suppose that's the natural conclusion."
+100	茱萸子	「いやー、%D$vl1;やっぱりちゃんと確認取っておかないと、%D$vl2;キリが悪いというか」	"Well, I just thought it'd be kinda awkward if we didn't make that clear."
+101	ユニィ	「でしたら、%D$vl1;その証に一つよろしいでしょうか？」	"In that case, can I ask you to do one thing, as proof of our reconciliation?"
+102	茱萸子	「ん、%D$vl1;なんぞ？%D$vl2;　言ってみ言ってみ」	"Hm, what? Tell me what you want."
+103	ユニィ	「今度、%D$vl1;一緒に入浴することがあれば、%D$vl2;背中を流してもらっても良いでしょうか」	"If we ever have the chance to bathe together again, would you please wash my back?"
+104	茱萸子	「え、%D$vl1;そんなんでいいの？」	"Huh? Is that it?"
+105	ユニィ	「……%D$vl1;はい」	"...Yes."
+106	茱萸子	「あー、%D$vl1;そういえば、%D$vl2;前にみんなで入ったとき、%D$vl3;あるねんが志乃さんの背中流してるの、%D$vl4;じーっと見てたねぇ。%D$vl5;羨ましかったのかなぁー？」	"Oh, now that I think about it, I noticed you staring at R-nen the whole time while she was washing Shino's back. Were you jealous?"
+107	ユニィ	「……興味深いとは、%D$vl1;思いました」	"...I merely thought it was intriguing."
+108	茱萸子	「でも、%D$vl1;あるねんを再現するなら、%D$vl2;そのままおっぱいまで揉まれることになるよ？%D$vl3;　こんな風に%D$vl4;――」	"But if I were to re-enact what R-ne was doing, I'd have to give your boobs a squeeze too. Like this..."
+109	ユニィ	「いやぁ――っ！」	"Nooooo!"
+110	景次	「…………ユニさん？」	"...Yunie?"
+111	茱萸子	「ほえ――%D$vl1;なに？%D$vl2;　今の声……」	"Huh-? What was with that scream...?"
+112	ユニィ	「…………」	"..."
+113	茱萸子	「そんなに嫌がらなくても……%D$vl1;景次には普通に揉ませてたじゃん……」	"I mean, there's no need to cry out... You didn't seem to mind it when Keiji casually groped your boobs..."
+114	ユニィ	「それは――」	"That's because..."
+115		ユニさんは胸を隠すようにして、こちらを一瞥。	Yunie tries to hide her chest, and shoots me a glance.
+116	ユニィ	「――だって、%D$vl1;同性に触られると、%D$vl2;胸が減るから」	"...Breasts shrink when they're touched by someone of the same sex."
+117	茱萸子	「なにそれ……」	"What the heck...?"
+118	ユニィ	「こ、この国では馬鹿馬鹿しいことでしょうが、%D$vl1;ニャンコニアの間では普通に信じられていることなんです」	"Y-you Japanese might think it foolish, but it's a common belief in Nyanconia."
+119	茱萸子	「ううん、変なんて思ってない、%D$vl1;ユニィかわいいー！%D$vl2;　よし、%D$vl3;いっぱいおっぱい揉んじゃる！」	"No, I don't find it all that strange. It's cute, Yunie! All right, I'm gonna squeeze your boobs!"
+120	ユニィ	「ちょ、ちょっと、%D$vl1;茱萸――グミ子ッ！%D$vl2;　近づかないでください！%D$vl3;　近づいたら許しませんよ！」	"H-hey, Kumi... Gumiko-! Please stay away from me! I'll never forgive you if you come any closer!"
+121	景次	「あの、ユニさん、俺を盾にしないで――ああっ」	"Um, Yunie, don't use me as your shield... Aah!"
+122	茱萸子	「ほらほら、逃げないで、%D$vl1;ちょっとぐらい萎んでもいいじゃんかー」	"Come on, come on, don't run away. It's not the end of the world if they shrink a little."
+123	ユニィ	「け、景次様。%D$vl1;あの、この、%D$vl2;不埒者をはやく、%D$vl3;なんとか、して――%D$vl4;きゃあっ！」	"M-Master Keiji. Um, could you please do something about this p-pervert... Eeek!"
+124		ふたりが俺を挟んでじゃれ合っている。	The two grapple with each other; I'm caught in the middle of it all.
+125		当然、４つのおっぱいがぶるんぶるん揺れては当たったりしてるわけで、ああこの感触どっちもノーブラですね本当にありがとうございます残りの仕事もがんばれます。	So basically, there are two pairs of boobs jiggling on either side of me, and even touching me at times; it feels like neither of them are wearing bras. I'll work hard for the remainder of the day, thank you very much.
+126		あー、ここは天国だなー、ありがたやー……。	Ahh, this must be heaven... Praise the Lord...
+127	ユニィ	「景次様っ！」	"Master Keiji!"
+128	景次	「あ、はい！　大丈夫です！」	"Y-yes! I'm OK!"
+129	茱萸子	「え……%D$vl1;なにが？」	"Huh... OK with what?"
+130	景次	「なにがでしょうね……ハイ」	"Hmm, what was I talking about...? All right."
+131		主に下半身事情だが、当然口にはしない。危ない。	I'd mostly meant my nether regions, though I know better than to say that. That was a close one.
+132	景次	「茱萸子、いいかげんにしろ、仕事中だぞ」	"Kumiko, cut it out. We're in the middle of work."
+133	茱萸子	「あ――%D$vl1;そーでした。%D$vl2;あははは、%D$vl3;ついつい……」	"Oh... Right. Ahahaha, I forgot..."
+134	ユニィ	「コホン。%D$vl1;……ともかく、%D$vl2;なにもお手伝いすることが無いのでしたら戻ります」	"Ahem. ...Anyway, if there is nothing I can help with, I shall take my leave."
+135		まだ俺の背中に隠れたままでちょっとほほえましい。	I find it amusing that she's still hiding behind my back.
+136		――って、和んでる場合じゃない。	...This isn't the time to relax, though.
+137	景次	「待ってユニさん、ちょっと聞きたいことがあるんです」	"Wait, Yunie. I want to ask you something."
+138	ユニィ	「スリーサイズは上から――」	"My three sizes are, from the top..."
+139	景次	「漫画で仕入れてきたネタはいいですから。真面目な話なんです」	"Stop it with those dumb manga jokes. This is something serious."
+140	ユニィ	「――アルネの%D$vl1;ことですね？」	"...Is it about R-ne?"
+141	茱萸子	「あれ、%D$vl1;なんでわかったの？」	"Huh? How did you know?"
+142	ユニィ	「ただの推測です。%D$vl1;我々に対して、%D$vl2;貴方がたが真剣になる事といえばそう多くありませんから」	"It was just a presumption. There aren't many topics that your kind would want to discuss seriously with us."
+143		……その言葉に少し胸が痛んだ。気をつけないとな。	...Those words stung a little. I'll have to be more careful.
+144	景次	「ユニさん、いいですか？」	"Will you hear me out, Yunie?"
+145	ユニィ	「はい。%D$vl1;用件をお伺いしましょう――」	"Yes. I'll listen to what you have to say."
+146		休憩を取るついでに、彼女に今俺たちが悩んでいる事情を説明した。	I take a break from work to explain the conundrum we've been agonizing over.
+147	ユニィ	「――端的に申し上げて、%D$vl1;現時点ではアルネを宇宙に戻すのは不可能です」	"...To put it bluntly, it's impossible to return R-ne to space at this moment in time."
+148	景次	「……ですよね」	"...I figured as much."
+149		話を聞き終えた彼女から告げられた返事は、至極当然で予想通りのものだった。	Her response to my story is extremely logical - just what I'd expected.
+150		だからといって、落胆が少ないわけではない。	But that doesn't lessen my disappointment.
+151		わりと唯一の頼みの綱だったしなぁ……。	They were the only people we could ask for help...
+152	茱萸子	「無理っていうと、%D$vl1;やっぱり船が壊れてるから？」	"Do you mean it's impossible because your spaceship's broken?"
+153	ユニィ	「そうですね、%D$vl1;アルネを売却して補填しようと考えていましたから」	"That's right. We were planning to sell R-ne in order to raise the funds we need for repairs."
+154	茱萸子	「こういうことを聞くのもなんなんだけど……%D$vl1;予備の貯蓄でなんとかなるとか、%D$vl2;１人乗りの宇宙船とかがあったり――%D$vl3;そういうのないの%D$vl4;かな？」	"I know it's shameless of me to ask, but... You don't happen to have any savings lying around, do you? Or maybe a shuttlecraft that can carry a single passenger?"
+155	ユニィ	「資金に関しては、%D$vl1;余裕があれば副業を営んでおりませんし、%D$vl2;１人乗りの[シップ,2]航宙機は前にリリ様が標的の母船にぶつけて突入したまま、%D$vl3;回収できていません」	"If we had any leeway, financially, we wouldn't need to keep up our little side business. Not to mention that we haven't been able to reclaim our shuttlecraft after Lady Lily used it to infiltrate an enemy mothership some time ago."
+156	茱萸子	「あー……%D$vl1;そーですかぁ」	"Oh... I see."
+157	景次	「また、突撃して侵入って海賊らしいというかなんというか……」	"Well, I've gotta hand it to you, infiltrating other spaceships does sound very... piratical."
+158	茱萸子	「本当にスッカラカンなんだね……%D$vl1;ちょっと無計画なぐらいに」	"You guys are completely broke, aren't you... Guess you didn't plan ahead very well."
+159	ユニィ	「仕方ありません、%D$vl1;この国にローカライズしたのが運の尽きかと」	"We couldn't help it. We only settled in this country because our luck had run out."
+160	茱萸子	「え、%D$vl1;どういうこと？」	"Huh? What do you mean?"
+161	ユニィ	「我々は、%D$vl1;異星言語の翻訳プログラムを業者から買っているのです。%D$vl2;普通、%D$vl3;１言語はそこまで高くはないのですが――」	"We often purchase translation programs for the languages used on foreign planets. Usually, one language pack isn't all that expensive..."
+162	茱萸子	「あー、%D$vl1;日本語ややこしいから、%D$vl2;その分お金が予想以上にかかっちゃったって事か」	"So Japanese was more expensive than you expected, because it's such a difficult language?"
+163	ユニィ	「まあ、%D$vl1;一番の問題はリリ様が金額をきちんと%D$vl2;確認せずにポチッたのが原因なのですが」	"Well, the main reason is that Lady Lily splurged on it without checking the price beforehand."
+164	茱萸子	「……%D$vl1;“ポチった”も翻訳されるんだ。%D$vl2;たしかに無意味に高そうだね」	"...Your language pack even includes the word 'splurge'? That does make it sound needlessly expensive."
+165	ユニィ	「こちらから助力できることは少なそうです」	"So I'm afraid we can't be of much help."
+166	景次	「いえいえ、話を聞いてもらえただけでも充分です」	"Don't worry about it. Thanks for hearing us out. I appreciate it."
+167	ユニィ	「長い目で見れば、%D$vl1;私たちが戻るまでの資金を調達するまで待つという選択肢もありますが」	"From a long-term perspective, you could choose to wait until we secure the funds to go back ourselves."
+168	茱萸子	「そっか、%D$vl1;そっちも宇宙には戻ろうとしてるんだもんね……」	"Oh yeah, you guys are trying to go back to space too..."
+169	景次	「ちなみに、今のペースだとどれぐらいかかりそうですか？　数年とか？」	"While we're on the subject, then, how long do you think it's going to take, at this rate? A couple of years?"
+170	ユニィ	「年よりも、%D$vl1;世紀で数えた方が早いですね」	"I'm afraid we're talking centuries, not years."
+171	景次	「……それはそれで、なんというか……ご愁傷様です」	"...That's, um... Well... I'm sorry to hear that."
+172	ユニィ	「もちろん、%D$vl1;救難信号を飛ばしてはいますが、%D$vl2;いかんせん辺境の惑星ですので、%D$vl3;届くだけで何年かかるか――」	"Of course we sent out a distress signal, but this planet is so remote that it'll take years for it to reach anyone..."
+173	茱萸子	「どちらにしろ、%D$vl1;気の長い話ってことだねぇ」	"So basically, it's going to take ages."
+174	景次	「あれ、でも宇宙金属の販売業者とは連絡が取れるんですよね？　じゃあそれでなんとかなりませんか？」	"Huh? But you've been in contact with some kind of space-metal broker, haven't you? Can't they help you somehow?"
+175	ユニィ	「あとで判明したことですが、%D$vl1;そのための通信機能は、%D$vl2;グミ子の放水によって完全に沈黙しました」	"We only found out later, but the transmitter for that hasn't been working since Gumiko flooded the spaceship."
+176	茱萸子	「あー……%D$vl1;あははは……%D$vl2;なんか申し訳ない」	"Ahh... Ahaha... Sorry about that."
+177	ユニィ	「……構いません。%D$vl1;コレぐらいのトラブルは慣れたものです」	"...I don't mind. I'm used to this kind of trouble."
+178		それはそれで同情の余地がある職場環境だが。	It's true that her work environment evokes only pity.
+179	景次	「あ――と、こんな時間か」	"Oh... Break time is over."
+180		話が途切れるのを待っていたかのように、仕事再開を知らせるアラームが鳴った。	The alarm signaling the end of our break rings, as if it had been waiting for a pause in the conversation.
+181	景次	「えっと、俺たちは仕事に戻りますね。ユニさん、ありがとうございました」	"Um, we're going back to work now. Yunie, thank you for everything."
+182	ユニィ	「いえ、%D$vl1;こちらこそお邪魔をするだけとなってしまって%D$vl2;心苦しいばかりです」	"No, I feel guilty that all I ended up doing was hindering your work."
+183	茱萸子	「なに言ってんの。%D$vl1;ユニさんのおっぱいは、%D$vl2;充分景次の癒やしになりましたよ」	"What are you saying? Your boobs provided Keiji plenty of comfort."
+184	景次	「おい、残業したいのか？」	"Hey, do you want to work overtime?"
+185	茱萸子	「それってパワハラですよー」	"That's workplace harassment."
+186	景次	「先にセクハラしてきたのはそっちだろうが」	"And what about your sexual harassment of me earlier?"
+187	ユニィ	「……景次様」	"...Master Keiji."
+188	景次	「――あ、すみません、ウチのが馬鹿なこと言って」	"...Oh, sorry my subordinate's acting so stupid."
+189	ユニィ	「景気づけに、%D$vl1;ひと揉みしておきますか？」	"Would you like another squeeze to cheer you up?"
+190	景次	「仕事にならないので、遠慮しておきます」	"I wouldn't be able to concentrate on work, so I'll pass."
+191	ユニィ	「そうですか。%D$vl1;殿方をその気にさせられないとは、%D$vl2;ニャンコティアの女として不徳の致すところです」	"I see. As a Nyancotian woman, it's no one's fault but mine that I've failed to seduce you."
+192		ああ、ニャンコティアの性的なオープンさが辛い。	Ah, I just can't get used to these Nyancotians' sexual openness.
+193	ユニィ	「では――%D$vl1;お仕事にお戻りください」	"All right... Please, feel free to return to your work."
+194		そう言って、ユニさんは手近な椅子に座ってしまった。	Saying this, Yunie sits down on a nearby stool.
+195	景次	「あれ、店には戻らないんですか？」	"Huh? Aren't you going back to the cafe?"
+196	ユニィ	「時間まではもうすこしここで作業を%D$vl1;拝見させていただこうかと」	"I thought I'd observe your work here for a little longer."
+197	景次	「……いいですけど。なにも面白いことないですよ？」	"...Sure, but it's not really very interesting, you know?"
+198	ユニィ	「ふふ、%D$vl1;それは私が決めますので、%D$vl2;どうかお気になさらずに」	"Hehe, I'll decide that after seeing it for myself, so please don't mind me."
+199	景次	「……そうですか」	"…You're sure?"
+200	ユニィ	「はい」	"Yes."
+201		そう言ったっきり、ユニさんは黙ってこちらの作業を見つめていた。	With that short remark, Yunie settles in to watch me work, perfectly quiet.
+202		ものの数秒で、そこに居るのが当然というようになってるのはすごい。	It's kind of amazing, but after just a few seconds, her presence feels like the most natural thing in the world.
+203	茱萸子	「ははは、%D$vl1;気に入られてますねぇ……%D$vl2;旦那」	"Hahaha, looks like she likes you... sir."
+204	景次	「うるさい、働け」	"Shut up and work."
+205	茱萸子	「はあい♪」	"Roger. ♪"
+206		妙に上機嫌な茱萸子を軽く肘で小突いて押しのける。	I elbow Kumiko lightly. She's oddly chipper.
+207		そんなことをしている間も、ユニさんからの熱視線は続いてるわけで。	Yunie's gaze remains focused on me all the while.
+208		……ほんと、なんでこんなに気に入られてるのだろうか、謎である。	...Seriously, why is she so interested in me? It's a mystery.
+209	景次	「んー……」	"Ugh..."
+210		営業時間後のいつもの掃除中、思わずうめくような声が漏れてしまった。	I let out a groan as I get on with the usual after hours clean-up.
+211		あー、今日は妙に疲れてしまった……。	Ah, today was strangely exhausting...
+212		当然、ユニさんのことだ。	Of course, the one who really exhausted me was Yunie.
+213		修理作業中、依頼者にずっと見られていることなんて多々あることだし、もう慣れたつもりだった。	Sometimes a client will watch me the entire time while I repair their machine, so I thought I was used to that by now.
+214		むしろ、ヘマはできないと張り合いが出る。	Having a set of eyes on me actually helps me focus. I don't want to mess up in front of the customer, after all.
+215	景次	（けど、今日のはなんかそういう視線とは全然違ったからなぁ……）	(But the look she was giving me today definitely had a different vibe...)
+216		あからさまな好意の乗った視線。	It was clearly shot through with affection.
+217		かと思えば、喫茶店の仕事の時間になったら素直にすぐ帰っていったし……。	But she did leave as soon as it was time for her shift at the cafe...
+218	景次	「異星人にからかわれてるんだろうか……」	"Am I being toyed with by an alien...?"
+219	ユニィ	「どうしました？」	"What's wrong?"
+220		背後、から声をかけられ、思わず振り返った。	Hearing a voice from behind, I turn around without thinking.
+221	景次	「ああ、ユニさん、今からお風呂ですか――」	"Oh, Yunie. Are you going to have a bath?"
+222	景次	「――違い、ますね」	"...Ah, perhaps not."
+223	ユニィ	「ええ、見ての通り湯上がりです」	"No. As you can see, I just had one."
+224	景次	「あ、すみません。えと、俺、一応掃除する前に女湯の中に声掛けたし、誰も居ないことを確認して中も見たんですけど――」	"Ah, I'm sorry. Um, before I started cleaning I called out into the women's baths, and I even checked inside to make sure that nobody was there."
+225	ユニィ	「ああ、フルーツ牛乳のふたを開ける器具が見つからなかったので、男湯の方に取りに行ってました」	"Oh, I couldn't find anything to open my bottle of fruit milk with, so I went into the men's baths to get something."
+226	ユニィ	「むこうでフルーツ牛乳を飲みながら青竹を踏んでいたのですが……アレは無心になりますね。足裏にほどよい刺激がきて、すぐ戻るつもりがついつい長居してしまいました」	"So I stepped on the foot massage mat while I was drinking my fruit milk over there, and... it really clears up your mind, doesn't it? It stimulates the soles of the feet perfectly - I ended up staying rather longer than I planned to."
+227	景次	「なるほどそれで姿が見えなかったのか」	"That explains why I didn't see you."
+228	景次	「――って、ちょっとは隠してくださいよ」	"...Hey, at least cover yourself."
+229	ユニィ	「なんら恥じるところはないと思っていますが……どこか変でしょうか？」	"I don't think I need to be ashamed of my body... Or is there anything strange about it?"
+230	景次	「いや……まあ、そのとおり全く問題無いと思いますが……」	"No... Like you said, there's absolutely nothing wrong with it, but..."
+231	ユニィ	「それにしても、湯上がりのフルーツ牛乳というのは格別ですね。もう２本目です」	"Anyway, fruit milk tastes so much better immediately after a bath, doesn't it? This is my second one."
+232	景次	「そ、そうですね。ではごゆっくり――俺は男湯掃除してきますんで」	"I-it really does. All right, enjoy yourself. I'm moving onto the men's baths."
+233	ユニィ	「いえ、お気になさらずに続けてください。行って戻ってでは効率が悪いでしょう。むしろ、お手伝いしましょうか？」	"No, please don't mind me - just carry on with your cleaning. It'd be mightily inefficient if you had to come back later. Shall I lend a hand?"
+234	景次	「い、いえ、結構です！」	"N-no, I'm good!"
+235		いかんいかん、またこの人のペースだ――相変わらず大きい――よし、無心だ、無心でさっさと仕事を終わらせるんだ！	This is bad, I'm getting caught up in her game again... They're as big as ever... No, I have to clear my mind. Just clear my mind, and get my chores done!
+236		なるべく魅惑の肌色が視界から外れるような位置を心がけながら、残っているゴミを手早く捨てていく。	I do my best to position myself so that the lure of her bare skin doesn't enter my field of vision, and quickly clear out the rest of the trash.
+237	景次	「あ、この缶捨てていいですか？」	"Ah, can I throw away this can?"
+238	ユニィ	「ええ、構いません――が」	"Yes, go ahead... But!"
+239	景次	「？？？　どうしたんですか？」	"...? What's wrong?"
+240	ユニィ	「間接キスイベントはよろしいのですか？　チャンスですよ？」	"How about going for an indirect kiss? This is your chance."
+241	景次	「――――」	"..."
+242	ユニィ	「その間……揺らいでいる……もう一押しというところですね？」	"That pause... You're wavering... Do you need one more push?"
+243	景次	「いや、あまりのブレなさに感心していただけです」	"No, I'm just impressed by your lack of reservation."
+244	ユニィ	「先ほど、グミ子にも似たような事を言われました」	"Gumiko said something similar a few moments ago."
+245	景次	「え？　ちょっと、もしかして茱萸子もいるんですか？！」	"Huh? Wait, is Kumiko here too!?"
+246		そういや、昼間に２人で背中の流しあいをするとかなんとか言ってたっけ。	Come to think about it, they %i1were%id talking about washing each other's backs this afternoon.
+247		やばい、あいつが出てきたら大騒ぎになる――！	Oh no, if she came out right now, she'd make a huge fuss...!
+248	ユニィ	「ご安心ください、茱萸子は先に上がっています。私は独り残ってお風呂を堪能していたので、今はふたりっきりです」	"Don't worry. Kumiko left before me. I stayed behind to enjoy the bath a little longer, so it's just the two of us now."
+249	景次	「なんだ、そうですか……」	"Oh, I see..."
+250	ユニィ	「ふたりっきり……ですよ？」	"It's just the two of us here... you know?"
+251	景次	「……す、すっかりお風呂を気に入ってもらったみたいで、良かったです」	"...Y-you seem to be enjoying your baths very much lately. That's great."
+252	ユニィ	「……ですよ？」	"...You know?"
+253		くぅ、視界の端で小首をかしげてるのがわかるが、向けない。なんか残念だ。	Damn... Out of the corner of my eye I can tell she's cocked her head slightly - but I can't look at her. What a shame.
+254		だめだだめだ、無心！　さっさと掃除して出て行かないと――。	No, no, no, begone, dirty thoughts! I need to finish cleaning and get out of here...
+255	ユニィ	「そういえば、お預かりしている腕時計についてです。残っていたララ様のデータの解析がある程度終わりました」	"By the way, about that watch you lent me... I've finished analyzing what's left of Lady Lala's data."
+256	景次	「え――」	"Huh..."
+257		その言葉に、一気に意識が持っていかれた。	Those words bring me to my senses in a flash.
+258		今はこの腕にない時計に、意識が集中する。	All my thoughts return to my watch, which is currently absent from my wrist.
+259	ユニィ	「腕時計に仕込まれていた[ブラックボックス,1]宝石のデータですが、あれはある種のビーコンとしての役割も持っていました」	"The data held on that small gemstone inside the watch was indeed intended to serve as a beacon."
+260	景次	「[ビーコン,1]立標……でも、光なんて立ち上ったことないですよ？」	"A beacon... But it's never lit up or anything."
+261	ユニィ	「ええ、あくまで目に見えない信号としてです。ですが、度重なる修理によって、ビーコンとしての機能はかなり弱まっていました」	"Yes, it emits a signal invisible to the naked eye. Due to its frequent repairs, though, that signal has weakened considerably."
+262	景次	「そうですか……」	"I see..."
+263		そりゃまあ、結構いじくり倒したからなぁ……。	It's true that I tinkered with it a lot...
+264	景次	「前にも言ってましたよね、ビーコンということは、時計を目印にララさんは戻ってこようとしていたかもって」	"You said before that Lala might be relying on this beacon to guide her back here, right?"
+265	ユニィ	「ええ、その可能性もありますし、なにか他の目印だったのかもしれません」	"Yes, that's a possibility, or it might be a sign for something else."
+266	景次	「そこはまだわからない……ということですか」	"You mean... you don't know yet?"
+267	ユニィ	「はい。ただ、このまま解析を進めても、それが判明するかどうかは未知数ですが……また、なにかわかり次第、お知らせします」	"Yes. And I'm not sure if I'll be able to confirm it either way, even if I continue with my analysis... However, I'll let you know if I find anything."
+268	景次	「……そうですか、わかりました。お願いします」	"...OK, got it. Please do."
+269		――正直、なんのためのビーコンなのかは気になる。	...To be honest, I'm really curious what that beacon is for.
+270		だが、専門家がわからないと言ってるんだ、続報を待つしかない。	But if even the expert is saying she doesn't know, I guess I've got no choice but to wait for her follow-up report.
+271		さあ、俺は俺でさっさと自分の仕事である掃除をしてしまおう。	All right, I should hurry and finish my own work. Namely, the cleaning-up.
+272	ユニィ	「もしかしたら、アルネはあのビーコンに引き寄せられて、この[ほし,1]惑星に落ちたのかもしれません」	"It could be that R-ne crashed on this planet after being drawn to the beacon."
+273	景次	「…………そう、なんですか？」	"...Do you think so?"
+274	ユニィ	「よろしいですか、貴方たちが『アルネ』と呼ぶ金属生命体は特殊な習性を持っています。そのひとつに、ある一定の信号に反応するというものがあります」	"Listen - the metal organism that you people call 'R-ne' has a very distinct disposition. One of its properties is that it reacts to a certain type of signal."
+275	景次	「？？？」	"...?"
+276		ユニさん？　と（下半身を見ないように顔だけに）視線を向けて訊ねると、彼女は続けた。	I shoot Yunie a quizzical look (at her face - I try to avoid looking at her lower body), as she continues on.
+277	ユニィ	「フラクタリウム――金属生命体は基本的には同じ種同士で群生し、その群体が小惑星として宇宙を彷徨っています」	"Fractalium is made of metal, but its essentially a social organism, meaning the species congregates in flocks. Colonies of it roam through space like asteroids."
+278	ユニィ	「しかし、数が増えた場合や他の小惑星との激突により、一部が剥離し宇宙を彷徨うことがあります」	"When they grow in number, though, or when the colony collides with another asteroid, parts of it can break off and become separated from the flock."
+279	ユニィ	「そうして、その金属は他の惑星を探し、その[ほし,1]惑星で一番繁栄している種族――幅を利かせている種の形をとり、学習し、緩やかにその[ほし,1]惑星へ適応していきます」	"That stray metal then searches for another planet, transforms itself to look like the most prosperous or powerful species, and slowly acclimatizes to its environment."
+280	景次	「それは、侵略するために……ですか？」	"And they do that... in order to invade the planet?"
+281		じゃあ、ララさんはアルネにこの[ほし,1]惑星を侵略させる為に、あの腕時計を――？	So did Lala leave that watch to help R-ne invade Earth?
+282	ユニィ	「――その可能性はありません」	"...That's out of the question."
+283	景次	「どういうことですか？」	"What do you mean?"
+284	ユニィ	「そもそも、侵略行為ではないからです」	"From the start, she never exhibited any aggressive behavior."
+285	ユニィ	「これらの習性は適者生存の成れの果てであり金属自体に意思はありません。金属を増やそうとはするでしょうが、それも生き延びるためだけの手段でしかありません」	"Fractalium is predisposed to violence, as a result of natural selection. The metal doesn't have a mind of its own. It may try to increase its mass, but that's merely a means of survival."
+286	ユニィ	「ですから、彼女――『アルネ』という個体のように、意志を持つ――ましてや、仲間の元に戻りたい、などと思うことはないのです」	"It shouldn't have a will of its own, like the specimen you call 'R-ne,' much less express a wish to return to its friends."
+287	ユニィ	「そう……そこが不思議なのです。フラクタリウムの塊が、貴方がたの模倣とはいえ意志を持ったことが。話すのも初めて見ました」	"Yes... That's what's so strange about this case. Even though it may just be imitating you, this lump of fractalium seems to have a will of its own. It's my first time seeing fractalium talk, as well."
+288	景次	「…………」	"..."
+289	ユニィ	「失礼、話が逸れましたね。結論から言えば、腕時計にはアルネを引きつけるほどの機能は残っていませんでした」	"Excuse me for straying off topic. Let me first state the results of my analysis: The beacon in that watch would not have been strong enough to draw R-ne here."
+290	ユニィ	「なので、現時点で考えられる可能性は２つ。ひとつは、アルネがこの[ほし,1]惑星に落ちたのは真に偶然である」	"There are therefore two possibilities left. One is that R-ne's descent to this planet is purely coincidental."
+291	ユニィ	「もうひとつは、他のビーコン代わりになるような物質があるか、です」	"The other possibility is that something else acted as a substitute beacon."
+292	景次	「他の……ビーコン代わりになるような物質？」	"Another object... that might have acted as a beacon?"
+293	景次	「つまり、ララさんが腕時計以外になにか残した可能性があると？」	"In other words, there's a chance that Lala left something else behind, besides the watch?"
+294	ユニィ	「ええ、なにか心当たりは？」	"Yes, do you have any ideas?"
+295	景次	「いや……無いですね」	"No... I don't."
+296	ユニィ	「そうですか……こちらで調べた限り、この町からはそれらしい残留物を検知しているのです」	"I see... But during my investigations, I %i1did%id detect such an object somewhere in this town."
+297	ユニィ	「残念ながら、正確には検知できていませんが、存在するのはたしかです」	"Alas, I can't pinpoint where the signal is coming from exactly, but I'm certain that it's there."
+298	景次	「……そうですか」	"...Is that so."
+299		昔、ララさんがこの町に居たことがこんな風に繋がってくるとは……。	I never would have thought that Lala's presence in the town long ago would relate to the present day like this...
+300		でも、腕時計以外にもらった物なんて心当たりがない。	It's great and all, but I don't remember receiving anything else from her besides that watch.
+301		彼女は綺麗さっぱり消えたんだ。	Not to mention that she pretty much just vanished into thin air.
+302		それこそ、持ち物ひとつどころか、記憶を根こそぎという感じで――。	She didn't just gather up her belongings; it's almost as if she took my memories away with her as well...
+303	景次	「なにか、もう少しヒントがあればなぁ――」	"I wish we had some leads to go on."
+304		考えながら缶を持ち上げようとして――。	Lost in thought, I lift up the can...
+305	ユニィ	「話は変わりますが、景次様」	"Changing the topic, Master Keiji-"
+306	景次	「あ、はい」	"Um, OK."
+307	ユニィ	「お預かりした時計、とても大事になさっていたのですね。分解する過程で実感しました。丁寧な仕事をなさっているのだと」	"It would appear that you truly treasured that watch you received. That became clear to me when I saw you disassemble it; you did it with a great deal of care."
+308	景次	「あ……ど、どうも、誉めてもらって……なんか、照れくさいですけど」	"Ah... Th-that's high praise from you, thanks... It makes me feel a bit self-conscious though."
+309	ユニィ	「ふふ、ご謙遜を。私、機械を分解していてあんなに興奮したのは初めてです。持ち主の、魂を、鼓動を、近くに感じました――はぁ」	"Hehe, you're just being modest. I've never been so enraptured, watching someone take apart a mechanical device. To really feel the owner's spirit, his very heartbeat, up close like that... *sigh*..."
+310	景次	「そんな、大げさな」	"Now you're just exaggerating."
+311	ユニィ	「いえ……本心です。確証はありませんが、今なら、できる気がします……」	"No... It's true. I'd need to confirm it, but I feel like I'm able to do it now..."
+312	景次	「……なにを、ですか？」	"...Do what, exactly?"
+313	ユニィ	「ふふ、とても重要なことです」	"Hehe. Something very important."
+314	景次	「…………」	"..."
+315		また、あの笑い方だ……。	It's that laugh again...
+316		その珍しく熱っぽい表情のある笑みに、思わず、胸がぎゅっと締め付けられる。	I feel my chest tighten for a moment when I look at that unusually enthusiastic smile of hers.
+317	景次	「あの、確証がないけど重要なこと、ってなんですか？」	"Um, what do you mean, you've got something very important you're able to do, but you need to confirm?"
+318	ユニィ	「異星種族間での子作りです」	"Interspecies mating."
+319	景次	「――――」	"..."
+320	ユニィ	「チャレンジしてみますか？」	"Would you like to take on that challenge with me?"
+321	景次	「――いつもの冗談、ですよね？」	"...This is one of your usual jokes, right?"
+322	ユニィ	「いえ、優秀な雄と判断したのです、受け入れるのは当然です」	"No. I deemed you to be a superior male specimen, so it's quite natural that I'd accept you."
+323	景次	「あ――えと――いや、俺なんてまだまだ半人前で――えと……」	"Ah... Um... No, I'm not even a full-fledged mechanic yet. So... Um..."
+324		なんだ、なんだ、なんなんだこの状況はっ！	Wait, what? What's up with this situation!?
+325	ユニィ	「では、景次様。いかがなさいますか？　私はちょうど身も清められて準備万端ですが？」	"Well, Master Keiji, what will you do? I just finished cleaning myself up, so I'm all ready for you."
+326	景次	「ええと、それは――」	"Um, that's..."
+327		パニックに陥りそうになるのを、無理矢理抑え込むように缶をひっつかみ――。	I grip the can tight, mustering all my strength to try and suppress my impending panic.
+328	景次	「とりあえず、仕事を終わらせてきますっ！　それじゃあ失礼しますっ！」	"Anyway, I've gotta get this work finished! Excuse me!"
+329	ユニィ	「あ――景次様……まったく、この[ほし,1]惑星の殿方は奥手というか、なんというか」	"Ah... Master Keiji... Honestly, the men on this planet are such late bloomers."
+330	ユニィ	「まあ、それも悪くありませんけれど……ふふっ」	"Well, that's not necessarily a bad thing... Hehe."

@@ -1,0 +1,9 @@
+keys/
+work/
+v1ref/
+screenshots/
+translation/ko_before_polish/
+*.pyc
+__pycache__/
+old/
+
