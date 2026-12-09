@@ -1,4 +1,4 @@
-# Corona Blossom Vol.2 The Truth From Beyond 비공식 한국어 패치 v1.0.0
+# Corona Blossom Vol.2 The Truth From Beyond 비공식 한국어 패치 v1.0.1
 
 개인이 만든 무료·비영리 팬 한국어 패치입니다.
 원작사 Frontwing과 공식 배포처가 제작하거나 승인한 공식 제품이 아닙니다.
@@ -75,8 +75,9 @@ Frontwing이 만든 비주얼 노벨 「코로나 블라썸」 시리즈의 두 
 
 ## 패치 파일 정보
 
-- `patch2.xp3` — 6,698,614 bytes, MD5 `941fdfabb1a37857ce5cfe5ed2e0f204`
+- `patch2.xp3` — 6,698,620 bytes, MD5 `fd15d4d83d33387011638178ffc3fa50`
 
 ## 변경 기록
 
+- v1.0.1 — 오역 수정(전체 정독 결과 반영, 대사 2줄)
 - v1.0.0 — 첫 공개판
