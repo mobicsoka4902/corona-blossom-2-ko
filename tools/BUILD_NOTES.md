@@ -32,3 +32,11 @@
 - exe에 인수를 붙여 실행하면 Steam 확인 창이 떠서 실행이 막힘.
 - 강제 종료하면 언어 설정이 저장 안 됨. 파일 메뉴 → 종료로 끝낼 것.
 - Ctrl로 안 읽은 대사를 넘기면 Steam 도전 과제가 풀림.
+
+## v1.1.0: 그림 UI 한국어화 (2026-12-11)
+- 한국어 UI는 영어 UI 대신 중국어 UI 줄을 복제(`LangSel("ko")`)하고, `GetUIFile`이 `*_ko.pimg`를 찾게 함 (1편 v1.1.0과 같은 방식, 이름표 훅도 1편 `ko_core.tjs` 것)
+- 2편 pimg 중 1편과 해시·크기가 같은 것(config_cn·dialog_cn·file_edit_cn·backlog·langselect·config·config_jp 등)은 1편 한국어 패치의 `*_ko.pimg` 암호문을 그대로 씀
+- 다른 것(title·extra)은 2편 원본의 중국어 레이어만 `images/`의 한국어 그림으로 바꿈(`ko_pimg()`, 원래 해시 그대로 새 TLG를 파일 끝에). 평문 첫 바이트는 특수 XOR로 깨지므로 'P'로 고쳐서 넣음
+- 타이틀 로고는 1편 한국어 로고와 같은 그림, 부제는 `tools/v11/draw_title.py`(맑은 고딕 Bold 16, 원본 vol 배지 그대로)
+- 키는 `keys/ui_keys2.json` (저장소에 안 올림)
+

@@ -20,7 +20,9 @@ for e in ents:
     if n.endswith(('.ttf',)): print('ok', n, len(raw)); continue
     if h in U and n.endswith('.pimg'):
         k = U[h]; d = krcrypt.apply(raw, h, k['kh'], k['kb'])
-        x = psb.PSB(bytes(d) if n != 'langselect_kolabel.pimg' else bytes(d[:0x1f]) + b'\0' + bytes(d[0x20:]))
+        d = bytearray(d); d[0] = ord('P')  # 원본 파일마다 특수 XOR로 깨지는 바이트(평문 첫 바이트, langselect는 0x1f)
+        if n.startswith('langselect'): d[0x1f] = 0
+        x = psb.PSB(bytes(d))
         print('ok', n, len(raw), len(x.chunkoffs)); continue
     _, _, kh, kb, _, _ = D[h]; d = krcrypt.apply(raw, h, kh, kb)
     if n.endswith('.png'):

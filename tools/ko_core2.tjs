@@ -21,42 +21,48 @@
 	if (LanguageTags.find("ko") < 0) LanguageTags.add("ko");
 }
 
-// 언어 고르기 칸의 "한국어" 이름표 그림 (conf_1display.func / langselect.func)
-//  한국어 UI는 영어 UI 그림(config.pimg)을 쓰므로 "中文" 이름표는 원래 그대로이고,
-//  ko 칸의 "한국어" 이름표만 config_kolabel.pimg / langselect_kolabel.pimg에서 가져옴
-function KoLabelPsd(base) { return base + "_kolabel.pimg"; }
+// 언어 고르기 칸의 "한국어"/"中文" 이름표 그림: UI 언어에 맞는 pimg에서 가져옴 (conf_1display.func)
+function KoLabelPsd(base) {
+	switch (CurrentLanguageUITag) {
+	case "ko": return base + "_cn.pimg";        // 한국어 UI: 원본 중국어판에서 "中文"
+	case "cn": return base + "_ko.pimg";        // 중국어 UI: 한국어판에서 "한국어"
+	case "jp": return base + "_kolabel_jp.pimg";
+	}
+	return base + "_kolabel_en.pimg";
+}
 
 // 설정·첫 실행 언어 선택 화면의 언어 이름표
-//  UI 그림(pimg)에는 이름표 레이어가 "中文" 하나뿐이라, ko 칸은 같은 레이어를 "한국어"로 바꾼 pimg에서 가져옴.
+//  UI 언어 그림(pimg)에는 이름표 레이어가 "中文" 하나뿐이라, 한국어판 pimg에서는 그 자리가 "한국어"임.
+//  그래서 ko 이름표(한국어 UI가 아닐 때)와 cn 이름표(한국어 UI일 때)는 다른 pimg에서 가져옴.
 global.KoLabelCache = %[];
 function KoLabelUi(storage) {
 	var key = storage + ":" + CurrentLanguageUITag;
 	var r = KoLabelCache[key];
 	if (r === void) {
-	try { r = uiloadParse(%[ storage:storage ]).result.language; } catch (e) { Debug.notice("ko label: " + e.message); r = null; }
-	KoLabelCache[key] = r;
+		try { r = uiloadParse(%[ storage:storage ]).result.language; } catch (e) { Debug.notice("ko label: " + e.message); r = null; }
+		KoLabelCache[key] = r;
 	}
 	return r;
 }
 addAfterInitCallback(function {
 	if (typeof global.CustomOption == "undefined") return;
 	objectHookInjection(%[ target:CustomOption, method:"internalCopyLanguageButton", func:function (orig, btn, lang, ui, reload = false) {
-	var ls = !!tf.LangSelect;
-	var alt = (lang == "ko");
-	var src = ui, st = "lang_" + lang;
-	if (alt) {
-		var a = KoLabelUi(ls ? "kolabel_ls.func" : "kolabel_conf.func");
-		if (a && ui) {
-		// 따로 읽은 정의는 요소 위치가 이름표 자체 위치라서, 원래 요소 기준 위치(ox/oy)로 바꿔 줌
-		var s = %[]; (Dictionary.assign incontextof s)(a.uistates.lang_alt);
-		s.ox = +s.ox + (+a.x - +ui.x);
-		s.oy = +s.oy + (+a.y - +ui.y);
-		ui.uistates[st] = s;
+		var ls = !!tf.LangSelect, uiko = CurrentLanguageUITag == "ko";
+		var alt = ls ? (lang == "ko") : ((lang == "ko" && !uiko) || (lang == "cn" && uiko));
+		var src = ui, st = "lang_" + lang;
+		if (alt) {
+			var a = KoLabelUi(ls ? "kolabel_ls.func" : "kolabel_conf.func");
+			if (a && ui) {
+				// 따로 읽은 정의는 요소 위치가 이름표 자체 위치라서, 원래 요소 기준 위치(ox/oy)로 바꿔 줌
+				var s = %[]; (Dictionary.assign incontextof s)(a.uistates.lang_alt);
+				s.ox = +s.ox + (+a.x - +ui.x);
+				s.oy = +s.oy + (+a.y - +ui.y);
+				ui.uistates[st] = s;
+			}
 		}
-	}
-	if (reload) btn.loadUIInfo(ui);
-	var cp = btn._copyButtonUIStates;
-	for (var i = 0; i < 6; i++) cp(i, src, void, st);
+		if (reload) btn.loadUIInfo(ui);
+		var cp = btn._copyButtonUIStates;
+		for (var i = 0; i < 6; i++) cp(i, src, void, st);
 	} ]);
 }, false);
 

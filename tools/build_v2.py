@@ -29,6 +29,7 @@ UIKEYS = json.load(open(os.path.join(ROOT, 'keys', 'ui_keys2.json'), encoding='u
 # 특수 XOR 때문에 복호 결과에 남는 깨진 글자 (게임마다 다름)
 FIX = {
     'multilang.tjs': [('mu\uef6ctiLang', 'multiLang'), ('PreRenderFon\x7fInfo', 'PreRenderFontInfo')],
+    'title.func': [('CurrentLanguageUITa\u5867', 'CurrentLanguageUITag')],
 }
 def odd(t):
     return [(i, repr(t[max(0, i - 15):i + 15])) for i, c in enumerate(t)
@@ -112,22 +113,29 @@ for s in ('ov', 'nm'):
     add_bin(f'langsel_popup@item%button;{s}__ko.png', open(os.path.join(IMG, f'popup_{s}_ko.png'), 'rb').read())
 add_text('langsel_popup.csv', pop, 2)
 
-# 6) UI 화면 정의: 한국어 UI는 영어 UI 그림을 씀 (LangSel("en") 줄을 LangSel("ko")로 하나 더)
-def dup_en(t):
+# 6) UI 화면 정의(.func): 한국어 UI는 중국어 UI 줄을 복제(LangSel("ko"))하고, 그림은 GetUIFile이 *_ko.pimg를 찾음 (1편 v1.1.0과 같은 방식)
+def dup_cn(t):
+    """LangSel("cn") 줄 묶음 뒤에 같은 줄을 LangSel("ko")로 하나 더"""
     lines = t.split('\r\n'); out = []; i = 0; n = 0
     while i < len(lines):
-        if 'LangSel("en")' in lines[i]:
+        if 'LangSel("cn")' in lines[i]:
             blk = []
-            while i < len(lines) and 'LangSel("en")' in lines[i]: blk.append(lines[i]); i += 1
-            out += blk + [l.replace('LangSel("en")', 'LangSel("ko")') for l in blk]; n += len(blk)
+            while i < len(lines) and 'LangSel("cn")' in lines[i]: blk.append(lines[i]); i += 1
+            out += blk + [l.replace('LangSel("cn")', 'LangSel("ko")') for l in blk]; n += len(blk)
         else: out.append(lines[i]); i += 1
     assert n > 0
     return '\r\n'.join(out)
 for n in ('backlog', 'extra', 'information'):
-    add_text(n + '.func', dup_en(src(n + '.func')), 0)
+    t = src(n + '.func')
+    t = rep1(t, f'psd,{n}\r\n', f'psd,&GetUIFile("{n}.pimg")\r\n')
+    add_text(n + '.func', dup_cn(t), 0)
 t = src('title.func')
-t = rep1(t, '@title/layer,\tCurrentLanguageUITag == "en"', '@title/layer,\tCurrentLanguageUITag == "en" || CurrentLanguageUITag == "ko"')
+t = rep1(t, 'psd,title.pimg,false', 'psd,&GetUIFile("title.pimg"),false')
+t = rep1(t, 'CurrentLanguageUITag != "cn"', 'CurrentLanguageUITag != "cn" && CurrentLanguageUITag != "ko"')
+t = rep1(t, '@subtitle/layer,\tCurrentLanguageUITag == "cn"', '@subtitle/layer,\tCurrentLanguageUITag == "cn" || CurrentLanguageUITag == "ko"')
+t = rep1(t, '@title/layer,\tCurrentLanguageUITag == "cn"', '@title/layer,\tCurrentLanguageUITag == "cn" || CurrentLanguageUITag == "ko"')
 add_text('title.func', t, 0)
+# 언어 이름표: lang_ko 상태를 추가(같은 "中文" 레이어). 실제 그림은 ko_core2.tjs의 훅이 kolabel_*.func에서 골라 씀
 t = src('langselect.func')
 a = 'ui,表示言語/Sub/text_check/中文,\t@language:lang_cn\r\n'
 t = rep1(t, a, a + a.replace('lang_cn', 'lang_ko'))
@@ -137,18 +145,35 @@ a = 'ui,tabs/画面表示/表示言語/Sub/text_check/中文,\t\t@language:lang_
 t = rep1(t, a, a + a.replace('lang_cn', 'lang_ko'))
 add_text('conf_1display.func', t, 0)
 add_text('kolabel_conf.func', 'psd,&KoLabelPsd("config")\r\nui,tabs/画面表示/表示言語/Sub/text_check/中文,\t\t@language:lang_alt\r\n', 0)
-add_text('kolabel_ls.func', 'psd,&KoLabelPsd("langselect")\r\nui,表示言語/Sub/text_check/中文,\t@language:lang_alt\r\n', 0)
+add_text('kolabel_ls.func', 'psd,langselect_ko\r\nui,表示言語/Sub/text_check/中文,\t@language:lang_alt\r\n', 0)
 
-# 7) "한국어" 이름표 pimg: 원본 pimg의 "中文" 레이어 그림만 바꿈(원래 해시 그대로, 새 TLG를 파일 끝에)
-def kolabel(name, res, png, fixplain=()):
+# 7) 그림 UI(pimg)
+#  2편과 1편이 똑같은 pimg(같은 해시·크기)는 1편 한국어 패치의 한국어판 암호문을 그대로 씀
+for new, old in [('config_ko.pimg', 'config_cn.pimg'), ('dialog_ko.pimg', 'dialog_cn.pimg'),
+                 ('file_common_ko.pimg', 'file_common_cn.pimg'), ('file_edit_ko.pimg', 'file_edit_cn.pimg'),
+                 ('backlog_ko.pimg', 'backlog.pimg'), ('information_ko.pimg', 'information.pimg'),
+                 ('langselect_ko.pimg', 'langselect.pimg'),
+                 ('config_kolabel_jp.pimg', 'config_jp.pimg'), ('config_kolabel_en.pimg', 'config.pimg')]:
+    raw, h = V[new]; _, h2, _ = find(old); assert h == h2, (new, old)
+    files.append((new, raw, h))
+#  타이틀·EXTRA는 2편 그림이 달라서 2편 원본 pimg의 중국어 레이어만 한국어 그림으로 바꿈 (원래 해시 그대로, 새 TLG를 파일 끝에)
+def ko_pimg(name, layers):
     raw, h, a = find(name); k = UIKEYS[name]; assert k['h'] == h
-    plain = bytearray(krcrypt.apply(raw, h, k['kh'], k['kb']))
-    for p, v in fixplain: plain[p] = v
-    img = np.array(Image.open(os.path.join(IMG, png)).convert('RGBA'))
-    out, info = pimg_build.build(raw, bytes(plain), k['kh'], k['kb'], h, {res: tlg5.encode(img)})
-    files.append((name.replace('.pimg', '_kolabel.pimg'), out, h))
-kolabel('config.pimg', 28, 'label_conf_ko.png')
-kolabel('langselect.pimg', 5, 'label_ls_ko.png', fixplain=[(0x1f, 0)])
+    plain = krcrypt.apply(raw, h, k['kh'], k['kb'])
+    import pimg_dump, tempfile
+    d = tempfile.mkdtemp(); p = os.path.join(d, 'x.pimg'); open(p, 'wb').write(plain)
+    pimg_dump.dump(p, os.path.join(d, 'dump'))
+    L = {l['layer_id']: l for l in json.load(open(os.path.join(d, 'dump', 'layers.json'), encoding='utf-8'))['layers']}
+    repl = {}
+    for lid, png in layers.items():
+        l = L[lid]; img = np.array(Image.open(os.path.join(IMG, png)).convert('RGBA'))
+        assert img.shape[:2] == (l['height'], l['width']), (name, lid, img.shape, l['width'], l['height'])
+        repl[l['res']] = tlg5.encode(img)
+    out, info = pimg_build.build(raw, plain, k['kh'], k['kb'], h, repl)
+    files.append((name.replace('.pimg', '_ko.pimg'), out, h))
+ko_pimg('title.pimg', {13409: 'title_logo_ko.png', 13408: 'title_sub_ko.png'})
+ko_pimg('extra.pimg', {11871: 'extra/11871.png', 11877: 'extra/11877.png', 11883: 'extra/11883.png',
+                       11881: 'extra/11881.png', 11882: 'extra/11882.png'})
 
 names = [f[0] for f in files]; assert len(names) == len(set(names))
 os.makedirs(os.path.dirname(OUT) or '.', exist_ok=True)
